@@ -1,0 +1,9 @@
+{
+  "mensajes": 402,
+  "onnx_igual_a_pytorch": 402,
+  "onnx_igual_a_evaluacion": 402,
+  "diferencia_maxima_probabilidad": 3.3974647521972656e-06,
+  "exactitud_onnx": 0.8159203980099502,
+  "derivados_onnx": 89,
+  "tamano_onnx_mb": 419.3
+}

@@ -1,0 +1,9 @@
+# Solo se publican el código, el dataset y los resultados; el informe y los documentos del curso quedan fuera.
+/*
+!/.gitignore
+!/README.md
+!/proyecto/
+!/fase3_web/
+
+__pycache__/
+*.pyc

@@ -1,0 +1,113 @@
+{
+  "url": "https://jerseypv-clasificador-intenciones-mype.static.hf.space/",
+  "fecha": "2026-12-04",
+  "entorno": {
+    "navegador": "Chrome/158.0.8127.89",
+    "nucleos_logicos": 16,
+    "aislamiento_de_origen": false,
+    "cpu": "AMD Ryzen 7 5700G with Radeon Graphics"
+  },
+  "carga": {
+    "primera_visita_s": 18.935400000002236,
+    "primera_visita_total_s": 19.936935400000948,
+    "primera_visita_mb": 424.54715061187744,
+    "con_cache_s": 1.033199999999255,
+    "con_cache_total_s": 1.5149997000007716,
+    "con_cache_mb": 0.0047321319580078125
+  },
+  "casos": [
+    {
+      "caso": "Página de la aplicación (GET)",
+      "esperado": "HTTP 200",
+      "obtenido": "200",
+      "ok": true
+    },
+    {
+      "caso": "Descarga y carga del modelo en el navegador",
+      "esperado": "Modelo listo",
+      "obtenido": "Listo",
+      "ok": true
+    },
+    {
+      "caso": "Segunda visita: modelo tomado de la caché",
+      "esperado": "Sin volver a descargarlo",
+      "obtenido": "5 kB descargados",
+      "ok": true
+    },
+    {
+      "caso": "Mensaje válido (\"ya te yapeé\")",
+      "esperado": "Intención y ocho probabilidades",
+      "obtenido": "pago",
+      "ok": true
+    },
+    {
+      "caso": "Mensaje vacío",
+      "esperado": "Error con mensaje",
+      "obtenido": "Error",
+      "ok": true
+    },
+    {
+      "caso": "Mensaje no textual (123)",
+      "esperado": "Error con mensaje",
+      "obtenido": "Error",
+      "ok": true
+    },
+    {
+      "caso": "Mensaje de 1 001 caracteres",
+      "esperado": "Error con mensaje",
+      "obtenido": "Error",
+      "ok": true
+    },
+    {
+      "caso": "Lote vacío",
+      "esperado": "Error con mensaje",
+      "obtenido": "Error",
+      "ok": true
+    },
+    {
+      "caso": "Lote de 65 mensajes",
+      "esperado": "Error con mensaje",
+      "obtenido": "Error",
+      "ok": true
+    },
+    {
+      "caso": "Lote de 3 mensajes",
+      "esperado": "Tres resultados",
+      "obtenido": "3 resultados",
+      "ok": true
+    },
+    {
+      "caso": "Cinco ejemplos desde la interfaz",
+      "esperado": "Bandeja ordenada por prioridad",
+      "obtenido": "Ordenada",
+      "ok": true
+    },
+    {
+      "caso": "Solicitudes a la red mientras clasifica",
+      "esperado": "Ninguna",
+      "obtenido": "0",
+      "ok": true
+    }
+  ],
+  "consistencia": {
+    "mensajes": 402,
+    "lotes": 7,
+    "iguales_al_modelo_local": 402,
+    "exactitud": 0.8159203980099502,
+    "derivados_a_persona": 89,
+    "lote_64_ms_mediana": 7598.949999999255
+  },
+  "inferencia_un_mensaje_ms": {
+    "n": 58,
+    "media": 65.68965517228534,
+    "mediana": 63.749999998137355,
+    "p95": 102.10000000149012
+  },
+  "interfaz_clic_a_bandeja_ms": {
+    "n": 5,
+    "media": 60.860000000149014,
+    "mediana": 58.30000000074506,
+    "p95": 73.39999999850988
+  },
+  "solicitudes_durante_clasificacion": 0
+}

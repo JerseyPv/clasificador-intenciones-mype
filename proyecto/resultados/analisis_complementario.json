@@ -1,0 +1,73 @@
+{
+  "E1": {
+    "f1_macro": 0.44062054038051146,
+    "exactitud": 0.527363184079602,
+    "f1_ic95": [
+      0.39589364181775594,
+      0.48123675462442084
+    ]
+  },
+  "E2": {
+    "f1_macro": 0.7444641407592512,
+    "exactitud": 0.8383084577114428,
+    "f1_ic95": [
+      0.7120555241414599,
+      0.7732700718201174
+    ]
+  },
+  "E3": {
+    "f1_macro": 0.7822754719354074,
+    "exactitud": 0.8159203980099502,
+    "f1_ic95": [
+      0.7381388789824376,
+      0.8238407678481352
+    ]
+  },
+  "dif_E3_E2": {
+    "media": 0.037285577957250605,
+    "ic95": [
+      -0.00885809385082762,
+      0.0777414304026212
+    ],
+    "prob_E3_mayor": 0.946
+  },
+  "mcnemar_E2_E3": {
+    "solo_E2_acierta": 35,
+    "solo_E3_acierta": 26,
+    "p_valor": 0.30567741986311836
+  },
+  "reclamo_recall": {
+    "E1": 0.0,
+    "E2": 0.0,
+    "E3": 0.6666666666666666
+  },
+  "umbral": {
+    "criterio": "menor umbral con exactitud >= 90% en validación",
+    "umbral": 0.93,
+    "validacion": {
+      "umbral": 0.93,
+      "cobertura": 0.6976744186046512,
+      "exactitud_cubiertos": 0.9066666666666666,
+      "errores_derivados": 0.7333333333333333
+    },
+    "prueba": {
+      "umbral": 0.93,
+      "cobertura": 0.7786069651741293,
+      "exactitud_cubiertos": 0.8913738019169329,
+      "errores_derivados": 0.5405405405405406
+    },
+    "f1_macro_cubiertos_prueba": 0.8200214428475299,
+    "derivados_por_clase_prueba": {
+      "precio": 14,
+      "disponibilidad": 1,
+      "pedido": 11,
+      "pago": 13,
+      "envio": 2,
+      "soporte": 17,
+      "reclamo": 21,
+      "otros": 10
+    },
+    "confianza_media_aciertos": 0.961572527885437,
+    "confianza_media_errores": 0.8197872042655945
+  }
+}

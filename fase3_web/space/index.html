@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clasificador de intenciones · MYPEs</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body data-estado="cargando">
+  <main>
+    <h1>Clasificador de intenciones para MYPEs</h1>
+    <p class="intro">Prototipo académico: BETO afinado con mensajes de clientes de MYPEs comerciales de Trujillo.
+      Escribe un mensaje tal como lo enviaría un cliente por WhatsApp.</p>
+
+    <div class="estado" role="status" aria-live="polite">
+      <span id="estado-texto">Preparando el modelo…</span>
+      <div class="progreso" aria-hidden="true"><div id="progreso-barra"></div></div>
+    </div>
+
+    <form id="formulario" class="tarjeta">
+      <label for="mensaje">Mensaje del cliente</label>
+      <textarea id="mensaje" rows="3" maxlength="1000"
+                placeholder="Ej.: hola amiga a cuánto las zapatillas blancas?"></textarea>
+      <button id="enviar" type="submit" disabled>Clasificar</button>
+    </form>
+
+    <div id="ejemplos" class="ejemplos" aria-label="Mensajes de ejemplo"></div>
+
+    <section id="resultado" aria-live="polite"></section>
+    <section id="panel"></section>
+
+    <footer>
+      Los mensajes se clasifican en este navegador y no se envían a ningún servidor.
+      Modelo: <a href="https://huggingface.co/Jerseypv/beto-intenciones-mype">Jerseypv/beto-intenciones-mype</a>
+      (la primera visita descarga unos 420 MB, que el navegador guarda para las siguientes).
+      Código y dataset: <a href="https://github.com/JerseyPv/clasificador-intenciones-mype">GitHub</a>.
+      Prototipo de investigación formativa, Escuela de Informática, UNT, 2026.
+    </footer>
+  </main>
+</body>
+</html>

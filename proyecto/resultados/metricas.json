@@ -1,0 +1,505 @@
+{
+  "particion": {
+    "entrenamiento": 2168,
+    "validacion": 430,
+    "prueba": 402
+  },
+  "distribucion": {
+    "entrenamiento": {
+      "precio": 437,
+      "disponibilidad": 347,
+      "pedido": 292,
+      "envio": 289,
+      "otros": 239,
+      "pago": 236,
+      "soporte": 184,
+      "reclamo": 144
+    },
+    "validacion": {
+      "precio": 87,
+      "disponibilidad": 70,
+      "envio": 56,
+      "otros": 55,
+      "pedido": 54,
+      "pago": 47,
+      "reclamo": 32,
+      "soporte": 29
+    },
+    "prueba": {
+      "precio": 76,
+      "disponibilidad": 63,
+      "envio": 55,
+      "pedido": 54,
+      "pago": 47,
+      "otros": 46,
+      "soporte": 37,
+      "reclamo": 24
+    }
+  },
+  "plantillas": {
+    "entrenamiento": 158,
+    "validacion": 32,
+    "prueba": 28
+  },
+  "E1": {
+    "exactitud": 0.527363184079602,
+    "precision_macro": 0.46938231198244806,
+    "exhaustividad_macro": 0.4772409113564964,
+    "f1_macro": 0.44062054038051146,
+    "por_clase": {
+      "precio": {
+        "precision": 0.4117647058823529,
+        "recall": 0.3684210526315789,
+        "f1-score": 0.3888888888888889,
+        "support": 76.0
+      },
+      "disponibilidad": {
+        "precision": 0.5080645161290323,
+        "recall": 1.0,
+        "f1-score": 0.6737967914438503,
+        "support": 63.0
+      },
+      "pedido": {
+        "precision": 0.8108108108108109,
+        "recall": 0.5555555555555556,
+        "f1-score": 0.6593406593406593,
+        "support": 54.0
+      },
+      "pago": {
+        "precision": 0.5,
+        "recall": 0.23404255319148937,
+        "f1-score": 0.3188405797101449,
+        "support": 47.0
+      },
+      "envio": {
+        "precision": 0.6190476190476191,
+        "recall": 0.9454545454545454,
+        "f1-score": 0.7482014388489209,
+        "support": 55.0
+      },
+      "soporte": {
+        "precision": 0.43478260869565216,
+        "recall": 0.5405405405405406,
+        "f1-score": 0.4819277108433735,
+        "support": 37.0
+      },
+      "reclamo": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 24.0
+      },
+      "otros": {
+        "precision": 0.47058823529411764,
+        "recall": 0.17391304347826086,
+        "f1-score": 0.25396825396825395,
+        "support": 46.0
+      }
+    },
+    "matriz_confusion": [
+      [
+        28,
+        33,
+        2,
+        0,
+        12,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        63,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        7,
+        1,
+        30,
+        0,
+        1,
+        15,
+        0,
+        0
+      ],
+      [
+        4,
+        18,
+        3,
+        11,
+        7,
+        0,
+        0,
+        4
+      ],
+      [
+        1,
+        0,
+        2,
+        0,
+        52,
+        0,
+        0,
+        0
+      ],
+      [
+        9,
+        0,
+        0,
+        0,
+        0,
+        20,
+        4,
+        4
+      ],
+      [
+        0,
+        4,
+        0,
+        9,
+        0,
+        10,
+        0,
+        1
+      ],
+      [
+        19,
+        5,
+        0,
+        2,
+        12,
+        0,
+        0,
+        8
+      ]
+    ],
+    "hiperparametro": 0.01,
+    "f1_macro_val": 0.43647641634260514,
+    "cv_f1_media": 0.5016700878176059,
+    "cv_f1_desv": 0.06611361827838746,
+    "segundos_entrenamiento": 0.03017699999963952,
+    "latencia_ms_cpu": 0.6004366666669133
+  },
+  "E2": {
+    "exactitud": 0.8383084577114428,
+    "precision_macro": 0.7338624891076465,
+    "exhaustividad_macro": 0.7704726627036014,
+    "f1_macro": 0.7444641407592512,
+    "por_clase": {
+      "precio": {
+        "precision": 0.9615384615384616,
+        "recall": 0.9868421052631579,
+        "f1-score": 0.974025974025974,
+        "support": 76.0
+      },
+      "disponibilidad": {
+        "precision": 0.84,
+        "recall": 1.0,
+        "f1-score": 0.9130434782608695,
+        "support": 63.0
+      },
+      "pedido": {
+        "precision": 0.7755102040816326,
+        "recall": 0.7037037037037037,
+        "f1-score": 0.7378640776699029,
+        "support": 54.0
+      },
+      "pago": {
+        "precision": 0.7954545454545454,
+        "recall": 0.7446808510638298,
+        "f1-score": 0.7692307692307693,
+        "support": 47.0
+      },
+      "envio": {
+        "precision": 0.9322033898305084,
+        "recall": 1.0,
+        "f1-score": 0.9649122807017544,
+        "support": 55.0
+      },
+      "soporte": {
+        "precision": 0.5932203389830508,
+        "recall": 0.9459459459459459,
+        "f1-score": 0.7291666666666666,
+        "support": 37.0
+      },
+      "reclamo": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 24.0
+      },
+      "otros": {
+        "precision": 0.972972972972973,
+        "recall": 0.782608695652174,
+        "f1-score": 0.8674698795180723,
+        "support": 46.0
+      }
+    },
+    "matriz_confusion": [
+      [
+        75,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        63,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        38,
+        0,
+        0,
+        16,
+        0,
+        0
+      ],
+      [
+        3,
+        5,
+        1,
+        35,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        55,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0,
+        35,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        6,
+        9,
+        0,
+        8,
+        0,
+        1
+      ],
+      [
+        0,
+        4,
+        4,
+        0,
+        1,
+        0,
+        1,
+        36
+      ]
+    ],
+    "hiperparametro": 1.0,
+    "f1_macro_val": 0.610395291830948,
+    "cv_f1_media": 0.6748607169981902,
+    "cv_f1_desv": 0.10208130183382874,
+    "segundos_entrenamiento": 0.21503029999985301,
+    "latencia_ms_cpu": 1.3153766666649367
+  },
+  "E3": {
+    "exactitud": 0.8159203980099502,
+    "precision_macro": 0.8166975422892269,
+    "exhaustividad_macro": 0.7865454257598471,
+    "f1_macro": 0.7822754719354074,
+    "por_clase": {
+      "precio": {
+        "precision": 1.0,
+        "recall": 0.9736842105263158,
+        "f1-score": 0.9866666666666667,
+        "support": 76.0
+      },
+      "disponibilidad": {
+        "precision": 0.7411764705882353,
+        "recall": 1.0,
+        "f1-score": 0.8513513513513513,
+        "support": 63.0
+      },
+      "pedido": {
+        "precision": 0.9210526315789473,
+        "recall": 0.6481481481481481,
+        "f1-score": 0.7608695652173914,
+        "support": 54.0
+      },
+      "pago": {
+        "precision": 0.875,
+        "recall": 0.44680851063829785,
+        "f1-score": 0.5915492957746479,
+        "support": 47.0
+      },
+      "envio": {
+        "precision": 0.7681159420289855,
+        "recall": 0.9636363636363636,
+        "f1-score": 0.8548387096774194,
+        "support": 55.0
+      },
+      "soporte": {
+        "precision": 0.5882352941176471,
+        "recall": 0.8108108108108109,
+        "f1-score": 0.6818181818181818,
+        "support": 37.0
+      },
+      "reclamo": {
+        "precision": 0.64,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.6530612244897959,
+        "support": 24.0
+      },
+      "otros": {
+        "precision": 1.0,
+        "recall": 0.782608695652174,
+        "f1-score": 0.8780487804878049,
+        "support": 46.0
+      }
+    },
+    "matriz_confusion": [
+      [
+        74,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        63,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        35,
+        1,
+        0,
+        16,
+        1,
+        0
+      ],
+      [
+        0,
+        11,
+        0,
+        21,
+        15,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        53,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        0,
+        30,
+        4,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        2,
+        0,
+        5,
+        16,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        4,
+        36
+      ]
+    ],
+    "historia": [
+      {
+        "epoca": 1,
+        "perdida": 1.3110222156871767,
+        "exactitud_val": 0.7023255813953488,
+        "f1_macro_val": 0.6198536576530589,
+        "segundos": 30.256673199999568
+      },
+      {
+        "epoca": 2,
+        "perdida": 0.1096048458095859,
+        "exactitud_val": 0.7558139534883721,
+        "f1_macro_val": 0.7155778414540798,
+        "segundos": 14.47055470000032
+      },
+      {
+        "epoca": 3,
+        "perdida": 0.018062691416536623,
+        "exactitud_val": 0.7558139534883721,
+        "f1_macro_val": 0.7279609952694288,
+        "segundos": 14.483752199999799
+      },
+      {
+        "epoca": 4,
+        "perdida": 0.00857120264759835,
+        "exactitud_val": 0.7534883720930232,
+        "f1_macro_val": 0.721417212432677,
+        "segundos": 14.514090900000156
+      }
+    ],
+    "segundos_entrenamiento": 79.5857962,
+    "latencia_ms_gpu": 9.247058500000094,
+    "latencia_ms_cpu": 31.76296300000104,
+    "parametros": 109857032,
+    "gpu": "NVIDIA GeForce RTX 5050"
+  }
+}

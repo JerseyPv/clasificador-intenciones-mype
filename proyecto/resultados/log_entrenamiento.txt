@@ -1,0 +1,20 @@
+﻿Entrenamiento=2168  Validación=430  Prueba=402
+E1: selección del hiperparámetro
+  valor=0.01: F1 macro en validación = 0.4365
+  valor=0.05: F1 macro en validación = 0.4332
+  valor=0.1: F1 macro en validación = 0.4130
+  valor=0.5: F1 macro en validación = 0.3930
+  valor=1.0: F1 macro en validación = 0.3448
+E1: prueba F1 macro=0.4406  exactitud=0.5274
+E2: selección del hiperparámetro
+  valor=0.1: F1 macro en validación = 0.6063
+  valor=0.5: F1 macro en validación = 0.6015
+  valor=1.0: F1 macro en validación = 0.6104
+  valor=2.0: F1 macro en validación = 0.6081
+E2: prueba F1 macro=0.7445  exactitud=0.8383
+E3: ajuste fino de BETO
+  época 1: pérdida=1.3110  exactitud_val=0.7023  F1_val=0.6199
+  época 2: pérdida=0.1096  exactitud_val=0.7558  F1_val=0.7156
+  época 3: pérdida=0.0181  exactitud_val=0.7558  F1_val=0.7280
+  época 4: pérdida=0.0086  exactitud_val=0.7535  F1_val=0.7214
+E3: prueba F1 macro=0.7823  exactitud=0.8159

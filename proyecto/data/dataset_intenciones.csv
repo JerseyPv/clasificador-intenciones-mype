@@ -1,0 +1,3001 @@
+id,texto,intencion,plantilla
+1,hola que colores tienes de el mouse gamer,disponibilidad,disponibilidad_20
+2,hola te quedan unn par ✅,disponibilidad,disponibilidad_13
+3,amigo el delivery a florencia de mora cuanto es ? 🔥,envio,envio_05
+4,uy no 😢,otros,otros_29
+5,gracais,otros,otros_04
+6,Buenas tardes es una estafa su pagina?,reclamo,reclamo_19
+7,¿hola quiero tres el jean saludos?,pedido,pedido_00
+8,Q valor tiene el case gracias,precio,precio_06
+9,Hola quiero comprar el jean gracias? 🙂,pedido,pedido_14
+10,BUENAS NOCHES ME SEPARAS EL PROTECTOR DE PANTALLA EN VERDE GRACIAS DE ANTEMANO,pedido,pedido_01
+11,disculpa tienes otros colores de el protector de pantalla,disponibilidad,disponibilidad_09
+12,Hay las zapatillassss talla m bendiciones?,disponibilidad,disponibilidad_01
+13,buenas tardes a que hora llega !!,envio,envio_06
+14,hola buenas el smartwatch se malogroo al dia ✅,reclamo,reclamo_16
+15,buenas noches sigue disponible lo de la publicacion xfa? 🙏,disponibilidad,disponibilidad_10
+16,Buen dia tienes la gorra original,disponibilidad,disponibilidad_11
+17,costo de las medias y del envio a california bendicionessss,precio,precio_29
+18,Felicidadessss por la tienda,otros,otros_31
+19,Garcias,otros,otros_04
+20,oye llego mojado el paquete?,reclamo,reclamo_20
+21,hola amiga me mandas fotos de lo que tienes de la casaca de cuero,disponibilidad,disponibilidad_24
+22,hola y cuanto cuesta el de color verde saludos,precio,precio_21
+23,joven meee lo pueden entregar el sabado porfa?,envio,envio_09
+24,Buenas noches las sandalias a cuanto amiga !!,precio,precio_20
+25,hola hay el vestido talla s gracias,disponibilidad,disponibilidad_01
+26,holaa envian x olva bendiciones,envio,envio_17
+27,hola amiga q valor tiene el teclado,precio,precio_06
+28,Donde queda su tienda pls,envio,envio_12
+29,"joven quiero 2, para pasado manana gracias 🙏",pedido,pedido_20
+30,Buen dia esta en oferta los audifonos inalambricos gracias de antemano 🙂,precio,precio_22
+31,amiga me pasas el manual de la plancha de cabello ?,soporte,soporte_08
+32,HOLA AMIGA CUANTO? GRACIAS,precio,precio_28
+33,¿hola buenas tienes los audifonos inalambricos para entregar en florencia de mora gracias de antemano?,disponibilidad,disponibilidad_14
+34,me pasas tu numero de contacto ✅,otros,otros_21
+35,Hola la cartera a cuanto amiga pls,precio,precio_20
+36,qqq bonito todo,otros,otros_30
+37,hola separame el ultimo ?,pedido,pedido_16
+38,BUEN DIA AUN STA EL JEAN DE LA FOTO !!,disponibilidad,disponibilidad_26
+39,buenas tardess confirmame si te llego el pago porfa,pago,pago_17
+40,joven me mandas fotos de lo que tienes de el labial matte,disponibilidad,disponibilidad_24
+41,¿hola buenas llevo 5 dias esperando gracias?,reclamo,reclamo_11
+42,"Joven me lo llevo, como hago 🙏",pedido,pedido_09
+43,Tienen otr apagina?,otros,otros_18
+44,AMIGO LISTO YA PAGUE BENDICIONESS,pago,pago_02
+45,quiero mi devolucion xfa?,reclamo,reclamo_08
+46,Señito hasta q hora hacen delivery pls,envio,envio_21
+47,Buen dia hacen descuento si llevo 2 !!,precio,precio_11
+48,vendes al x mayor para negocio?,otros,otros_38
+49,señito donde queda su tienda,envio,envio_12
+50,hola el queee sale en la foto cuanto esta !!,precio,precio_25
+51,TE MANDE 59 SOLES X EFECTIVO PLS,pago,pago_06
+52,Buenas tienes actalogo porfa ✅,disponibilidad,disponibilidad_25
+53,buen dia q valor tiene el polo oversize,precio,precio_06
+54,disculpa quiero hacer un pedido,pedido,pedido_07
+55,Donde queda su tienda por fa,envio,envio_12
+56,Buen dia hasta que hora hacen delivery saludos,envio,envio_21
+57,Disculpa no prende la lampara led,soporte,soporte_02
+58,oye cuanto sale el set de brochas en verde gracias de antemano?,precio,precio_08
+59,AMIGA SIGUE AL MISMO PRECIO EL SMARTWATCH PLS,precio,precio_26
+60,amiga sigue disponible lo de la publicacion x fa,disponibilidad,disponibilidad_10
+61,disculpa hacen descuento si llevo 2 gracias 🤔,precio,precio_11
+62,Buenas cuanto es lo menos,precio,precio_12
+63,buen dia va a vlover a llegar la mochila ✅,disponibilidad,disponibilidad_18
+64,puedo pagar con efectivo saludos,pago,pago_20
+65,AMIGO EL BLUETOOTH NOOO SE EMPAREJA,soporte,soporte_17
+66,Hacen entregas contraentrega en san andres,envio,envio_20
+67,hola quiero tres los audifonos inalambricos,pedido,pedido_00
+68,amiga tienes en talla s,disponibilidad,disponibilidad_05
+69,¿señito llego el cargador tipo c enn blanco !!?,disponibilidad,disponibilidad_06
+70,hola buenas a que numero yapeo bendicionesss?,pago,pago_18
+71,amigaa hay disponible las ojotas,disponibilidad,disponibilidad_07
+72,"disculpa no me funciona, como lo configuro",soporte,soporte_00
+73,holaa tienes el set de brochas en rosado,disponibilidad,disponibilidad_00
+74,quiero dos paraa regalo pls,pedido,pedido_17
+75,señito lo quiero pa el sabado gracias 👍,pedido,pedido_02
+76,Cuanto me sale la casaca talla 40 por favor,precio,precio_18
+77,hola amiga ya hice la transferencia porfa 😢,pago,pago_04
+78,Llega el lunes a florencia de mora gracias de antemano,envio,envio_14
+79,OYE ME LLEGO INCOMPLETO BENDICIONES?,reclamo,reclamo_17
+80,amigo cuanto cuesta la plancha de cabello ?,precio,precio_00
+81,buen dia puedo pagar con yape gracias,pago,pago_20
+82,tienes instagram 🙏,otros,otros_37
+83,SEÑITO ENVIAN POR OLVA,envio,envio_17
+84,te quedan 5 gracias de antemano,disponibilidad,disponibilidad_13
+85,Oye costo de el mouse gamer y del envio a covicorti,precio,precio_29
+86,llego la gorra en azul,disponibilidad,disponibilidad_06
+87,Precio? !!,precio,precio_27
+88,Buenas tardes listo ya pague gracias de antemano?,pago,pago_02
+89,perfecto 🙏,otros,otros_11
+90,Buen dia cuanto demora en llegar a san andres gracias,envio,envio_01
+91,buenas me pasas el precio de la cuenta de netflix porfa,precio,precio_07
+92,disculpa nadie me contesta saludos? 🤔,reclamo,reclamo_18
+93,quiero hacerrr un pedido,pedido,pedido_07
+94,"señito lo compro, me mandas el polo oversize a el porvenir gracias de antemano",pedido,pedido_21
+95,hola buenas a q hora pasa el motorizado por victorrrr larco gracias de antemano,envio,envio_23
+96,buenas aceptan plin gracias de antemano,pago,pago_19
+97,"hola buenas quiero 2, ap pasado manana",pedido,pedido_20
+98,¿amigo a que numero yapeo?,pago,pago_18
+99,Nadie me contesta? 👍,reclamo,reclamo_18
+100,hola buenas ya hice la transferencia saludos,pago,pago_04
+101,puedo cmabiar la direccion de entrega gracias,envio,envio_24
+102,Buen dia hasta que hora hacen delivery porfa,envio,envio_21
+103,amiga a que hora llega gracias de antemano 🙂,envio,envio_06
+104,amiga tienes la talla 38 en lila por favor,disponibilidad,disponibilidad_19
+105,HACEN ENVIOS AAA PROVINCIA SALUDOS,envio,envio_03
+106,Hola amiga quiero dos pa regalo gracias,pedido,pedido_17
+107,amigaaa nadie me contesta bendiciones,reclamo,reclamo_18
+108,"hola,c omo estas?",otros,otros_39
+109,tienes el cagrador tipo c para entregar en huanchaco por favor?,disponibilidad,disponibilidad_14
+110,disculpa cuanto cuesta connnn el delivery incluido xfa,precio,precio_14
+111,"holaa quiero 2, pa esta tarde",pedido,pedido_20
+112,Holaa me enviaron otro color saludos ✅,reclamo,reclamo_04
+113,hola buenas cual es el costo de el jean por fa?,precio,precio_23
+114,q precio x mayor gracias ed antemano,precio,precio_30
+115,Sigue disponible lo de la publicacion 🤔,disponibilidad,disponibilidad_10
+116,cuanto esta la gorra bendiciones,precio,precio_04
+117,buenas noches me apartas un par de el protector de pantalla porfa saludos,pedido,pedido_04
+118,Buenas tardes puedo recoger en tienda bendiciones?,envio,envio_11
+119,amiga quiero hacer un pedido !!,pedido,pedido_07
+120,BUENAS NOCHES TIENES EL PARLANTE BLUETOOTH EN TIENDA FISICA,disponibilidad,disponibilidad_21
+121,Hola pueden dejarlo en la porteria bendiciones,envio,envio_19
+122,hola buenas anotame 2 de el buzo por favor ❤️,pedido,pedido_08
+123,amiga me pasas el manual de el parlante bluetooth bendiciones,soporte,soporte_08
+124,UY NO ✅,otros,otros_29
+125,hola buenas me dan el numero de seguimiento,envio,envio_16
+126,¿amiga no se como usar el teclado? 🙂,soporte,soporte_04
+127,buenas tardes costo de la crema hidratante y del envio a moche pls,precio,precio_29
+128,Dale?,otros,otros_09
+129,buenas el precio de la publicacion es real pls,precio,precio_15
+130,Hola buenas devuelvanme mi plataaaa,reclamo,reclamo_14
+131,"amigo quiero 2, pa el fin de semana gracias de antemano",pedido,pedido_20
+132,señito devuelvanmeeee mi plata,reclamo,reclamo_14
+133,disculpa tienes las zapatillassss en rooj porfa?,disponibilidad,disponibilidad_00
+134,voy a llevar la blusa,pedido,pedido_05
+135,no me deja iniciar sesion en la cuenta de disney x favor ✅,soporte,soporte_09
+136,Buenas tardes todavia tienes en plomo?,disponibilidad,disponibilidad_02
+137,¿bue ndiaaa?,otros,otros_03
+138,buen dia el que sale en la foto cuanto esta?,precio,precio_25
+139,oye va a volver a llegar el plan de spotify saludos?,disponibilidad,disponibilidad_18
+140,"Hola amiga no me funciona, como lo configuro",soporte,soporte_00
+141,Oye el envio es gratissss,envio,envio_13
+142,holaa hacen descuento si llevo 3 porfa ✅,precio,precio_11
+143,Amiga cuanto cuesta la lampara led gracias,precio,precio_00
+144,¿buen dia separamelo hasta en la noche bendiciones? 😊,pedido,pedido_06
+145,hola amiga la funda del iphone a cuanto amigaa,precio,precio_20
+146,buenas me separas el smartwatch en negro ✅,pedido,pedido_01
+147,Hacen cambiossss si no me queda,soporte,soporte_19
+148,sigues vendiendo 😬,otros,otros_22
+149,meee pasas el manual de el reloj bendiciones? 🙏,soporte,soporte_08
+150,¿hasta que hora hacen delivery gracias?,envio,envio_21
+151,oye confirmo el epdido de el cargador tipo c xfa?,pedido,pedido_12
+152,Me enviaron otro color !!?,reclamo,reclamo_04
+153,"me lo llevo, como hago ??",pedido,pedido_09
+154,buen dia confirmame si te llego el pago !!?,pago,pago_17
+155,buenast ardes deposite a la cuenta q me pasaste ?,pago,pago_24
+156,buenas tardes info de precio por favor,precio,precio_13
+157,señito confirmo el pedido del as medias gracias de antemano,pedido,pedido_12
+158,disculpa sigue disponible lo de la publicacion por favor 😊,disponibilidad,disponibilidad_10
+159,hasta ahora no me llega nada !!,reclamo,reclamo_00
+160,¿hola aun hay stock de las zapatillas blancas?,disponibilidad,disponibilidad_03
+161,¿estann atendiedno?,otros,otros_17
+162,¿ya se agoto las zapatillas xfa?,disponibilidad,disponibilidad_17
+163,hay stock gracias de antemano,disponibilidad,disponibilidad_15
+164,¿amigo hacen envios a provincia !!? 🤔,envio,envio_03
+165,¿hastaaa que hora hacen delivery gracias de antemano?,envio,envio_21
+166,tienes el plan de spotify en tienda fisica bendiciones,disponibilidad,disponibilidad_21
+167,Hola buenas la app de el mouse gamer no sincroniza,soporte,soporte_12
+168,Joven cuanto vale la casaca saludos 😊,precio,precio_31
+169,es tu tiendaa,otros,otros_36
+170,muchas gracias ✅,otros,otros_05
+171,listoo,otros,otros_08
+172,hola hasta ahora no me llega nada gracias de antemano,reclamo,reclamo_00
+173,hola todavia tiene sen plomo 😢,disponibilidad,disponibilidad_02
+174,buen dia quiero el de color blanco talla 39 gracias de antemano,pedido,pedido_10
+175,amigaaaa me mandaron otra talla,reclamo,reclamo_03
+176,hola a cuanto lo dejas xfa,precio,precio_16
+177,lo pnesare,otros,otros_25
+178,hola amigaa q modelos tienes,disponibilidad,disponibilidad_23
+179,Estan atendiendooo,otros,otros_17
+180,Hola aun esta el polo oversize de la foto,disponibilidad,disponibilidad_26
+181,joven q colores tienes de el cargador tipo c gracias ✅,disponibilidad,disponibilidad_20
+182,señito ya te yapee gracias,pago,pago_00
+183,Sigues vendeindo 👍,otros,otros_22
+184,Preciop orfa pls,precio,precio_19
+185,holaa y cuanto cuesta el de color negro ?,precio,precio_21
+186,señito hacen descuento si llevo 3 pls,precio,precio_11
+187,Aceptan deposito bcp,pago,pago_19
+188,holaa la plancha de cabello se malogro al dia 🤔,reclamo,reclamo_16
+189,holaa quiero mi devolucion pls 😅,reclamo,reclamo_08
+190,Buenas lo quiero para pasado manana por favor,pedido,pedido_02
+191,amiga pase el yape hace rato?,pago,pago_22
+192,¿amiga hasta ahora no me llega nada pls?,reclamo,reclamo_00
+193,como hago un cambio ?,soporte,soporte_14
+194,Buenas nochessss q precio tiene el labial matte,precio,precio_03
+195,holaa hacen envios a provincia !!,envio,envio_03
+196,joven la app de la plancha de cabello no sicnroniza,soporte,soporte_12
+197,Hola buenas no me deja iniciar sesion en la cuenta de disney gracias de antemano ❤️,soporte,soporte_09
+198,Buen dia esta ennn oferta la crema hidratante,precio,precio_22
+199,Oye se puede cambiar de talla?,soporte,soporte_13
+200,Hola como reseteo el cargador tipo c ? ❤️,soporte,soporte_18
+201,Buenas tardes va a volver a llegar la cuenta de netflix saludos,disponibilidad,disponibilidad_18
+202,hola cuantoooo seria x 4 gracias,precio,precio_09
+203,El que sale en la foto cuantoo sta gracias dea ntemano,precio,precio_25
+204,hola buenas te pago contraentrega o adelantado saludos,pago,pago_21
+205,BUENAS TARDES,otros,otros_02
+206,Amigo cuanto vale el vestido,precio,precio_31
+207,bueansss,otros,otros_01
+208,hol abuenas me separas la cartera en blancoo xfa,pedido,pedido_01
+209,Sta en oferta el case,precio,precio_22
+210,amiga pague 35 confirma plssss,pago,pago_07
+211,Buen dia el delivery llega hasta la puerta gracias de antemano,envio,envio_18
+212,Señito tiense catalogo gracias,disponibilidad,disponibilidad_25
+213,¿holaa ya te pase por yape gracias de antemano?,pago,pago_01
+214,buenas cuando te llega stock de el bloqueador 😢,disponibilidad,disponibilidad_08
+215,hola a como el par gracias ✅,precio,precio_05
+216,"disculpa ya deposite, revisa porfa",pago,pago_05
+217,cuanto esta el cargador tipo c ?,precio,precio_04
+218,disculpa necesito factura con ruc,soporte,soporte_21
+219,Se puede cambiar de talla pls 👍,soporte,soporte_13
+220,hola hola 😬,otros,otros_33
+221,hola buenas como hago valer la garantia por favorr,soporte,soporte_07
+222,¿buen dia hay el jean talla 36 x favor? 👍,disponibilidad,disponibilidad_01
+223,buen dia,otros,otros_03
+224,¿hola amiga deseo adquirir el parlante bluetooth !!?,pedido,pedido_22
+225,Señito precio x mayor de el cargador tipo c gracias 😬,precio,precio_10
+226,buenas noches a como el par xfa?,precio,precio_05
+227,buenas noches precio porfa ✅,precio,precio_19
+228,¿como se aplica la crema hidratante por fa?,soporte,soporte_11
+229,ME LO PUEDEN ENTREGAR HOY POR FA? 🙂,envio,envio_09
+230,Llego el reloj en negro saludos 😢,disponibilidad,disponibilidad_06
+231,amigo hay disponible el smartwatch xfa?,disponibilidad,disponibilidad_07
+232,¿gracais? 😊,otros,otros_04
+233,hola cambia mip edido a talla 42 gracias de antemano,pedido,pedido_18
+234,buenas tardes cuando llega mi pedido gracias 😅,envio,envio_02
+235,buen dia ya transferi a tu cuenta yape saludos,pago,pago_23
+236,Me equivoque de chat 😊,otros,otros_34
+237,Buenas noches la mochila llego roto,reclamo,reclamo_02
+238,hola buenas quiero 5 el teclado xfa,pedido,pedido_00
+239,buen dia no se como usar el reloj ? 😅,soporte,soporte_04
+240,hola amiga hacen envios a provincia porfa ❤️,envio,envio_03
+241,Hola a que hora pasa el motorizado x los pinos gracias,envio,envio_23
+242,te quedan un parg racias de antemano,disponibilidad,disponibilidad_13
+243,amiga quiero el de color marron talla 41,pedido,pedido_10
+244,joven que colores tienes de la lampara led,disponibilidad,disponibilidad_20
+245,hola amiga tienes las zapatillassss en tienda fisica por favor,disponibilidad,disponibilidad_21
+246,amiga puedo pagar cno efectivo,pago,pago_20
+247,hola amiga agregale la casaca a mi pedido 😬,pedido,pedido_13
+248,oye a cuanto lo dejas xfa?,precio,precio_16
+249,disculpa aun esta el polo oversize de la foto bendiciones,disponibilidad,disponibilidad_26
+250,sorry 😊,otros,otros_35
+251,hola sigueeee disponible lo de la publicacion pls,disponibilidad,disponibilidad_10
+252,oye los audifonos inalambricos vino fallado? ✅,reclamo,reclamo_07
+253,disculpa info de precio porfa,precio,precio_13
+254,Oye el delivery a lardeo cuanto es?,envio,envio_05
+255,necesito factura con ruc ? 👍,soporte,soporte_21
+256,Buenas noches precio porfaa por favor?,precio,precio_19
+257,¿buenas tardes hay de otra marcaaaa ?? 😅,disponibilidad,disponibilidad_22
+258,hasta que hora hacennnn delivery bendiciones,envio,envio_21
+259,Joven dan boleta o facturaa porfa 😢,soporte,soporte_20
+260,Cuanto cuesta el short gracias de antemano,precio,precio_00
+261,Dale,otros,otros_09
+262,señito aun hay stock de el polo oversize pls,disponibilidad,disponibilidad_03
+263,¿ya cancele el saldo?,pago,pago_10
+264,buen dia hay disponible ellll protector de pantalla gracias de antemano,disponibilidad,disponibilidad_07
+265,Holaa no se como usar el teclado,soporte,soporte_04
+266,disculpa ya te pase x transfeerncia,pago,pago_01
+267,hola te yapee el adelanto !!,pago,pago_09
+268,hola buenas ya se agoto el protector de pantalla saludos? 👍,disponibilidad,disponibilidad_17
+269,Perfecto?,otros,otros_11
+270,sorryy,otros,otros_35
+271,oye no es lo q pedi,reclamo,reclamo_09
+272,🙏 😡,otros,otros_14
+273,quiero mi devolucion pls?,reclamo,reclamo_08
+274,Joven me mandas fotos de lo que tienes de el polo oversize,disponibilidad,disponibilidad_24
+275,¿JAJAJA? ✅,otros,otros_12
+276,Ya transferi a tu cuenta efectivo por favor,pago,pago_23
+277,hola quiero media docena para regalo,pedido,pedido_17
+278,queeee bontio todo?,otros,otros_30
+279,ETSAN CONTRATANDO PERSONAL 😢,otros,otros_20
+280,A CUANTO LO DEJAS SALUDOS?,precio,precio_16
+281,HOLA,otros,otros_00
+282,"ME LO LLEVO, COMO HAGO PLS 😡",pedido,pedido_09
+283,hola amiga puedo pagar co ntransferencia xfa,pago,pago_20
+284,me separas las ojotas en beige por favor,pedido,pedido_01
+285,buenas te mande 120 soles x efectivo,pago,pago_06
+286,aimga hay disponible las sandalias,disponibilidad,disponibilidad_07
+287,buen dia cuanto es lo menos xfaa,precio,precio_12
+288,sorryyyy? 😬,otros,otros_35
+289,hola amiga cuanto me sale el polo oversize talla 40 ? 👍,precio,precio_18
+290,muchas gracias 😡,otros,otros_05
+291,¿listo?,otros,otros_08
+292,l opensare?,otros,otros_25
+293,buenas noches el delivery llega hasta laaaa puerta gracias de antemano,envio,envio_18
+294,disculpa ya hice la transferencia saludos?,pago,pago_04
+295,disculpa esta en oferta la lampara led xfa?,precio,precio_22
+296,buenas esta en oferta la blusa pls,precio,precio_22
+297,Buenas noches el precio de la publicacion es real,precio,precio_15
+298,Oye me mandas fotos de lo que tienes de las medias pls? 😬,disponibilidad,disponibilidad_24
+299,Buenas tardes el delivery llega hasta la puerta bendiciones,envio,envio_18
+300,disculpa cuanto sta la cartera por favor 😊,precio,precio_04
+301,hola amiga agregale el case a mi pedido bendiciones? ✅,pedido,pedido_13
+302,me lo pueden entregar hoy porfa,envio,envio_09
+303,¿buenas tardes a cuanto loooo dejas ??,precio,precio_16
+304,la app de al lampara led no sincroniza pls,soporte,soporte_12
+305,"amigo meeee lo llevo, como hago lps",pedido,pedido_09
+306,Tienes instagram?,otros,otros_37
+307,q valor tiene las ojotas porfa,precio,precio_06
+308,¿oye ya se agoto las sandalias !!?,disponibilidad,disponibilidad_17
+309,amigo el precio de la publicacion es real,precio,precio_15
+310,holaa quiero comprar las sandalias porfa?,pedido,pedido_14
+311,me lo pueden entregar el fin de semana !!?,envio,envio_09
+312,SEÑITO HAY STOCK POR FA 😅,disponibilidad,disponibilidad_15
+313,"joven ya deposite, revisa porfa",pago,pago_05
+314,amigo lo quiero pa manana ?,pedido,pedido_02
+315,buen dia cuanto cuesta e lplan de spotify !!?,precio,precio_00
+316,muchasss gracias 🙏,otros,otros_05
+317,"amiga lo compro, me mandas la casaca dee cuero a huanchaco bendiciones 🤔",pedido,pedido_21
+318,¿buenas listo ya pague gracias de antemano? 🙏,pago,pago_02
+319,Señito tiene garantia el mouse gamer porfa,soporte,soporte_06
+320,Buen dia las zapatillas blancas llego roto porfa,reclamo,reclamo_02
+321,HOLA QUIERO COMPRAR EL BUZOO ?,pedido,pedido_14
+322,Amiga ya se agoto el reloj pls,disponibilidad,disponibilidad_17
+323,buen dia me pasas el precio de el polo oversize plsss,precio,precio_07
+324,Amiga el delivery llega hasta la puerta ?,envio,envio_18
+325,Buenas noches precio? !!,precio,precio_27
+326,confirmo el pedido de el labial matte bendiciones 😡,pedido,pedido_12
+327,amiga precio de el bloqueador saludos,precio,precio_02
+328,a que hoar atienden,otros,otros_15
+329,hola precio x mayor de la blusa,precio,precio_10
+330,"hola buenas ya deposite, revisa porfa",pago,pago_05
+331,buenast ardes ya cancele el saldo por fa,pago,pago_10
+332,disculpa el delivery a el golf cuanto es porfa?,envio,envio_05
+333,buenas que precio tiene las ojotas gracias,precio,precio_03
+334,oye cuanto seria por tres ❤️,precio,precio_09
+335,Buenass noches tienes el short original ?,disponibilidad,disponibilidad_11
+336,hola amiga el q sale en la foto cuanto sta por fa,precio,precio_25
+337,buenas te quedan una docena x favor?,disponibilidad,disponibilidad_13
+338,"buen dia ya me decidi, quiero la fundaaa del iphone ?",pedido,pedido_23
+339,HAY DE OTRA MARCA PORFA,disponibilidad,disponibilidad_22
+340,buenas ahy en plomo o solo en verde 🤔,disponibilidad,disponibilidad_12
+341,Amiga el delivery llega hasta la peurta !!,envio,envio_18
+342,Buen dia cual es el costo de el case bendiciones,precio,precio_23
+343,Pesimo servicio,reclamo,reclamo_06
+344,DISCULPA CUANTO CUESTA EL PLAN DE SPOTIFY,precio,precio_00
+345,aceptan edposito bcp,pago,pago_19
+346,no se como usar el smartwatch xfa?,soporte,soporte_04
+347,amiga puedo pagar con bbva bendiciones,pago,pago_20
+348,ahi va el comprobante gracias de antemano,pago,pago_12
+349,buenas tardes cuanto seria por tres bendiciones,precio,precio_09
+350,joven precio porfa bendiciones,precio,precio_19
+351,Oye voy a denunciarr bendiciones 🤔,reclamo,reclamo_15
+352,Amigo ya te yapee xfa 😢,pago,pago_00
+353,buen dia hacen entregas contraentrega en florencia de mora por fa,envio,envio_20
+354,Señito envian por shalom gracias de antemanoo,envio,envio_04
+355,amigo el q sale en la foto cuanto esta saludos,precio,precio_25
+356,"Amigo no me funciona, como lo configuro !! 🙂",soporte,soporte_00
+357,¿buenas tardes anotame 2 de la gorra porfa?,pedido,pedido_08
+358,buen dia separame el ultimo gracias de antemano,pedido,pedido_16
+359,vendes al por mayor para negocio?,otros,otros_38
+360,deseo adquirir el bloqueador gracias 😊,pedido,pedido_22
+361,Amigo precio de el set de brochas por favor,precio,precio_02
+362,Amiga a cuanto lo dejas gracias de antemano?,precio,precio_16
+363,Holaa el delivery llega hasta la puerta ?,envio,envio_18
+364,buenas tardes el delivery a alto trujillo cuanto es gracias,envio,envio_05
+365,joven a que numero yapeo saludos,pago,pago_18
+366,ESTAN ATENDIENODO ✅,otros,otros_17
+367,hola buenas hacen envios a provincia saludos?,envio,envio_03
+368,oye todavia lo tienes porfa?,disponibilidad,disponibilidad_16
+369,Cuando te llega stock de el case,disponibilidad,disponibilidad_08
+370,"lo compro, me mandas el smartwatch a san andres ?",pedido,pedido_21
+371,amiga confirmame si te llego el pago,pago,pago_17
+372,buennnn dia cuanto me sale las sandalias talla 40?,precio,precio_18
+373,señito ya esta en camino !! 😡,envio,envio_22
+374,¿hola no es lo que pedi gracias?,reclamo,reclamo_09
+375,hola amiga necesito factura con ruc saludos,soporte,soporte_21
+376,el delivery a huanchaco cuanto es porfa,envio,envio_05
+377,El que saleee en la foto cuanto sta bendiciones,precio,precio_25
+378,TODAVIA LO TIENESSSS POR FAVOR,disponibilidad,disponibilidad_16
+379,¿Q BONITO TODO? ❤️,otros,otros_30
+380,Hola amiga q valor tiene el short pls 😢,precio,precio_06
+381,Buenas cuanto me sale las zapatillas blancas talla s xfa?,precio,precio_18
+382,👍,otros,otros_13
+383,Joven llego mojado el paquete pls,reclamo,reclamo_20
+384,¿señito cuanto es lo menos?,precio,precio_12
+385,buenas noches pagado ✅ porfa 🔥,pago,pago_14
+386,HOLA PAGUE 120 CONFIRMA X FAVOR,pago,pago_07
+387,Señito quiero el de color plomo talla 39 saludos ✅,pedido,pedido_10
+388,Amiga cuanto sale el bloqueador en blanco bendiciones 😊,precio,precio_08
+389,amiga cuanto cuesat la plancha de cabello gracias?,precio,precio_00
+390,¿holaa precio por mayor de los audifonos inalambricos por fa? 🙏,precio,precio_10
+391,"lo compro, me mandas el jean a la noria ?",pedido,pedido_21
+392,joven a que hora llega gracias de antemano,envio,envio_06
+393,Disculpa a que numero yapeo porfa 🙂,pago,pago_18
+394,precio?,precio,precio_27
+395,Llega el fin de semana a alto trujillo bendiciones,envio,envio_14
+396,"hola, como estas 😢",otros,otros_39
+397,holaa lo quiero para paasdo manana ?,pedido,pedido_02
+398,buen dia listo ya pague !!? 😊,pago,pago_02
+399,okkk? 😢,otros,otros_06
+400,listo ya pague !!,pago,pago_02
+401,buen dia cuando llega mi pedido gracias 😊,envio,envio_02
+402,disculpa sigue disponible lo de la publicacion por favor?,disponibilidad,disponibilidad_10
+403,amigac uando te llega stock de el short?,disponibilidad,disponibilidad_08
+404,Hola que modelos tienes pls,disponibilidad,disponibilidad_23
+405,disculpa se puede cambiar de talla xfa,soporte,soporte_13
+406,Hastaa hora no me llega nada,reclamo,reclamo_00
+407,A q hora llega x favorrr,envio,envio_06
+408,buen dia va a volver a llegar el buzo,disponibilidad,disponibilidad_18
+409,Amiga llego el bloqueador en marron x favor,disponibilidad,disponibilidad_06
+410,lo pensare?,otros,otros_25
+411,Hola amiga cual es el costo de el buzo gracias de antemano,precio,precio_23
+412,Buenas nochess hay en azul o solo en lila por favor,disponibilidad,disponibilidad_12
+413,quiero hacer un pedido ?,pedido,pedido_07
+414,oye como vinculo el smartwatch al celular gracias de antemano,soporte,soporte_05
+415,amiga me pasas el manual de los audifonos inalambricos porfa,soporte,soporte_08
+416,¿buenas cambia mi pedido a talla 40 porfa?,pedido,pedido_18
+417,hola buenas separame el ulitmoo pls,pedido,pedido_16
+418,buenas q precio x mayor,precio,precio_30
+419,hola buenas ya salio mi pedidoooo pls 😡,envio,envio_07
+420,buenas tardes precio de el mouse gamer xfa,precio,precio_02
+421,Holaa pagado ✅ pls,pago,pago_14
+422,Holaa puedo recoger en tienda gracias de antemano,envio,envio_11
+423,¿gracias?,otros,otros_04
+424,Oye se puede cambiar de talla,soporte,soporte_13
+425,oye como se conecta el smartwatch saludos ❤️,soporte,soporte_01
+426,buenas tienes la gorra en tienda fisica saludos,disponibilidad,disponibilidad_21
+427,buenas aun hay stock de las zapatillas gracias,disponibilidad,disponibilidad_03
+428,Joven ya salio mi pedido gracias de antemano?,envio,envio_07
+429,oye quiero una docena las zapatillas blancas pls,pedido,pedido_00
+430,Oye cuanto? ?,precio,precio_28
+431,buenas noches ya te yapee saludos? ❤️,pago,pago_00
+432,¿disculpa ya transferi a tu cuenta transferencia?,pago,pago_23
+433,hola hacen entregas en moche saludos,envio,envio_10
+434,buenas agregaleee el set de brochas a mi pedido 😅,pedido,pedido_13
+435,buenas noches es una estafa su pagina xfa,reclamo,reclamo_19
+436,buenas noches cada cuanto se aplica el set de brochas bendiciones?,soporte,soporte_16
+437,¿buen dia envian por shalom pls? 🙂,envio,envio_04
+438,¿🙏?,otros,otros_14
+439,Disculpa hacen entregas contraentrega en salaverry ?,envio,envio_20
+440,buenas noches el precio de laa publicacion es real xfa,precio,precio_15
+441,me separas el reloj en rojo?,pedido,pedido_01
+442,hola a cuantooo los audifonos inalambricos !!?,precio,precio_01
+443,disculpa nadie me contesta gracias de antemano,reclamo,reclamo_18
+444,q valor tiene el serum 😡,precio,precio_06
+445,señito puedo recoger e ntienda?,envio,envio_11
+446,hola precio?,precio,precio_27
+447,disculpa en cuanto tiempo me llega,envio,envio_15
+448,buen dia hasta que hora hacen delivery !!?,envio,envio_21
+449,tienes catalogo porfaaa,disponibilidad,disponibilidad_25
+450,Cuanto sale la blusa en verde ?,precio,precio_08
+451,¿joven cuanto??,precio,precio_28
+452,buen diaa devuelvanme mi plata,reclamo,reclamo_14
+453,Ya te escribo luego?,otros,otros_24
+454,SEÑITO ME APARTAS MEDIAA DOCENA DE EL VESTIDO PORFA SALUDOS,pedido,pedido_04
+455,Oye cuanto seria por una docena ?,precio,precio_09
+456,hola amiga ya se agoto el short ?,disponibilidad,disponibilidad_17
+457,buenas listo ya pague gracias de antemano?,pago,pago_02
+458,cambia mi pedido a talla m por favor 😬,pedido,pedido_18
+459,en cuanto tiempo me llega saludos,envio,envio_15
+460,tienes instagrammm,otros,otros_37
+461,luego te conifrmo?,otros,otros_26
+462,¿amiga me pasas el precio de el teclado bendiciones?,precio,precio_07
+463,Oyeee precio? gracias,precio,precio_27
+464,que modelos tienes porfa 🙏,disponibilidad,disponibilidad_23
+465,Hola 😅,otros,otros_00
+466,señito como se usa el serum ?,soporte,soporte_15
+467,Quien es,otros,otros_23
+468,hola amiga la app de el reloj no sincroniza,soporte,soporte_12
+469,hola es una estafa su pagina bendiciones,reclamo,reclamo_19
+470,amigaaaa puedo recoger en tienda ?,envio,envio_11
+471,buen dia ya te pague lo de las medias xfa?,pago,pago_15
+472,Buennnnd ia?,otros,otros_03
+473,Beunas tardes cuando llega mi pedido,envio,envio_02
+474,disculpa hay las ojotas talla s pls?,disponibilidad,disponibilidad_01
+475,joven hay el buzo talla 42,disponibilidad,disponibilidad_01
+476,BUENAS NOCHES QUE MODELOS TIENES 🔥,disponibilidad,disponibilidad_23
+477,disculpa como reseteo el cargador tipo c fxa?,soporte,soporte_18
+478,Señito cambia mi pedido a talla l pls?,pedido,pedido_18
+479,me mandas fotos de lo q tienes de la casaca de cuero gracias de antemano,disponibilidad,disponibilidad_24
+480,cuanto vale la crema hidratanteee gracias de antemnao,precio,precio_31
+481,hola buenas costo de la casaca y del envio a salaverry xfa,precio,precio_29
+482,buen dia q valor tiene los audifonos inalambricos,precio,precio_06
+483,buen dia me dan el numero de seguimiento,envio,envio_16
+484,amigo no me deja iniciar sesion en la cuenta de netflix,soporte,soporte_09
+485,señito quiero pedirrr las zapatillas blancas talla m?,pedido,pedido_03
+486,ya se agoto la cuenta de disney porfa,disponibilidad,disponibilidad_17
+487,Holaal istoooo ya pague,pago,pago_02
+488,Se puede cambiar de talla,soporte,soporte_13
+489,hola amiga cambia mi pedido a talla l !!,pedido,pedido_18
+490,¿ESTANNN ATENIDENDO?,otros,otros_17
+491,¿hola hola?,otros,otros_33
+492,Buen dia sigue disponible lo de la publicacion porfa,disponibilidad,disponibilidad_10
+493,Holaa me llego incompleto ??,reclamo,reclamo_17
+494,¿buenas noches?,otros,otros_32
+495,HOLA BUENAS A CUANTO LAS OJOTAS XFA,precio,precio_01
+496,Cuanto sale el parlante bluetooth en blanco saludos,precio,precio_08
+497,buen dia cuanto? gracias de antemano,precio,precio_28
+498,BUENAS TARDES ME INTERESA LAS MEDIAS LO QUIERO POR FAVOR,pedido,pedido_15
+499,hola amiga envian x olvaa ?,envio,envio_17
+500,es tu tienda? 😅,otros,otros_36
+501,hola amiga me mandas fotos de lo que tienes de el serum 🙏,disponibilidad,disponibilidad_24
+502,amigo me pasas elll precio de las sandalias saludos,precio,precio_07
+503,oye tienes el perfume original !!,disponibilidad,disponibilidad_11
+504,tienes catalogo !!,disponibilidad,disponibilidad_25
+505,Te yapee el adelanto pls,pago,pago_09
+506,buenas tardes donde queda suuu tienda,envio,envio_12
+507,BUENAS NOCHES PRECIO POR MAYOR DE EL CARGADOR TIPO C 🔥,precio,precio_10
+508,¿señito ya hice la transferencia porfa?,pago,pago_04
+509,buenas tardes como se lava el buzoo xfa ❤️,soporte,soporte_10
+510,Amigo hacen entregas en el golf ? 🙂,envio,envio_10
+511,Listo 👍,otros,otros_08
+512,hola amiga me pasas el manual de la plancha de cabello bendiciones,soporte,soporte_08
+513,joven precio por mayor de las sandalias,precio,precio_10
+514,Buenas tardes hasta que hora hacen delivery saludos,envio,envio_21
+515,amiga me mandas fotos de lo q tienes de las sandalias,disponibilidad,disponibilidad_24
+516,Oye cuanto vale el cargador tipo c gracias?,precio,precio_31
+517,Hola amiga q precio x mayor porfa?,precio,precio_30
+518,¿envian porrrr shalom porfa?,envio,envio_04
+519,señito info de precio,precio,precio_13
+520,hola amiga tienes las zapatillas blancas en tienda fisica xfa,disponibilidad,disponibilidad_21
+521,amigo quiero 4 para regalo xfa,pedido,pedido_17
+522,amiga llega manana a victor larco gracias,envio,envio_14
+523,Q bonito todo,otros,otros_30
+524,"Joven quiero 2, para sta tarde gracias de antemano?",pedido,pedido_20
+525,ES UNA ESTAFA SU PAGINA 😅,reclamo,reclamo_19
+526,¿buenas me interesa el plan de spotify lo quiero?,pedido,pedido_15
+527,joven anotame tres de las zapatillas,pedido,pedido_08
+528,Buen dia q modelos tienes gracias de antemano?,disponibilidad,disponibilidad_23
+529,buenass tardes me cobraron de mas,reclamo,reclamo_13
+530,Amigo a q hora llega saludos,envio,envio_06
+531,hola q valor tiene la plancha de cabello bendiciones,precio,precio_06
+532,buen dia envian por shalom !!,envio,envio_04
+533,buen dia te envio la capturaaa del efectivo xfa 👍,pago,pago_03
+534,buenas tardes en cuanto tiempo me llega ? 🤔,envio,envio_15
+535,¿jajajaaaa?,otros,otros_12
+536,joven precio por mayor dee el cargador tipo c porfa,precio,precio_10
+537,buenas noches me cotizas dos de el labial matte gracias de antemano,precio,precio_24
+538,¿disculpa se puede cambiar de talla bendiciones?,soporte,soporte_13
+539,hola buenas cuanto cuesta la crema hidratante,precio,precio_00
+540,sigues vendiendo,otros,otros_22
+541,hay disponible las ojotas,disponibilidad,disponibilidad_07
+542,buenas como reseteo el parlante bluetooth 😬,soporte,soporte_18
+543,beunas separame el ultimo gracias de antemano?,pedido,pedido_16
+544,Buenas ya esta en acmino,envio,envio_22
+545,Buenas tardes te yapee 35 revisa,pago,pago_16
+546,quiero comprar el perfume gracias de antemano,pedido,pedido_14
+547,hloa tienes el set de brochas en rosado xfa? 😅,disponibilidad,disponibilidad_00
+548,¿te yapee el adelanto pls?,pago,pago_09
+549,hola 😡,otros,otros_00
+550,buenas tardes a que numero yapeo,pago,pago_18
+551,holaa buenas costo de el short y del envio a mansiche gracias de antemano?,precio,precio_29
+552,¿buenas tardes me separas el labial matte en blanco?,pedido,pedido_01
+553,disculpa precio oprfaa,precio,precio_19
+554,me cotizas dos de los audifonos inalambricos,precio,precio_24
+555,amiga ya sta en camino porfa,envio,envio_22
+556,hola buenas como se carga los audifonos inalambricos pls 🔥,soporte,soporte_03
+557,necesito factura con ruc !!,soporte,soporte_21
+558,como se conecta la lampara led,soporte,soporte_01
+559,amiga los audifonos inalambricos se malogro al dia? 😬,reclamo,reclamo_16
+560,buenas hasta que hora hacen delivery gracias de antemano,envio,envio_21
+561,Señitoo deseo adquirir la casaca de cuero,pedido,pedido_22
+562,Hay stock !!?,disponibilidad,disponibilidad_15
+563,disculpa cuanto esta la lampara led,precio,precio_04
+564,Felicidades x la tienda?,otros,otros_31
+565,confirmame si te llego el pago saludos,pago,pago_17
+566,Buenas tardes el que sale en la foto cuanto est agracias,precio,precio_25
+567,"buenas noches ya me decidi, quiero las sandalias",pedido,pedido_23
+568,Ok?,otros,otros_06
+569,Holaa que modelos tienesss,disponibilidad,disponibilidad_23
+570,hola amiga me mandas fotos de lo que tienes de las zapatillas gracias,disponibilidad,disponibilidad_24
+571,"lo compro, me mandas el short a el bosque pls?",pedido,pedido_21
+572,hola buenas confirmo el pedido de las sandalias bendicionessss,pedido,pedido_12
+573,HOLA AMIGA DESEO ADQUIRIR EL MOUSE GAMER XFA 👍,pedido,pedido_22
+574,buenas nochesss uqiero pedir el jean talla 42 porfa,pedido,pedido_03
+575,¿holaa quiero pedir las ojotas talla 42 xfa?,pedido,pedido_03
+576,hola amiga envian x olva bendiciones,envio,envio_17
+577,Holaa ya te pagueeee lo de las medias gracias 😊,pago,pago_15
+578,¿ya pague y n ome responden !!?,reclamo,reclamo_05
+579,SEÑITO CUANTO ES LO MENOS ❤️,precio,precio_12
+580,"hola ya me decidi, quiero la cuenta de netflix pls",pedido,pedido_23
+581,¿disculpa me apartas 3 de el mouse gamer porfa gracias de antemano? 😊,pedido,pedido_04
+582,¿buenas tardes ya esta pagado la crema hidratante bendiciones?,pago,pago_08
+583,Hola amiga cuanto es lo menos,precio,precio_12
+584,felicidades por la tiendaa,otros,otros_31
+585,tienes en talla s xfa,disponibilidad,disponibilidad_05
+586,Amigo llego los audifonos inalambricos en rosado,disponibilidad,disponibilidad_06
+587,Buenas tardes ya te yapee xfa,pago,pago_00
+588,Hola amiga tienes en talla 37 x fa?,disponibilidad,disponibilidad_05
+589,Buenas preciop orfa gracias de antemano?,precio,precio_19
+590,joven info de precio !!,precio,precio_13
+591,amiga va a volver a llegar la plancha de cabello saludossss? 😬,disponibilidad,disponibilidad_18
+592,¿hola amiga info de precio xfa?,precio,precio_13
+593,gracaisss 😬,otros,otros_04
+594,¿buenas noches voy a denunciar ??,reclamo,reclamo_15
+595,Buenas puedo recoger en tienda saludos?,envio,envio_11
+596,señito quiero 1 la grora saludos,pedido,pedido_00
+597,llego la casaca de cuero ennn rojo gracias 👍,disponibilidad,disponibilidad_06
+598,"Amiga lo comrpo, me mandas el vestido a el bosque xfa",pedido,pedido_21
+599,señito me interesa al casaca lo quieroooo !! 😅,pedido,pedido_15
+600,Hola aun hay stock de la casaca saludos? 😅,disponibilidad,disponibilidad_03
+601,Buenas tardes confirmame si te llego el pago gracias?,pago,pago_17
+602,Tienen otra pagina?,otros,otros_18
+603,¿buenass noches en cuanto tiempo me llega?,envio,envio_15
+604,amig ome cobraron de mas,reclamo,reclamo_13
+605,¿señito llega manana a el porvenir?,envio,envio_14
+606,"buenas tardes mel o llevo, como hago",pedido,pedido_09
+607,HOLA TIENES LA CASACA DE CUERO ORIGINAL PLS? 😬,disponibilidad,disponibilidad_11
+608,buenas el delivery a huanchaco cuanto es?,envio,envio_05
+609,holaa no se parece a la foto,reclamo,reclamo_21
+610,¿hay stock gracias de antemano?,disponibilidad,disponibilidad_15
+611,buenas noches lo quiero para el sabado !!?,pedido,pedido_02
+612,cuando llega mi pedido gracias,envio,envio_02
+613,cuanto seria x 3 gracias de antemano,precio,precio_09
+614,A que hora pasa el motorizado por mansiche,envio,envio_23
+615,Hola aceptan depositoooo bcp gracias,pago,pago_19
+616,Hola amiga aun sta el buzo de la foto bendiciones,disponibilidad,disponibilidad_26
+617,¿hola ya te pasee por yape saludos?,pago,pago_01
+618,hola amiga a q numeroooo yapeo 🔥,pago,pago_18
+619,Buenas meee interesa el cargador tipo c lo quiero?,pedido,pedido_15
+620,Buenas hacen entregas contraentrega en la esperanza,envio,envio_20
+621,y cuanto cuesta el de color azul ?,precio,precio_21
+622,Señito confirmo el pedido de los audifonos inalambricos !!,pedido,pedido_12
+623,Hola buenas y cuanto cuesta el de color plomo gracias,precio,precio_21
+624,oye dame 1 las sandalias para el sabado bendiciones?,pedido,pedido_11
+625,buenas noches el que sale en la foto cuanto esta,precio,precio_25
+626,oye q colores tienes de las ojotas pls?,disponibilidad,disponibilidad_20
+627,buen dia precio por mayor deeee la cartera xfa,precio,precio_10
+628,el que slae en la foto cuanto esta ?,precio,precio_25
+629,hola holaaa,otros,otros_33
+630,¿amiga se puede cambiar de talla xfa?,soporte,soporte_13
+631,Buenas tardes cuanto sta las sandalias pls,precio,precio_04
+632,oye cuanto es lo menos xfa 🤔,precio,precio_12
+633,buenas esta en oferta la gorra,precio,precio_22
+634,holaa tienes la talla s en lila pls,disponibilidad,disponibilidad_19
+635,amiga precio de el jean gracias de antemano,precio,precio_02
+636,buen dia me dan el numero de seguimiento !!,envio,envio_16
+637,jajaja ❤️,otros,otros_12
+638,hola cuanto es lo menso !!? 👍,precio,precio_12
+639,¿luego te confirmo?,otros,otros_26
+640,joven confirmame si te llegoo el pago gracias?,pago,pago_17
+641,hola tienes la cuenta de netflix original por favor,disponibilidad,disponibilidad_11
+642,como seeee usa el serum,soporte,soporte_15
+643,qqqq bonito todo?,otros,otros_30
+644,Oye quiero hacer un pedido saludos 😬,pedido,pedido_07
+645,"señito ya deposite, revisa porfa bendiciones",pago,pago_05
+646,Amigo me cotizas 2 de el parlante bluetooth 🔥,precio,precio_24
+647,Señito q precio x mayor 🙂,precio,precio_30
+648,Gracias,otros,otros_04
+649,a q hoar atienden,otros,otros_15
+650,hola separamelo hastaaaa manana xfa?,pedido,pedido_06
+651,disculpa cuanto cuesta el set de brochas saludos,precio,precio_00
+652,oye a cuanto la lampara led ?,precio,precio_01
+653,disculpa cual es el costo de el polo oversize saludos,precio,precio_23
+654,hola buenas cuanto seria por 4 porfa,precio,precio_09
+655,HOLA AMIGA ENVIAN POR SHALOM POR FA,envio,envio_04
+656,¿disculpa envian x olva?,envio,envio_17
+657,¿holaa ahi va el comprobante x favor?,pago,pago_12
+658,el motorizado nunca llego !! 🤔,reclamo,reclamo_12
+659,COMO SE USA EL SERUM PORFA,soporte,soporte_15
+660,buenas y cuanto cuesta el de color rojo pls,precio,precio_21
+661,buenas pase el yape hace rato,pago,pago_22
+662,Ya te pague lo de el perfume xfa 😅,pago,pago_15
+663,Amigo pase el yape hace rato gracias?,pago,pago_22
+664,amiga ya se agoto la blusa,disponibilidad,disponibilidad_17
+665,hola buenas aceptan yape gracias de antemano,pago,pago_19
+666,Amiga ya esta pagado la gorra,pago,pago_08
+667,¿llega esta tarde a los pinos?,envio,envio_14
+668,Disculpaaaa el q sale en la foto cuanto sta,precio,precio_25
+669,todavia lo tienessss xfa,disponibilidad,disponibilidad_16
+670,hola amiga envie el voucherrrr,pago,pago_13
+671,oye ya te pase x plin !! 😬,pago,pago_01
+672,PRECIO PORFA X FAVOR 🤔,precio,precio_19
+673,Holaaaa amiga confirmame si te llego el pago gracias,pago,pago_17
+674,quiero pedir la casaca talla 38 ?? 🙏,pedido,pedido_03
+675,muchas graicas,otros,otros_05
+676,en vezz de azul quiero beige saludos,pedido,pedido_19
+677,buenas aceptan transferencia gracias d eantemano,pago,pago_19
+678,holaa el set de brochas llego roto saludos,reclamo,reclamo_02
+679,cuanto sale la casaca de cuero en plomo ?,precio,precio_08
+680,holaa quiero comprar el set de brochas?,pedido,pedido_14
+681,hola amiga quiero comprar el plan de spotify 😢,pedido,pedido_14
+682,Ya salio mi pedido saludos?,envio,envio_07
+683,Cuanto cuesta el short por favor,precio,precio_00
+684,El delivery a san andres cuanto es,envio,envio_05
+685,"ya deposite, revisa porfa",pago,pago_05
+686,hola amiga a como el par,precio,precio_05
+687,holaa te mande 150 soles por plin pls,pago,pago_06
+688,ya te escribo luego,otros,otros_24
+689,estan atendiendo ✅,otros,otros_17
+690,¿holaa cuanto? bendiciones?,precio,precio_28
+691,Señito llego mojado el paquete gracias de antemano?,reclamo,reclamo_20
+692,TODAVIA LO TIENES POR FA,disponibilidad,disponibilidad_16
+693,Como se aplica el perfume gracias?,soporte,soporte_11
+694,buenas tardes a como el pa rgracias,precio,precio_05
+695,buenas tardes pagado ✅ bendiciones 😊,pago,pago_14
+696,¿buenas tardes envie el voucher xfa?,pago,pago_13
+697,devuelvanme mi plata gracias de antemano,reclamo,reclamo_14
+698,HOLA BUENAS VA A VOLVER A LLEGAR LOS AUDIFONOS INALAMBRICOS GRACIAS DE ANTEMANO 😅,disponibilidad,disponibilidad_18
+699,holaa tienes el serummm original,disponibilidad,disponibilidad_11
+700,Tienes precio por docena gracias de antemano,precio,precio_17
+701,PUEDO PAGAR CON EFECTIVO,pago,pago_20
+702,no me deja iniciar sesion en la cuenta de netflix?,soporte,soporte_09
+703,me separas el vestido en lila 🔥,pedido,pedido_01
+704,buen dia pesimo servicio x fa? 🙏,reclamo,reclamo_06
+705,señito hacen delivery a santa maria ?,envio,envio_00
+706,oye ya esta en camino pls 🤔,envio,envio_22
+707,DISCULPA YA SE AGOTO EL SET DE BROCHAS BENDICIONES 😡,disponibilidad,disponibilidad_17
+708,¿oye confirmo el pedido de las zapatillas saludos?,pedido,pedido_12
+709,Joven en cuanto tiempo me llega ?,envio,envio_15
+710,hacen cambios si noooo me queda?,soporte,soporte_19
+711,hola amiga a como el par pls,precio,precio_05
+712,"lo compro, me mandas las zapatillas blancas a san andres",pedido,pedido_21
+713,¿sorry? ✅,otros,otros_35
+714,Hola la app de el cargador tipo c no sincroniza pls,soporte,soporte_12
+715,Atienden los domignos,otros,otros_16
+716,buenas noches tienes la talla 36 en azul,disponibilidad,disponibilidad_19
+717,buenas tardes hay disponible la blusa,disponibilidad,disponibilidad_07
+718,buenas tardes me lo pueden entregar pasado manana?,envio,envio_09
+719,cuanto? gracias,precio,precio_28
+720,Amiga hay disponible la lampara led gracias,disponibilidad,disponibilidad_07
+721,hola el smartwatch se malogro al dia porfa,reclamo,reclamo_16
+722,¿quiero pedir el polo oversize talla m porfa?,pedido,pedido_03
+723,Sigues vendiendo? 🙂,otros,otros_22
+724,Me separas el vestido en rosado saludos,pedido,pedido_01
+725,holaa cuanto se lo menos saludos,precio,precio_12
+726,Hola amiga el mouse gamer vino fallado,reclamo,reclamo_07
+727,Buenas precio de la casaca ?,precio,precio_02
+728,buenass como se lava la blusa,soporte,soporte_10
+729,amigo te pago cnotraentrega o adelantado saludos,pago,pago_21
+730,señito me mandaron otra talla pls,reclamo,reclamo_03
+731,oye la app de el parlante bluetooth no sincroniza saludos ✅,soporte,soporte_12
+732,buenas noches como hago unc ambio xfa,soporte,soporte_14
+733,cuanto me sale la casaca de cuero talla 38 porfa,precio,precio_18
+734,ya te yapee,pago,pago_00
+735,me cobraron de mas,reclamo,reclamo_13
+736,amigo que precio tiene el jean 🔥,precio,precio_03
+737,hola hola,otros,otros_33
+738,Holaa hay las sandalias talla 38 bendiciones,disponibilidad,disponibilidad_01
+739,Joven todavia lo tienes xfa,disponibilidad,disponibilidad_16
+740,holaa deseo adquirir la cartera por favor,pedido,pedido_22
+741,tienes la mohcilaaaa para entregar en san andres !!,disponibilidad,disponibilidad_14
+742,¿amigo a q hora llega? 😅,envio,envio_06
+743,Buenas tardes el que sale en la foto cuatno esta xfa,precio,precio_25
+744,buenas tienes las zapatillas original gracias,disponibilidad,disponibilidad_11
+745,cambia mi pedido a talla l xfa,pedido,pedido_18
+746,disculpa todavia lo tienes x favor,disponibilidad,disponibilidad_16
+747,Buenass tardes,otros,otros_02
+748,señito cuanto demora en llegar a ell bosque bendiciones,envio,envio_01
+749,¿cuanto me sale la casaca talla s bendiciones?,precio,precio_18
+750,Felicdiades por laaa tienda?,otros,otros_31
+751,Hola buenas separame el ultimo?,pedido,pedido_16
+752,vendes al por mayor pa negocio 😡,otros,otros_38
+753,Holaa el precio de la publicacion es real 🙏,precio,precio_15
+754,buenas noches hacen entregas contraentrega en el centroooo pls,envio,envio_20
+755,oye lo quiero pa el lunes,pedido,pedido_02
+756,hola buenas puedo recoger en tienda porfa,envio,envio_11
+757,"amigo ya me decidi, quiero la funda del iphone ?",pedido,pedido_23
+758,¿buenassss noches q precio tiene los audifonos inalambricos?,precio,precio_03
+759,oye como seee carga el smartwatch,soporte,soporte_03
+760,oye ya se agotoo la lampara led,disponibilidad,disponibilidad_17
+761,¿agregale laaa blusa a mi pedido por favor?,pedido,pedido_13
+762,Hola amiga como se carga el mouse gamer xfa,soporte,soporte_03
+763,SIGUE AL MISMO PRECIO LAS MEDIAS?,precio,precio_26
+764,¿quiero pedir la casaca de cuero talla m?,pedido,pedido_03
+765,joven costo de el perfume y del envio a la esperanza gracias,precio,precio_29
+766,hola amiga te acabo de plinear,pago,pago_11
+767,joven quiero 4 para regalo bendiciones 🙏,pedido,pedido_17
+768,bune dia todavia lo tienes,disponibilidad,disponibilidad_16
+769,Muchas graciass,otros,otros_05
+770,"me lo llevo, como hago xfa? ✅",pedido,pedido_09
+771,señito hay disponible el serum pls 😢,disponibilidad,disponibilidad_07
+772,señito te mande 59 soles por transferencia xfa?,pago,pago_06
+773,Hola buenas me apartassss 1 de la casaca porfa?,pedido,pedido_04
+774,amiga confirmame si te llego el pago gracias 😬,pago,pago_17
+775,amigo confirmo el pedido de el protector de pantalla ?,pedido,pedido_12
+776,hola buenas hacennnn entregas en la esperanza,envio,envio_10
+777,Holaaaa hola,otros,otros_33
+778,precio de el set de brochas bendiciones,precio,precio_02
+779,buen dia te mande 59 soles x tarjeta porfa,pago,pago_06
+780,buen dia el precio de la publicacion ess real xfa,precio,precio_15
+781,hola buenas lo quiero para el fin de semana x favor?,pedido,pedido_02
+782,Cuanto demora en llegar a lared o!!?,envio,envio_01
+783,estan contratando personal,otros,otros_20
+784,señito listo ya pague gracias,pago,pago_02
+785,Hola me lo pueden entregar el sabado porfa?,envio,envio_09
+786,amiga te yapee el adelanto saludos,pago,pago_09
+787,sigue disponible lo de la publicacion ?,disponibilidad,disponibilidad_10
+788,Buenas noches a cuanto el buzo xfa,precio,precio_01
+789,disculpa separamelo hasta el lunes 🔥,pedido,pedido_06
+790,Holaa hacen entregas contraentrega en el porvenir bendiciones,envio,envio_20
+791,Holaa en cuanto tiempo me llega,envio,envio_15
+792,Buenas atrdes,otros,otros_02
+793,HOLAA YA TE PAGUE LO DE EL MOUSE GAMER POR FA,pago,pago_15
+794,Señito tienes la talla talla unica en beige gracias,disponibilidad,disponibilidad_19
+795,ya esta en camino pls 🤔,envio,envio_22
+796,Disculpa llego las ojotas en rosado,disponibilidad,disponibilidad_06
+797,holaa ya rtansferi a tu cuenta interbank gracias de antemano 🙂,pago,pago_23
+798,Pagado ✅ x favor?,pago,pago_14
+799,¿ya te escribo luego?,otros,otros_24
+800,"señito ya deposite, revisa porfa pls 👍",pago,pago_05
+801,¿buen dia hacen delivery a mansiche?,envio,envio_00
+802,va a volver a llegar las ojotas ? 😬,disponibilidad,disponibilidad_18
+803,hola amiga el envio es gratis !!,envio,envio_13
+804,señito que colores tienes de el buzo bendiciones,disponibilidad,disponibilidad_20
+805,Hola buenas como se usa el serum,soporte,soporte_15
+806,hola me mandas fotos de lo q tienes de el tecldao,disponibilidad,disponibilidad_24
+807,buenas tardes me cotizas 3 de la blusa ??,precio,precio_24
+808,Costo de el case y del envio a la noria xfa,precio,precio_29
+809,el q sale en la foto cuanto sta,precio,precio_25
+810,hola buenas precio?,precio,precio_27
+811,me pasas el precio de las zapatillas blancas gracias ✅,precio,precio_07
+812,Buenas hacen descuento si llevo dos,precio,precio_11
+813,hola amiga llega el sabado a moche bendiciones,envio,envio_14
+814,me cotizas 1 de el short gracias,precio,precio_24
+815,Ya se agoto el polo oversize,disponibilidad,disponibilidad_17
+816,hola buenas voy a denunciar ?,reclamo,reclamo_15
+817,buen dia se puede cambiar de talla gracias,soporte,soporte_13
+818,disculap hayy en rojo o solo en azul xfa,disponibilidad,disponibilidad_12
+819,quien es 👍,otros,otros_23
+820,señito envie el voucher bendiciones?,pago,pago_13
+821,¿buenas cuanto seria por tres porfa?,precio,precio_09
+822,atienden los domingos?,otros,otros_16
+823,tienes instagram 😢,otros,otros_37
+824,disculpa pagado ✅ pls 😢,pago,pago_14
+825,oye precio de las ojotas pls 🙏,precio,precio_02
+826,Estan contratando personal 😅,otros,otros_20
+827,buen dia hay stock pls,disponibilidad,disponibilidad_15
+828,Buen dia puedo cambiar la direccion de entrega?,envio,envio_24
+829,señito como hago un cambio gracias d eantemano,soporte,soporte_14
+830,¿buenas noches puedo recoger en tienda ?? 😅,envio,envio_11
+831,hola amiga a como el par? 😡,precio,precio_05
+832,hola buenas donde queda su tienda xfa,envio,envio_12
+833,¿buenas noches cuanto me sale la casaca de cuero talla l?,precio,precio_18
+834,me equivoque de chat? 🙏,otros,otros_34
+835,Holaa pagado ✅,pago,pago_14
+836,buenas tardes precio? ?,precio,precio_27
+837,HOLAA Q PRECIO X MAYOR GRACIAS,precio,precio_30
+838,Buenas cuanto? saludos?,precio,precio_28
+839,Amigo por donde viene el motorizado gracias de antemano,envio,envio_08
+840,amiga yaaaas alio mi pedido porfa 😢,envio,envio_07
+841,hola buenas deseo adquirir la funda del iphone porfa,pedido,pedido_22
+842,hola nadie me contesta !!,reclamo,reclamo_18
+843,buenasss tienes precio x docena,precio,precio_17
+844,amiga seaprame el ultimo xfa?,pedido,pedido_16
+845,amigo como hago un cambio,soporte,soporte_14
+846,buenas noches el precio de la publicacion es real gracias,precio,precio_15
+847,"Oye ya me decidi, quiero el plan de spotify gracias 😡",pedido,pedido_23
+848,Buenas noches hacen descuento si llevo tres !!?,precio,precio_11
+849,¿buen dia tienes precio xx docena porfa?,precio,precio_17
+850,holaa a cuanto lo dejas ?,precio,precio_16
+851,joven est aen oferta la plancha de cabello xfa,precio,precio_22
+852,Buenas tardes teeee mande 89 soles x bbva gracias,pago,pago_06
+853,¿buenas tardes cuanto vale el polo oversize? ❤️,precio,precio_31
+854,todavia tienes en lila,disponibilidad,disponibilidad_02
+855,buenas tardes cuanto demora en llegar a primavera pls,envio,envio_01
+856,oye puedenn dejarlo en la porteria,envio,envio_19
+857,buenas noches ya te pase por efectivo,pago,pago_01
+858,buenas tardes hay disponible los audifonos inalambricos bendiciones?,disponibilidad,disponibilidad_07
+859,vendse allll x mayor pa negocio,otros,otros_38
+860,buenas aun hay stock de el polo oversize gracias,disponibilidad,disponibilidad_03
+861,oye cuanto es lo menos ?? 😅,precio,precio_12
+862,Señito agregale la funda del iphone a mi pedido porfa,pedido,pedido_13
+863,¿despuesp aso?,otros,otros_28
+864,hola tienes la blusa en tienda fisica xfa,disponibilidad,disponibilidad_21
+865,disculpa aceptan plin porfaa,pago,pago_19
+866,CUANTO VALE LA LAMPARA LED !!?,precio,precio_31
+867,"Joven quiero 2, para pasado manana",pedido,pedido_20
+868,buenas tardesss,otros,otros_02
+869,disculpa el bluetooth no se empareja gracias de antemano,soporte,soporte_17
+870,amigo cual es el costo de el jean porfa,precio,precio_23
+871,quien es? 🤔,otros,otros_23
+872,disculpa el smartwatch llego roto,reclamo,reclamo_02
+873,¿amiga cuanto cuesta con el delivery incluido bendiciones?,precio,precio_14
+874,buen dia ya te pague lo de la cuenta de netflix bendiciones,pago,pago_15
+875,amiga cuanto cuesta con el delivery incluido bendiciones,precio,precio_14
+876,Buen ida,otros,otros_03
+877,hola amiga cuanto cuesta el polo oversize ?,precio,precio_00
+878,Buen dia pase el yape hace ratoooo xfa?,pago,pago_22
+879,hola anotame 1 de el perfume,pedido,pedido_08
+880,Joven hay disponible el plan de spotify porfa,disponibilidad,disponibilidad_07
+881,q valor tiene el reloj? 🤔,precio,precio_06
+882,Buen dia cuanto seria x tres !!,precio,precio_09
+883,joven cuanto esta la casaca de cuero saludos,precio,precio_04
+884,¿buenash asta q hora hacen delivery? 😡,envio,envio_21
+885,hola amiga a que hora llega 😢,envio,envio_06
+886,¿hola buenas siguee al mismo precio la crema hidratante?,precio,precio_26
+887,disculpa el precio de la publicacion es real 😢,precio,precio_15
+888,buenas tardes cuanto cuesta el perfume xfa?,precio,precio_00
+889,oki 👍,otros,otros_07
+890,¿q bonito todo?,otros,otros_30
+891,amigo como hago valer la garantia xfa?,soporte,soporte_07
+892,buenas tardes quiero 3 para regalo ?,pedido,pedido_17
+893,Esatn atendiendo?,otros,otros_17
+894,llego el case en blanco?,disponibilidad,disponibilidad_06
+895,oye te yapee el adelanto ? ❤️,pago,pago_09
+896,oye pase el yape hace rato !!? 😡,pago,pago_22
+897,Hola buenas pueden dejarlo en la porteria gracias de natemano,envio,envio_19
+898,hola amiga hay la casaca de cuero talla m por favor,disponibilidad,disponibilidad_01
+899,hola el motorizado nunca llego pls ✅,reclamo,reclamo_12
+900,hola buenas tiene garantia la lampara led gracias de antemano,soporte,soporte_06
+901,holaaa cuanto??,precio,precio_28
+902,luego te confirmo,otros,otros_26
+903,HOLAA YA SALIO MI PEDIDO POR FA,envio,envio_07
+904,Buen dia hay en rosado o solo en lila por favor,disponibilidad,disponibilidad_12
+905,buenas noches cunato me sale la casaca de cuero talla 42 ? 🙂,precio,precio_18
+906,disculpa te yapee 180 revisa saludos,pago,pago_16
+907,hola buenas aun esta las sandalias de la foto,disponibilidad,disponibilidad_26
+908,Buenas tardes el q sale en la foto cuanto sta porfa?,precio,precio_25
+909,Necesito factura con ruc ?,soporte,soporte_21
+910,Oki?,otros,otros_07
+911,tienes la blusa original,disponibilidad,disponibilidad_11
+912,¿hola voyyy a llevar lam ochila?,pedido,pedido_05
+913,Hola buenas cuando te llega stock de los audifonos inalambricos !! 😊,disponibilidad,disponibilidad_08
+914,Hola cuanto seria por media docena gracias de antemano,precio,precio_09
+915,JOVEN HACEN DESCUENTO SI LLEVO 5 😡,precio,precio_11
+916,hola te quedan 2 pls? 😬,disponibilidad,disponibilidad_13
+917,hola amiga cuanto me sale la blusa talla 36 !!?,precio,precio_18
+918,Holaa como se carga la lampara led,soporte,soporte_03
+919,Disculpa cuanto? xfa,precio,precio_28
+920,buenas tardes?,otros,otros_02
+921,gracias 🔥,otros,otros_04
+922,envian por olva !!,envio,envio_17
+923,Hola amiga ahiiii va el comprobante,pago,pago_12
+924,señito no me deja iniciar sesion en elp lan de spotify pls,soporte,soporte_09
+925,BUENAS TARDES ANOTAME 5 DE LA CARTERA GRACIAS DE ANTEMANO 🙂,pedido,pedido_08
+926,Tienes las zapatillas en tiendaf isica pls,disponibilidad,disponibilidad_21
+927,oye el que sale en la foto cuanto esta gracias,precio,precio_25
+928,buenas noches hay en lila o solo en marron saludos,disponibilidad,disponibilidad_12
+929,oye cuando llega mi pedido !! 😊,envio,envio_02
+930,puedo recoger en tienda gracias de antemano,envio,envio_11
+931,buenas tardes te pago contraentrega o aedlantado x favor,pago,pago_21
+932,bueans hacen descuento si llevo 3 saludos,precio,precio_11
+933,amigo se puede cambiar de talla?,soporte,soporte_13
+934,Disculpa ya te yapee gracias de antemano?,pago,pago_00
+935,hola amiga precio?? 🙏,precio,precio_27
+936,Amiga cuando teeee llega stock de el case gracias,disponibilidad,disponibilidad_08
+937,Joven lo quiero para el lunes !!,pedido,pedido_02
+938,Disculpa dame 1 el set de brochas para el lunes,pedido,pedido_11
+939,Hola hola 😢,otros,otros_33
+940,Señito ya hice la transferencia porfa,pago,pago_04
+941,no prende los audifonos inalambricos gracias?,soporte,soporte_02
+942,Dame dos el serum para sta tarde pls,pedido,pedido_11
+943,Joven todavia tienes en beige,disponibilidad,disponibilidad_02
+944,amgia a cuanto el short ??,precio,precio_01
+945,Sorry ✅,otros,otros_35
+946,¿hola me lo pueden entregar en la noche porfaaaa?,envio,envio_09
+947,¿buenas noches precio porfa por favor?,precio,precio_19
+948,Buen dia ya transferi aaa tu cuenta deposit obcp xfa,pago,pago_23
+949,¿señito el delivery llega hasta la puerta pls? 😊,envio,envio_18
+950,Oye dan boelta o factura gracias,soporte,soporte_20
+951,Hola buenas tienes la mochilaa en tienda fisica por fa,disponibilidad,disponibilidad_21
+952,Buenas separame el ultimo porfa,pedido,pedido_16
+953,prefecto,otros,otros_11
+954,jajajaaaa 🙏,otros,otros_12
+955,me dejaron plantada con el pedido,reclamo,reclamo_22
+956,buenas tardes como se aplica el labial matte gracias de antemano,soporte,soporte_11
+957,señito cuanto seria por 1 ✅,precio,precio_09
+958,Hola tem ande 89 soles por transferencia por fa,pago,pago_06
+959,Holaa tienes la talla 39 en rojo,disponibilidad,disponibilidad_19
+960,hola amiga confirmame si te llego el pago ? 🙏,pago,pago_17
+961,hola amiga aun hay stock de el buzo gracias,disponibilidad,disponibilidad_03
+962,oye quiero hacer un pedido saludos,pedido,pedido_07
+963,joven me estafaron por favor,reclamo,reclamo_01
+964,amiga tienes otros colores de el teclado pls,disponibilidad,disponibilidad_09
+965,HOLAA EN CUANTO TIEMPO ME LLEG A!!,envio,envio_15
+966,buenas nochess como hago un cambio por favor,soporte,soporte_14
+967,buenas noches ya transferi a tu cuenta yape gracias de antemano,pago,pago_23
+968,Joven ya te pase por efectivo !!,pago,pago_01
+969,hola buenas quiero pedir las zapatillas blancas atlla l gracias,pedido,pedido_03
+970,buen dia puedo recoger en tienda ?,envio,envio_11
+971,Holaa tienes la plancha de cabello pa entregar en covicorti por favor 😅,disponibilidad,disponibilidad_14
+972,separamelo hasta hoy gracias de antemano 🙏,pedido,pedido_06
+973,disculpa llega pasado manana aa salaverry pls,envio,envio_14
+974,amigal a funda del iphone llego roto x fa 🔥,reclamo,reclamo_02
+975,amiga separamelo hasta sta tarde ?,pedido,pedido_06
+976,buen dia ya te pase x interbank gracias,pago,pago_01
+977,Amiga el delivery llega hasta la puerta,envio,envio_18
+978,quien es 🙂,otros,otros_23
+979,buenas a como el par porfa,precio,precio_05
+980,señito ya te yapee pls,pago,pago_00
+981,buenas cuando te llega stock de el bloqueador !!,disponibilidad,disponibilidad_08
+982,Buen dia hacen envios a provincia gracias,envio,envio_03
+983,muchassss gracias,otros,otros_05
+984,¿hola buenas sta ennn oferta la plancha de cabello ??,precio,precio_22
+985,"Amiga lo compro, me mandas el jean a huanchaco",pedido,pedido_21
+986,cuanto sale el reloj en blanco gracias de antemano 🔥,precio,precio_08
+987,Tienes el buzo en tienda fisica pls,disponibilidad,disponibilidad_21
+988,oye ya cancele el saldo gracias de antemano?,pago,pago_10
+989,amiga llego el parlante bluetooth en verde,disponibilidad,disponibilidad_06
+990,oye el parlante bluetoothhh vino fallado gracias 😅,reclamo,reclamo_07
+991,Me lo pueden entreagr el sabado saludos?,envio,envio_09
+992,HOLA AMIGA CUANTO?,precio,precio_28
+993,buenas cual es el costo de las ojotas por favor,precio,precio_23
+994,Hola amiga separamelo hasta en la noche,pedido,pedido_06
+995,hola buenas hacen entregas contraentrega en primavera gracias,envio,envio_20
+996,buenas tardes pague 50 confirma gracias de antemano,pago,pago_07
+997,holaa me dan el numero de seguiimento saludos? 😅,envio,envio_16
+998,buenn dia ucanto cuesta el polo oversize xfa,precio,precio_00
+999,Hola amiga llega el fin de semana a santa maria porfa,envio,envio_14
+1000,Amigo cada cuanto se aplica el serum?,soporte,soporte_16
+1001,despues psaoo,otros,otros_28
+1002,¿TIENES CATALOGO BENDICIONES?,disponibilidad,disponibilidad_25
+1003,oye pagado ✅ xfa,pago,pago_14
+1004,Disculpa pague 45 confirma,pago,pago_07
+1005,holaa puedo recoger en tienda ?,envio,envio_11
+1006,DSICULPA PUEDO PAGAR CON TARJETA,pago,pago_20
+1007,tienesc atalogo pls,disponibilidad,disponibilidad_25
+1008,holaa envieeee el voucher 😅,pago,pago_13
+1009,Hola amiga hay de otra marca xfaaa,disponibilidad,disponibilidad_22
+1010,hola buenas a cuanto el reloj,precio,precio_01
+1011,las ojotas a cuanto amiga !!?,precio,precio_20
+1012,Hola amiga envian x olva,envio,envio_17
+1013,ya esta en camino gracias de antemanooo,envio,envio_22
+1014,Felicidades por la tienda?,otros,otros_31
+1015,¿hola? 🙏,otros,otros_00
+1016,Me cotizas 3 de el set de brochas gracias de antemano,precio,precio_24
+1017,amigo el que sale en la foto cuanto esta xfa,precio,precio_25
+1018,Hacen cambios si no me queda por favor,soporte,soporte_19
+1019,holaa te yapee el adelanto gracias de antemanooo,pago,pago_09
+1020,BUENAS DESEO ADQUIRIRRR EL SET DE BROCHAS POR FAVOR? 🙏,pedido,pedido_22
+1021,Listo?,otros,otros_08
+1022,hola amiga me estafaronn xfa 🙏,reclamo,reclamo_01
+1023,envieeee el voucher por fa,pago,pago_13
+1024,HOLA EL DELIVERY LLEGA HASTA LA PUERTA GRACIAS?,envio,envio_18
+1025,"Buenas lo compro, me mandas el reloja  primavera porfa",pedido,pedido_21
+1026,buenas q precio x mayor?,precio,precio_30
+1027,señito a cuantoooo el parlante bluetooth !!,precio,precio_01
+1028,sigue disponible lo de la publicacion !!,disponibilidad,disponibilidad_10
+1029,¿buenas tardes hasta ahora no me llega anda ??,reclamo,reclamo_00
+1030,hola llevo 10 dias esperando,reclamo,reclamo_11
+1031,Voy a llevar el set de brochas porfa?,pedido,pedido_05
+1032,HOLA COSTOD E LAS MEDIAS Y DEL ENVIO A MOCHE PORFA?,precio,precio_29
+1033,joven deposite a la cuenta  qme pasaste bendiciones 🙏,pago,pago_24
+1034,puedo pagar con depositoooo bcp gracias,pago,pago_20
+1035,Joven a como el par bendiciones,precio,precio_05
+1036,es tu tienda?,otros,otros_36
+1037,Quiero dos pa regalo pls,pedido,pedido_17
+1038,amigo listo ya pague xfa,pago,pago_02
+1039,disculpa pague 180 confirm apls?,pago,pago_07
+1040,Buenas tardes pague 150 confirma !! ✅,pago,pago_07
+1041,Aun esta el plan de spotify de la foto gracias,disponibilidad,disponibilidad_26
+1042,señito hacenn descuento si llevo 3 pls,precio,precio_11
+1043,oye me mandaron otra talla gracia sde antemano 😢,reclamo,reclamo_03
+1044,Hola buenas todavia tienes en rosado por favor,disponibilidad,disponibilidad_02
+1045,hacen delivery a primavera ??,envio,envio_00
+1046,disculpa aun hay stock de el vestido 😡,disponibilidad,disponibilidad_03
+1047,Amiga ya esta en camino porfa?,envio,envio_22
+1048,buenas noches me llego incompleto?,reclamo,reclamo_17
+1049,hola amiga dame tres la plancha de cabello para sta tarde?,pedido,pedido_11
+1050,HOLAA LA CASACA DE CUERO ES BAMBA PORFA,reclamo,reclamo_10
+1051,holaa el precio de la publicacion es real gracias de antemano? 🔥,precio,precio_15
+1052,Estan taendiendo?,otros,otros_17
+1053,hola buenas todavia tienes en verde porfa,disponibilidad,disponibilidad_02
+1054,hola buenas en vez de marron quiero blanco saludos 😬,pedido,pedido_19
+1055,Joven el bluetooth no se empareja bendiciones,soporte,soporte_17
+1056,Holaa me estafaron porfa 🙏,reclamo,reclamo_01
+1057,Oye hasta q hora hacen delivery pls,envio,envio_21
+1058,Hay disponible la gorra porfa 😡,disponibilidad,disponibilidad_07
+1059,jovennnn me dan el numeor de seguimiento por favor? ✅,envio,envio_16
+1060,amigo ahi va el comprobante porfa 😡,pago,pago_12
+1061,buen dia envie el voucher pls 😡,pago,pago_13
+1062,mee cotizas una docena de la mochila porfa,precio,precio_24
+1063,¿disculpa no es lo que pedi porfa? ❤️,reclamo,reclamo_09
+1064,deseo adquirir el serum gracias?,pedido,pedido_22
+1065,holaa ya pague y no me responden bendiciones ✅,reclamo,reclamo_05
+1066,que bonito todoooo 😅,otros,otros_30
+1067,señito cuanto cuesta el smartwatch pls,precio,precio_00
+1068,que bonito todo,otros,otros_30
+1069,disculpa x donde viene el motorizado gracias,envio,envio_08
+1070,disculpa a q numero yapeo,pago,pago_18
+1071,¿sorryyy?,otros,otros_35
+1072,hola amiga como se carga el parlante bluetooth pls?,soporte,soporte_03
+1073,joven me separas el perfume en beige pls?,pedido,pedido_01
+1074,holaaaa el cargador tipo c es bamba gracias de antemano,reclamo,reclamo_10
+1075,etsan atendiendo,otros,otros_17
+1076,Disculpa sigue al mismo precio el case,precio,precio_26
+1077,atienden los domingos 😅,otros,otros_16
+1078,oye me enviaron otro color por favor?,reclamo,reclamo_04
+1079,¿amigo me cotizas 2 de la mochila porfa?,precio,precio_24
+1080,lo qiuero para en la noche,pedido,pedido_02
+1081,buen dia hasta que hora hacen delivery saludos?,envio,envio_21
+1082,buen dia a q numero yapeo ?,pago,pago_18
+1083,hola amiga el que sale en la foto cuanto esta bendiciones,precio,precio_25
+1084,buenas cuando te llega stock de la cuenta de disney gracias de antemano,disponibilidad,disponibilidad_08
+1085,disuclpa confirmame si te llego el pago bendiciones? 😬,pago,pago_17
+1086,¿sigues vendiendo?,otros,otros_22
+1087,señito agregale el parlante bluetooth a mi pedido bendiciones,pedido,pedido_13
+1088,Buenas noches no se como usar el cargador tiop c ❤️,soporte,soporte_04
+1089,¿hola amiga tienes el reloj en tienda fisica ??,disponibilidad,disponibilidad_21
+1090,amiga sigue al mismo precio elll perfume bendiciones,precio,precio_26
+1091,amiga en cuanto tiempo me llega,envio,envio_15
+1092,señito hacen entregas en salaverry?,envio,envio_10
+1093,¿tienen otra pagina?,otros,otros_18
+1094,amigaaa separame el ultimo 🙏,pedido,pedido_16
+1095,amiga cuanto cuesta con el delviery incluido,precio,precio_14
+1096,buenas noches ya te pase por yape !!,pago,pago_01
+1097,Buen dia cuanto demora en llegar a huanchaco xfa,envio,envio_01
+1098,Estan atendiendo,otros,otros_17
+1099,buenas tardes puedo cambiar la direccion de entrega,envio,envio_24
+1100,amigo va a volver a llegar el serum gracias,disponibilidad,disponibilidad_18
+1101,oye me separas las medias en lila?,pedido,pedido_01
+1102,Jajaja?,otros,otros_12
+1103,Hola buenas deposite a la cuenta que me pasaste fxa,pago,pago_24
+1104,TIENESS EN TALLA 39 GRACIAS DE ANTEMANO 👍,disponibilidad,disponibilidad_05
+1105,Buenas tee mande 30 soles x deposito bcp !!,pago,pago_06
+1106,🙏,otros,otros_14
+1107,AMIGA DAME TRES LAS MEDIAS PA PASADO MANANA ??,pedido,pedido_11
+1108,AMIGO TE YAPEE 89 REVISA !!? 🙏,pago,pago_16
+1109,a como el par,precio,precio_05
+1110,joven pesimo servicio porfa ✅,reclamo,reclamo_06
+1111,Holaa hay stockkkk xfa?,disponibilidad,disponibilidad_15
+1112,¿oye quiero pedir el jeant alla s gracias?,pedido,pedido_03
+1113,hola buenas me estafaron saludos,reclamo,reclamo_01
+1114,¿hola buenas en vez de lila quiero blanco?,pedido,pedido_19
+1115,como vinculo ell parlante bluetooth la celular gracias de antemano,soporte,soporte_05
+1116,ok 🙏,otros,otros_06
+1117,esss tu tienda,otros,otros_36
+1118,aun sta el buz ode la foto,disponibilidad,disponibilidad_26
+1119,¿hola amiga envian por olva pls?,envio,envio_17
+1120,👍?,otros,otros_13
+1121,buenas noches q valor tiene los audifoons inalambricos pls,precio,precio_06
+1122,señito ahi va el comprobante por fa?,pago,pago_12
+1123,e stu tienda,otros,otros_36
+1124,Amiga tienes la gorra original bendiciones,disponibilidad,disponibilidad_11
+1125,precio? porfa 🙂,precio,precio_27
+1126,deseo adquirir el vestido?,pedido,pedido_22
+1127,oye yaaaa transferi a tu cuenta tarjeta,pago,pago_23
+1128,DESEO ADQUIRIR LA BLUSA !!,pedido,pedido_22
+1129,tienes otros colores deeee la cartera,disponibilidad,disponibilidad_09
+1130,gracias?,otros,otros_04
+1131,disculpa aceptan interbank !!,pago,pago_19
+1132,amiga puedo recoger en tienda,envio,envio_11
+1133,holaa lo quiero pa pasado manana porfa 😢,pedido,pedido_02
+1134,Hola buenas ya pague y no me responden,reclamo,reclamo_05
+1135,joven necesito factura ocn ruc pls,soporte,soporte_21
+1136,Amiga tienes en talla 37 por favor,disponibilidad,disponibilidad_05
+1137,Buenas envian x shalom plssss,envio,envio_04
+1138,AMIGA CUANTO STA EL POLO OVERSIZE POR FAVOR,precio,precio_04
+1139,te quedan 2 bendiciones?,disponibilidad,disponibilidad_13
+1140,hola buenas la casaca de cuero llego roto,reclamo,reclamo_02
+1141,Precio de el labial matte,precio,precio_02
+1142,"oye ya deposite, revisa porfa",pago,pago_05
+1143,buenas tardes costo de la blusa y del envio a florencia de mora porfa 😡,precio,precio_29
+1144,listo ya pague porfa,pago,pago_02
+1145,JOVEN QUED ALA CARTERA,disponibilidad,disponibilidad_04
+1146,hola holaaaa 😢,otros,otros_33
+1147,amiga me pasas el manual de el teclado,soporte,soporte_08
+1148,sigue al mismo precio la blusa bendiciones,precio,precio_26
+1149,hola amiga tienes el set de brochas en negro gracias,disponibilidad,disponibilidad_00
+1150,aun sta laaa lampara led de la foto,disponibilidad,disponibilidad_26
+1151,Buenas noches precio?,precio,precio_27
+1152,felicidades porrr la tienda,otros,otros_31
+1153,Tienes otros colores de el bloqueador,disponibilidad,disponibilidad_09
+1154,HACEN DELIVERY A COVICORTI SALUDOS,envio,envio_00
+1155,Amiga hacen envios a provincia ?,envio,envio_03
+1156,hola amiga info de precio porfa 😊,precio,precio_13
+1157,Señito a cuanto el vestido gracias 🔥,precio,precio_01
+1158,holaa el precio de la publicacion es real porfa,precio,precio_15
+1159,VA A VOLVER A LLEGAR LAS SANDAILAS?,disponibilidad,disponibilidad_18
+1160,tienes en talla 39 xfa? 😡,disponibilidad,disponibilidad_05
+1161,joven ya es agoto el reloj porfa,disponibilidad,disponibilidad_17
+1162,Pueden dejarlo en la porteria porfa,envio,envio_19
+1163,¿buenas nochess te yapee el adelanto x favor?,pago,pago_09
+1164,buenas noches deseo adquirir los audifonos inalambricos ?,pedido,pedido_22
+1165,HOLA YA CANCELE EL SALDO XFA ❤️,pago,pago_10
+1166,confirmo el pedido de la cartera saludos,pedido,pedido_12
+1167,buenas tardes cuanto cuesta la mochila?,precio,precio_00
+1168,en vez de blanco quiero azul pls?,pedido,pedido_19
+1169,buenas noches quiero 4 las ojotas gracias 😅,pedido,pedido_00
+1170,"joven ya me decidi, quiero la casaca de cuero porfa 🙏",pedido,pedido_23
+1171,cual es el costo de la plancha de cabello,precio,precio_23
+1172,Buenas noches agregale las sandalia sa mi pedido 🔥,pedido,pedido_13
+1173,hay la blusa talla 42 graciass,disponibilidad,disponibilidad_01
+1174,hola hay disponible el smartwatch xfa,disponibilidad,disponibilidad_07
+1175,holaa voy a denunciar saludos,reclamo,reclamo_15
+1176,oye hacen envios a provincia saludos?,envio,envio_03
+1177,amigo hay disponible el plan de spotify !! 🙂,disponibilidad,disponibilidad_07
+1178,amigo me lo peuden entregar esta tarde,envio,envio_09
+1179,Buenas tardes lo quieor para esta tarde gracias ✅,pedido,pedido_02
+1180,Hola buenas sigue disponible lo de la publicacion gracias,disponibilidad,disponibilidad_10
+1181,¿hola pagado ✅ porfa? 😅,pago,pago_14
+1182,Hola amiga listo ya pagues aludos,pago,pago_02
+1183,señito esta en oferta las sandalias ?,precio,precio_22
+1184,Disculpa tienes la talla 39 ennn verde,disponibilidad,disponibilidad_19
+1185,hola hola?,otros,otros_33
+1186,quiennn es,otros,otros_23
+1187,Looo pensare 😬,otros,otros_25
+1188,holaa hay las zapatillas blancas talla l,disponibilidad,disponibilidad_01
+1189,disculpa ahi va el comprobante,pago,pago_12
+1190,buenas a q numero yapeo pls?,pago,pago_18
+1191,Buenas me lo pueden entregar pasado manana xfa,envio,envio_09
+1192,Amiga hay disponible la cartera?,disponibilidad,disponibilidad_07
+1193,Llego laaa mochila en plomo,disponibilidad,disponibilidad_06
+1194,¿oye cuanto seria por media docena !!? ✅,precio,precio_09
+1195,amigo el mouse gamer llego roto !!,reclamo,reclamo_02
+1196,"oye lo compro, me mandas las medias a la esperanza",pedido,pedido_21
+1197,oye puedoooo cambiar la direccion de entrega 🤔,envio,envio_24
+1198,buenas tardes hasta q hora hacen delivery,envio,envio_21
+1199,Buenas tardes hay disponibleeee el teclado !!?,disponibilidad,disponibilidad_07
+1200,Buenas tardes te mande 80 soles x yape saludos,pago,pago_06
+1201,holaa que precio tiene el smartwatch ?,precio,precio_03
+1202,JOVEN LLEGO EL VESTIDO EN LILA GRACIASSSS DE ANTEMANO,disponibilidad,disponibilidad_06
+1203,oye a como el par gracias,precio,precio_05
+1204,hloa hola,otros,otros_33
+1205,tienes precio x docenaa !!,precio,precio_17
+1206,luego te confirmo 😢,otros,otros_26
+1207,buenas noches sigue disponible lo de la publicacion gracias,disponibilidad,disponibilidad_10
+1208,buenas tardes separamelo hasta esta tarde bendiciones,pedido,pedido_06
+1209,amigo cuanto seria por una docena gracias,precio,precio_09
+1210,amigo pase el yape hace rato,pago,pago_22
+1211,joven cunato demora en llegar a santa maria gracias,envio,envio_01
+1212,ya te escribo luego 🙂,otros,otros_24
+1213,¿buenas ncohes pueden dejarlo en la porteria? 🙂,envio,envio_19
+1214,buenas tardes puedo pagar con yape xfa?,pago,pago_20
+1215,Cuando te llega stock de el smartwatch xfa 😡,disponibilidad,disponibilidad_08
+1216,buen dia como se usa el serum gracias de antemano,soporte,soporte_15
+1217,Hola ya te pague lo de el polo oversize xfa,pago,pago_15
+1218,estan contratando personal 🙏,otros,otros_20
+1219,JOVEN PUEDEN DEJARLO EN LA PORETRIA POR FAVOR?,envio,envio_19
+1220,¿buen dia lo quiero pa sta tarde gracias?,pedido,pedido_02
+1221,hola amiga cada cuanto se aplica el labial matte por fa,soporte,soporte_16
+1222,cuanto me sale las ojotas talla 41 por favor 👍,precio,precio_18
+1223,buen dia te yapee 89 revisa saludos,pago,pago_16
+1224,envie el vocuher,pago,pago_13
+1225,Tienes en talla l,disponibilidad,disponibilidad_05
+1226,confirmame si te llego el pago ? 😬,pago,pago_17
+1227,Tienes las medias para entregar en el bosque gracias 👍,disponibilidad,disponibilidad_14
+1228,Como vinculo el mouse gamer al celular gracias de antemano,soporte,soporte_05
+1229,Buen dia hay de otra marca graciass,disponibilidad,disponibilidad_22
+1230,buenas tardes el q sale en la foto cuanto sta pls ❤️,precio,precio_25
+1231,Joven no prende el reloj saludos?,soporte,soporte_02
+1232,cuanto sale la casaca de cuero en verde gracias,precio,precio_08
+1233,buen dia ya te pague lo de la casaca de cuero,pago,pago_15
+1234,joven hay en rosado o solo en marron por favor? 🤔,disponibilidad,disponibilidad_12
+1235,Llego la funda del iphone en lila?,disponibilidad,disponibilidad_06
+1236,amiga ya se agoto la casaca pls,disponibilidad,disponibilidad_17
+1237,disculpa cuanto seria x 1 😬,precio,precio_09
+1238,holaa cuanto esta e lshort por fa?,precio,precio_04
+1239,Holaa a q hora pasa el motorizado x covicorti x favor?,envio,envio_23
+1240,buenas noches envian x lova?,envio,envio_17
+1241,Deseo adquirir el case xfa,pedido,pedido_22
+1242,cuanto?,precio,precio_28
+1243,hola amiga la plancha de cabello se malogro al dia porfa,reclamo,reclamo_16
+1244,hola como se lava las zapatilla sblancas gracias,soporte,soporte_10
+1245,holaa precio? !!,precio,precio_27
+1246,Buenas noches pueden dejarlo en la porteria porfa,envio,envio_19
+1247,la lampara led se malogro al dia xfa,reclamo,reclamo_16
+1248,¿amiga puedo recoger en tienda xfa?,envio,envio_11
+1249,"hola, como estas?",otros,otros_39
+1250,¿buen dia tienes las ojotas pa entregar en la noria saludos?,disponibilidad,disponibilidad_14
+1251,"Disculpa ya deposite, revisa porfa x fa 🔥",pago,pago_05
+1252,amigo como se conecta la plancha de cabello?,soporte,soporte_01
+1253,Hacen envios a provincia,envio,envio_03
+1254,¿perfecto?,otros,otros_11
+1255,Disculpaa como vinculo el smartwatch al celular 🙏,soporte,soporte_05
+1256,amiga es una estafa su pagina bendicionesss,reclamo,reclamo_19
+1257,Disculpa el reloj es bamba saludos,reclamo,reclamo_10
+1258,disculpa cuanto vale el mouse gamer,precio,precio_31
+1259,buenas tardes cuanto cuesta con el delivery incluido por fa,precio,precio_14
+1260,¿me apartas una docena de el short porfa !!?,pedido,pedido_04
+1261,hola amiga que precio tiene el polo oversize?,precio,precio_03
+1262,en cuanto tiempo meeee llega !!? 🔥,envio,envio_15
+1263,No es lo que pedi,reclamo,reclamo_09
+1264,señito agregale el labial matte a mi pedido porfa,pedido,pedido_13
+1265,Como se carga los audifonos inalambricos x favor? ✅,soporte,soporte_03
+1266,buenass,otros,otros_01
+1267,buenas precio?,precio,precio_27
+1268,cuanto me sale el vestido talla 41 por favor?,precio,precio_18
+1269,buenas noches confirmame si te llego el pago gracias,pago,pago_17
+1270,¿amigo precio por mayor de e lteclado por fa?,precio,precio_10
+1271,buen dia cuanto sale el cargador tipo c en blanco gracias 😡,precio,precio_08
+1272,señito tienes el perfume en tienda fisica gracias de antemano,disponibilidad,disponibilidad_21
+1273,a que hora atienden? 🔥,otros,otros_15
+1274,hola buenas te acabo de plinear !! 👍,pago,pago_11
+1275,El bluetooth no se empareja,soporte,soporte_17
+1276,amigo tienes en talla 42 saludos 😢,disponibilidad,disponibilidad_05
+1277,hola amiga no se como usar el mouse gamer por fa 😬,soporte,soporte_04
+1278,oye el precio de la publicacion es real !!?,precio,precio_15
+1279,Buenas que colores tienes dee el short,disponibilidad,disponibilidad_20
+1280,Hacen envios a provincia plssss,envio,envio_03
+1281,¿oye te envio la captrua del transferencia gracias? 😬,pago,pago_03
+1282,oye llega el finnnn de semana a el centro !!,envio,envio_14
+1283,nadie me contesta gracias,reclamo,reclamo_18
+1284,Joven deseo adquirirr la crema hidratante bendiciones ❤️,pedido,pedido_22
+1285,hola buenas todavia lo tienes x fa,disponibilidad,disponibilidad_16
+1286,costo de las sandalias y del envio a mansiche pls,precio,precio_29
+1287,señito envian por olva gracias,envio,envio_17
+1288,"amigo ya me decidi, quiero el perfume ? ❤️",pedido,pedido_23
+1289,hola tienes el buzo en rojo x fa,disponibilidad,disponibilidad_00
+1290,no prende el parlanet bluetooth bendiciones?,soporte,soporte_02
+1291,hay de otra marca,disponibilidad,disponibilidad_22
+1292,buenas esta en oferta la funda del iphone xfa,precio,precio_22
+1293,¿buenas tardes hacen delivery a el bosque?,envio,envio_00
+1294,¿amigo info ed precio ??,precio,precio_13
+1295,puedo recoger en tienda,envio,envio_11
+1296,buenas noches te envio la captura del plin gracias de antemano,pago,pago_03
+1297,pague 45 confirma 🔥,pago,pago_07
+1298,HOLA BUENASSSS CUANTO? PLS 👍,precio,precio_28
+1299,Disculpa envian por shalom !!,envio,envio_04
+1300,Señito cuanto sale lassss medias en rosado porfa?,precio,precio_08
+1301,¿buenas a cuanto lo deja sporfa?,precio,precio_16
+1302,holaaa me llego incompleto grcaias,reclamo,reclamo_17
+1303,holaa como se conecta el parlante bluetooth gracias,soporte,soporte_01
+1304,okk,otros,otros_06
+1305,joven pagado ✅ gracias de antemano,pago,pago_14
+1306,cuando llega mi pedido saludos,envio,envio_02
+1307,buenas tardes te yapee el adelanto xfa,pago,pago_09
+1308,el delivery a el centro cuanto es? ✅,envio,envio_05
+1309,amiga la funda del iphone es bamba pls,reclamo,reclamo_10
+1310,tienes intsagram,otros,otros_37
+1311,AMIGO SIGUE AL MISMO PRECIO LAS MEDIAS SALUDOS,precio,precio_26
+1312,disculpa en vez de plomo uqiero verde,pedido,pedido_19
+1313,Hola amiga me llego incompleto !!?,reclamo,reclamo_17
+1314,hola amiga anotame media docena de la plancha de cabello,pedido,pedido_08
+1315,"¿buenas no me funciona, como lo configuro?",soporte,soporte_00
+1316,quine es,otros,otros_23
+1317,estannnn contratando personal,otros,otros_20
+1318,Oye el bluetooth no se empareja saludos,soporte,soporte_17
+1319,hola amiga ya te yapee ❤️,pago,pago_00
+1320,luego te confirmo?,otros,otros_26
+1321,¿buenas tardes?,otros,otros_02
+1322,buen dia te envio la captura del yape? 😬,pago,pago_03
+1323,holaa tienes la cuenta de netflix original saludos?,disponibilidad,disponibilidad_11
+1324,amigo te quedan 5 ✅,disponibilidad,disponibilidad_13
+1325,"joven ya me decidi, quiero la cartera pls",pedido,pedido_23
+1326,Despeus paso?,otros,otros_28
+1327,joven va a volver a llegar el protector de pantalla ?,disponibilidad,disponibilidad_18
+1328,¿hola cuando te llegaaaa stock de la casaca dec uero ?? ✅,disponibilidad,disponibilidad_08
+1329,uy no 😊,otros,otros_29
+1330,señito ya esta pagado el protector de pantalla pls,pago,pago_08
+1331,Amiga cuando llega mi pedido,envio,envio_02
+1332,buenas tardes hacen entregas contraentrega en el centro x fa,envio,envio_20
+1333,Buen dia envian por olva,envio,envio_17
+1334,amiga a que hora llega saludos 👍,envio,envio_06
+1335,joven q precio x mayor saludoss,precio,precio_30
+1336,buenas tardes por donde viene el motorizado !!,envio,envio_08
+1337,Oye ya te yapee,pago,pago_00
+1338,pase el yape hace rato,pago,pago_22
+1339,SEÑITO TIENES EL JEAN PARA ENTREGAR EN MANSICHE,disponibilidad,disponibilidad_14
+1340,amiga precio por mayor de el polo oversize gracias,precio,precio_10
+1341,aaa que hora atienden,otros,otros_15
+1342,Precio por mayor de el buzo gracias de antemano,precio,precio_10
+1343,buenas noches ya se agoto las zapatillas saludos,disponibilidad,disponibilidad_17
+1344,oye pueden dejarlo ennnn la porteria,envio,envio_19
+1345,¿amigo info de precio saludos?,precio,precio_13
+1346,ok gracias 😅,otros,otros_27
+1347,¿te quedan 3?,disponibilidad,disponibilidad_13
+1348,hola confirmo el pedido de la plancha de cabello por faaaa,pedido,pedido_12
+1349,Buen dia a q hora pasa el motorizado x florencia de mora,envio,envio_23
+1350,HOLA AMIGA HAY DE OTRA MARCA,disponibilidad,disponibilidad_22
+1351,oye donde queda su tienda saludos,envio,envio_12
+1352,hola amiga el precio de la publicacion es real saludos 🔥,precio,precio_15
+1353,amigo la plancha de cabello vino fallado ?,reclamo,reclamo_07
+1354,buenas tardes todavia tienes en rojo ?,disponibilidad,disponibilidad_02
+1355,oye pase el yapee hace rato pls?,pago,pago_22
+1356,llega el lune sa altoooo trujillo gracias de antemano,envio,envio_14
+1357,como se conecta la plancha de cabello por favor,soporte,soporte_01
+1358,BUENAS TARDES SIGUE AL MISMO PRECIO EL RELOJ XFA,precio,precio_26
+1359,buenas noches sigue al mismo precio las medias porfa,precio,precio_26
+1360,EL BLUETOOTH NO SE EMPAREJA PLS? ✅,soporte,soporte_17
+1361,Separame el ultimo porfa,pedido,pedido_16
+1362,¿el q sale en la foto cuanto esta?,precio,precio_25
+1363,buenas precio? por favor 😡,precio,precio_27
+1364,Holaaa va a volver a llegar la mochila,disponibilidad,disponibilidad_18
+1365,¿buenas te quedan un par?,disponibilidad,disponibilidad_13
+1366,hola buenas hay stock xfa 👍,disponibilidad,disponibilidad_15
+1367,el serum es bamba bendiciones,reclamo,reclamo_10
+1368,hola amiga separame el ultimo,pedido,pedido_16
+1369,¿buenas que precio tieneee las medias bendiciones?,precio,precio_03
+1370,¿todavia lo tienes bendiciones?,disponibilidad,disponibilidad_16
+1371,buenas ahi va el comprobante saludos 😊,pago,pago_12
+1372,es tu tiedna?,otros,otros_36
+1373,Joven envian por shalom gracias de antemano?,envio,envio_04
+1374,hola tienes el case en plomo gracias de antemano,disponibilidad,disponibilidad_00
+1375,Buenas tardes esta en oferta la lampara led,precio,precio_22
+1376,quien esss,otros,otros_23
+1377,buenas me dan el numero de seguimiento ? 🙂,envio,envio_16
+1378,señito el delivery llega hasta la puerta,envio,envio_18
+1379,buenas tardes me mandas fotos de lo que tienes de las sandalias,disponibilidad,disponibilidad_24
+1380,buenas noches deseo adquirir la casaca,pedido,pedido_22
+1381,buenas como se conecta el teclado,soporte,soporte_01
+1382,Señito confirmame si te llego el pago ?,pago,pago_17
+1383,buenas agregale los audifonos inalambricos a mi pedido !!,pedido,pedido_13
+1384,amiga tienes catalogo 🔥,disponibilidad,disponibilidad_25
+1385,oye quiero pedir el short talla xl 🙂,pedido,pedido_03
+1386,Disculpa q colores tienes de el buzo,disponibilidad,disponibilidad_20
+1387,buen dia hace nentregas contraentrega en salaverry xfa,envio,envio_20
+1388,BUENAS TARDES ME LO PUEDEN ENTREGAR ELLLL FIN DE SEMANA,envio,envio_09
+1389,disculpa cuando llega mi pedido saludos,envio,envio_02
+1390,costo de el case y del envio a salaverry xfa,precio,precio_29
+1391,HOLA COMO HAGO UN CAMBIO GRACIAS,soporte,soporte_14
+1392,buenas tardes la app de el mouse gamer no sincroniza gracias,soporte,soporte_12
+1393,separame el ultimo bendiciones 🙂,pedido,pedido_16
+1394,CUANTO SERIA POR 3 BENDICIONES,precio,precio_09
+1395,disculpa x donde viene el motorizado ?,envio,envio_08
+1396,Beunas se puede cambiar de talla,soporte,soporte_13
+1397,a que numero yapeo xfa,pago,pago_18
+1398,hola como se carga el reloj porfa,soporte,soporte_03
+1399,tienes el serum para entregar en florencia de mora !!,disponibilidad,disponibilidad_14
+1400,Hola amiga nadie me conetsta?,reclamo,reclamo_18
+1401,oye te mande 60 soles por tarjeta gracias?,pago,pago_06
+1402,ya te pase x plin,pago,pago_01
+1403,me interesa la casaca lo quiero 🙏,pedido,pedido_15
+1404,señito te envio la captura del transferencia,pago,pago_03
+1405,señito tienes el mouse gamer en tienda fisica 🤔,disponibilidad,disponibilidad_21
+1406,Quiero comprar el teclado gracias 😬,pedido,pedido_14
+1407,disculpa cuando te llega stock de el reloj,disponibilidad,disponibilidad_08
+1408,quiero comprar las medias bendiciones,pedido,pedido_14
+1409,buenas tardes tienes els hort para entregar en san andres gracias de antemano 😅,disponibilidad,disponibilidad_14
+1410,oye como se conecta la lampara led !!,soporte,soporte_01
+1411,oye cual es el costo de la cuentaaa de netflix x fa,precio,precio_23
+1412,Hola quiero hacer un pedido bendiciones,pedido,pedido_07
+1413,Amigo teee yapee el adelanto gracias de antemano ✅,pago,pago_09
+1414,buen dia separame el ultimo !! 😅,pedido,pedido_16
+1415,disculpa mee estafaron x favor?,reclamo,reclamo_01
+1416,el precio de la publicacion es real xfa?,precio,precio_15
+1417,Holaa quiero mi devolucion gracias,reclamo,reclamo_08
+1418,buenas tardes agregale la funda del iphone a mi pedido ✅,pedido,pedido_13
+1419,hola cuanto esta las sandalias bendiciones 😅,precio,precio_04
+1420,hola amiga cuanto seria x 1 ?,precio,precio_09
+1421,Amigo me pasas el precio de la gorra pls,precio,precio_07
+1422,Buenas hay en blanco o solo en lila porfa,disponibilidad,disponibilidad_12
+1423,Joven ya salio mi pedido gracias de antemano,envio,envio_07
+1424,señito como reseteo los audifonos inalambricos gracias de antemano,soporte,soporte_18
+1425,tienes precio por docena saludos,precio,precio_17
+1426,Buenas tardes me pasas el precio de el polo oversize gracias,precio,precio_07
+1427,holaa cuanto vale las medias saludos,precio,precio_31
+1428,Amiga cuanto es lo menos ?,precio,precio_12
+1429,Amiga hacen envios a provincia gracias?,envio,envio_03
+1430,amigo tienes el short original xfa,disponibilidad,disponibilidad_11
+1431,oye quiero pedir la casaca talla 38 !!,pedido,pedido_03
+1432,HOLA BUENAS AHI VA EL COMPROBANTE,pago,pago_12
+1433,Buenas tardes listo ya pague porfa 😊,pago,pago_02
+1434,Buenas tardes hayyy stokc pls,disponibilidad,disponibilidad_15
+1435,Info de precio,precio,precio_13
+1436,amiga cuanto seria x una docenaa ? 🤔,precio,precio_09
+1437,buenas noches donde qeuda su tienda ??,envio,envio_12
+1438,Buenas tardes hacen entregas contraentrega en primavera pls,envio,envio_20
+1439,amigo a que hora pasa el motorizado por huanchacooo xfa,envio,envio_23
+1440,todavia lo tienes ?,disponibilidad,disponibilidad_16
+1441,amiga te quedan un par gracias,disponibilidad,disponibilidad_13
+1442,queda las sandalias gracias de antemano,disponibilidad,disponibilidad_04
+1443,buenas 😡,otros,otros_01
+1444,quiero 4 la cartera gracias,pedido,pedido_00
+1445,no se parece a la foto bendiciones,reclamo,reclamo_21
+1446,amigo como se lava lass zapatillas?,soporte,soporte_10
+1447,felicidades por laaa tienda,otros,otros_31
+1448,oye me llego incompleto por favor 😊,reclamo,reclamo_17
+1449,hola amiga te yapee 45 revisa,pago,pago_16
+1450,amiga tienes la casaca de cuero en rojo ?,disponibilidad,disponibilidad_00
+1451,no se como usar el parlante bluetooth porfa,soporte,soporte_04
+1452,amiga envian por olva? ❤️,envio,envio_17
+1453,tienes la talla 36 en zaul 🤔,disponibilidad,disponibilidad_19
+1454,buen dia me llego incompleto gracias de antemano,reclamo,reclamo_17
+1455,señito tienes la talla l en negro !!?,disponibilidad,disponibilidad_19
+1456,Hay en rosado o solo en lila pls,disponibilidad,disponibilidad_12
+1457,no se como usar los audifonos inalambricos saludos,soporte,soporte_04
+1458,q valor tiene las sandalias !! ✅,precio,precio_06
+1459,Como se carga el teclado xfa,soporte,soporte_03
+1460,amigo me pasas el manual de el parlante bluetooth porfa,soporte,soporte_08
+1461,disculpa ya hice la transferencia bendiciones 🤔,pago,pago_04
+1462,amiga precio porfap ls,precio,precio_19
+1463,A q hora lleg asaludos,envio,envio_06
+1464,amigo me interesa el labial matte lo quiero?,pedido,pedido_15
+1465,oye me pasas el precio de el case bendiciones? 👍,precio,precio_07
+1466,Hola amiga como se conecta la lampara led?,soporte,soporte_01
+1467,tienes la talla 40 en negro ?,disponibilidad,disponibilidad_19
+1468,joven el envio es gratis,envio,envio_13
+1469,hola buenas tienes el perfume en negro xfa,disponibilidad,disponibilidad_00
+1470,buenas noches en vez de lila quiero negro xfa?,pedido,pedido_19
+1471,Buen dia queda la cuenta de netflix gracias de antemano,disponibilidad,disponibilidad_04
+1472,amiga cuanto me sale el jean talla m !!,precio,precio_18
+1473,"señito me lo llevo, como hago pls",pedido,pedido_09
+1474,¿buenas noches lo quiero para manana saludos?,pedido,pedido_02
+1475,holaa hay en verde o solo en beige gracias de antemano? ❤️,disponibilidad,disponibilidad_12
+1476,señito el cargador tipo c se malogro al dia gracias de antemano,reclamo,reclamo_16
+1477,HOLAA AMIGA ME INTERESA LA CUENTA DE NETFLIX LO QUIERO !!,pedido,pedido_15
+1478,hola amiga todavia tienes en beige !!?,disponibilidad,disponibilidad_02
+1479,amigooo tienes precio por docena gracias,precio,precio_17
+1480,¿buen dia a cuanto la casaca de cuero bendiciones?,precio,precio_01
+1481,holaa como se aplica el bloqueador pls?,soporte,soporte_11
+1482,ya cancele elll saldo pls,pago,pago_10
+1483,oye ya esta en camino gracias,envio,envio_22
+1484,todavia lo tienes?,disponibilidad,disponibilidad_16
+1485,a que hora atienden?,otros,otros_15
+1486,envian por shalom por fa,envio,envio_04
+1487,Joven confirmo el pedido de el teclado,pedido,pedido_12
+1488,me pasas el precio de el serum !!,precio,precio_07
+1489,Confirmame si te llego el pago x fa,pago,pago_17
+1490,buenas tardes cual es el costo de el set de brochas,precio,precio_23
+1491,Hola amiga cada cuanto se aplica la crema hidratante,soporte,soporte_16
+1492,holaa me cotizas 5 de lass zapatillas blancas?,precio,precio_24
+1493,¿hola cuando te llega stock de ellll buzo por favor?,disponibilidad,disponibilidad_08
+1494,hola me enviaron otro color gracia sde antemano 😡,reclamo,reclamo_04
+1495,Buen dia envian x olva ??,envio,envio_17
+1496,amiga el envio es gratis,envio,envio_13
+1497,Ok gracias 😊,otros,otros_27
+1498,buenas tardes precio porfa,precio,precio_19
+1499,Buenas noches te quedan media docena? 😡,disponibilidad,disponibilidad_13
+1500,holaa hay disponible la crema hidratante,disponibilidad,disponibilidad_07
+1501,YA SE AGOTO LA LAMPARA LED XFA?,disponibilidad,disponibilidad_17
+1502,pesimo servicio gracias?,reclamo,reclamo_06
+1503,cuanto demora en lleagr a laredo?,envio,envio_01
+1504,Amiga cuanto cuesta las sandalias,precio,precio_00
+1505,HOLAA HAY DISPONIBLE LAS ZAPATILLAS BLANCAS POR FA,disponibilidad,disponibilidad_07
+1506,aceptan itnerbank,pago,pago_19
+1507,joven hasta que hora hacen delivery gracias de antemano,envio,envio_21
+1508,cuanto??,precio,precio_28
+1509,Hola quiero 3p ara regalo,pedido,pedido_17
+1510,amigo el delivery llega hasta la puerta,envio,envio_18
+1511,Joven cual es el costo de el case !!? 😬,precio,precio_23
+1512,Buenas noches tienes el set de brochas original saludos,disponibilidad,disponibilidad_11
+1513,buenas tardes tienes otros colores de las zapatillas blancas por fa,disponibilidad,disponibilidad_09
+1514,buenas noches precio de las medias porfa? ❤️,precio,precio_02
+1515,buenas noches cuanto esta la mochila 🙏,precio,precio_04
+1516,buenas noches sigu edisponible lo de la publicacionn saludos,disponibilidad,disponibilidad_10
+1517,daleee 😅,otros,otros_09
+1518,amiga te yape e70 revisaaaa,pago,pago_16
+1519,¿oye q precio x mayor xfa? 😡,precio,precio_30
+1520,buen dia ya pague y no me responden porfa?,reclamo,reclamo_05
+1521,a como el par bendiciones 😅,precio,precio_05
+1522,hola amiga todavia tienes ennnn rosado,disponibilidad,disponibilidad_02
+1523,Buenas ahi va el comprobante,pago,pago_12
+1524,buenas tardes me mandas fotos de lo q tienes de la mochila porfa 🤔,disponibilidad,disponibilidad_24
+1525,hola la app dee el teclado no sincroniza,soporte,soporte_12
+1526,buen dia el envio es gratis bendiciones,envio,envio_13
+1527,Señito hacen delivery a florencia de mora ?,envio,envio_00
+1528,Amiga te acabo de plinear bendiciones 👍,pago,pago_11
+1529,"hola buenas me lo lleov, como hago",pedido,pedido_09
+1530,señito dan boleta o factura ?,soporte,soporte_20
+1531,Joven como hago un cambio xfa,soporte,soporte_14
+1532,hola buenas hay de otra marca,disponibilidad,disponibilidad_22
+1533,tienen otraa pagina,otros,otros_18
+1534,hay en rosado o solo en marron pls,disponibilidad,disponibilidad_12
+1535,Me cobrraon de mas,reclamo,reclamo_13
+1536,hola buenas dame media docena las sandalias para el fin de semana porfaaaa,pedido,pedido_11
+1537,puedo cambiar la direccion de entrega gracias? 🔥,envio,envio_24
+1538,holaaa te acabo de plinear gracias de antemano,pago,pago_11
+1539,señito ya esta enn camino ?,envio,envio_22
+1540,El envio es gratis saludos,envio,envio_13
+1541,Disculpa ya salio mi pedido por fa?,envio,envio_07
+1542,buen dia separamelo hasta ellll fin de semana !!,pedido,pedido_06
+1543,hola buenas por donde viene el motorizado !!,envio,envio_08
+1544,me pasasss el precio de la funda del iphone gracias de antemano,precio,precio_07
+1545,CUANDO TE LLEGA STOCK DE LAS ZAPATILLAS !!?,disponibilidad,disponibilidad_08
+1546,Amigo va a volver a llegar el case bendiciones?,disponibilidad,disponibilidad_18
+1547,BUENAS TARDES PRECIO? PLS,precio,precio_27
+1548,Buen dia como vinculo el teclado al celular ?,soporte,soporte_05
+1549,Hola como se usa el serum 🙂,soporte,soporte_15
+1550,¿como se aplica la crema hidratante bendiciones?,soporte,soporte_11
+1551,uy no 😅,otros,otros_29
+1552,buen dia a cuanto la funda del iphone ?,precio,precio_01
+1553,buen dia tienes catalogo ? 😅,disponibilidad,disponibilidad_25
+1554,listo ya pague pls,pago,pago_02
+1555,Hola cuanto cuesta la lampara led! ! 😢,precio,precio_00
+1556,amiga ya se agoto le case,disponibilidad,disponibilidad_17
+1557,oye sigue disponible lo de la publicacion gracias de antemano?,disponibilidad,disponibilidad_10
+1558,oye el q sale en la foto cuanto esta bendiciones,precio,precio_25
+1559,la lampara led se malogro al dia pls,reclamo,reclamo_16
+1560,👍 😡,otros,otros_13
+1561,¿buenas?,otros,otros_01
+1562,holaa quieor hacer un pedido,pedido,pedido_07
+1563,garcias?,otros,otros_04
+1564,buenas noches tienes precio por docena ?,precio,precio_17
+1565,Hola como hagoooo valer la garantia ?,soporte,soporte_07
+1566,vendes al por mayor para negoico,otros,otros_38
+1567,amigo cuanto me sale las ojotas talla m x favor,precio,precio_18
+1568,queda el cargador tipooo c saludos 😅,disponibilidad,disponibilidad_04
+1569,buenas noches tienes catalogo !! ❤️,disponibilidad,disponibilidad_25
+1570,cuanto sale la cartera en marron !!,precio,precio_08
+1571,"Disculpa ya me decidi, quiero el cargador tipooo c !!",pedido,pedido_23
+1572,oye no se parece a la foto gracias de antemano,reclamo,reclamo_21
+1573,buenas tardes hay disponible la plancha de cabello pls?,disponibilidad,disponibilidad_07
+1574,🙏?,otros,otros_14
+1575,hola separamelo hasta manana gracias de antemano,pedido,pedido_06
+1576,que precio tiene el cargador tipoooo c gracias,precio,precio_03
+1577,oye me cobraron de mas por favor,reclamo,reclamo_13
+1578,buenas tardes ocmo reseteo el cargador tipo c por favor,soporte,soporte_18
+1579,¿cuanto me sale el jean talla 41 pls?,precio,precio_18
+1580,hola buenas me apartas 2 de la lampara led porfa saludos?,pedido,pedido_04
+1581,hola buenas el delivery a mansiche cuanto es bendiciones,envio,envio_05
+1582,Holaa hacen descuento si llevo un par x favor,precio,precio_11
+1583,hola amiga costo de los audifonos inalambricos y del envio aaaa laredo 😢,precio,precio_29
+1584,buen dia hasta ahora no me llega nada,reclamo,reclamo_00
+1585,amigo ya esta en camino gracias de antemano,envio,envio_22
+1586,Toadvia lo tienes !!,disponibilidad,disponibilidad_16
+1587,Buenas noches tienes otros colores de la crema hidratante gracias,disponibilidad,disponibilidad_09
+1588,Hola rpecio? porfa 🙂,precio,precio_27
+1589,quiero comprar el mouse gamer 🙂,pedido,pedido_14
+1590,disculpa lo quiero pa esta tarde ?,pedido,pedido_02
+1591,Señito me separas el polo oversize en azul por fa?,pedido,pedido_01
+1592,DISCULPA YA CANCELE EL SALDO ??,pago,pago_10
+1593,oye como se aplica el perfume?,soporte,soporte_11
+1594,joven como se lava las zapatillas blancas?,soporte,soporte_10
+1595,Buen dia como se usa el serum 😊,soporte,soporte_15
+1596,oye como hago u ncambio pls,soporte,soporte_14
+1597,"holaa quiero 2, para en la noche gracias",pedido,pedido_20
+1598,joven cuanto cuesta con el delivery incluido,precio,precio_14
+1599,cuando llega mi pedido ?? ❤️,envio,envio_02
+1600,Cuanto cuesta el perfume pls,precio,precio_00
+1601,Señito cual es el costo de la lampara led saludos,precio,precio_23
+1602,¿disculpa puedo cambiar la direccion de entrega graciassss de antemano?,envio,envio_24
+1603,buenas noches 😊,otros,otros_32
+1604,buenas hacen delivery a el golf porfa,envio,envio_00
+1605,BUENAS LLEVO UNA SEMANA ESPERANDO SALUDOS? 😊,reclamo,reclamo_11
+1606,Buen dia 🔥,otros,otros_03
+1607,HOLA LO QUIERO PARA EL LUNES PROFA,pedido,pedido_02
+1608,buenas me mandas fotos de lo que tienes de el polo oversize !! 😢,disponibilidad,disponibilidad_24
+1609,oye tiene garantia los audifonos inalambricos porfa,soporte,soporte_06
+1610,¿quien es?,otros,otros_23
+1611,Me apartas una docena de el protector de pantalla porfa gracias,pedido,pedido_04
+1612,señito pagado ✅ pls,pago,pago_14
+1613,¿cuanto sale el buoz ennn blanco saludos?,precio,precio_08
+1614,buen dia hay disponible le perfumee saludos,disponibilidad,disponibilidad_07
+1615,¿joven anotame 1 de la casaca dee cuero porfa?,pedido,pedido_08
+1616,hola pued orecoger en tienda?,envio,envio_11
+1617,aun hay stock de la crema hidratante porfa 🤔,disponibilidad,disponibilidad_03
+1618,holaa envian por olva saludos,envio,envio_17
+1619,joven sigue al mismo precio la casaca gracias de antemano 🔥,precio,precio_26
+1620,buenas tardes hasta ahora no me llega nada gracias,reclamo,reclamo_00
+1621,Buena snoches como se usa el serum gracias,soporte,soporte_15
+1622,Buenas noches te quedan 3 xfa 🙂,disponibilidad,disponibilidad_13
+1623,Buenas noches me mandas fotos de lo q tienes de la cuenta de disney pls 😢,disponibilidad,disponibilidad_24
+1624,hola amiga precio de la gorra porfa 😊,precio,precio_02
+1625,buen dia quiero dos el short,pedido,pedido_00
+1626,me pasas el manual de elll smartwatch,soporte,soporte_08
+1627,buenas 😊,otros,otros_01
+1628,joven hasta ahora no me llega nada porfa 😅,reclamo,reclamo_00
+1629,Buen dia aun esta el teclado de la foto saludos,disponibilidad,disponibilidad_26
+1630,buenas noches pase el yape hace rato gracias de antemano 😢,pago,pago_22
+1631,El reloj se malogro al dia porfa,reclamo,reclamo_16
+1632,disculpa envie el voucher !!?,pago,pago_13
+1633,¿joven ya se agoto la blusa? 😅,disponibilidad,disponibilidad_17
+1634,joven confirmo el pedido de las zapatillas blancas saludos,pedido,pedido_12
+1635,Buenas cuanto cuesta con el delivery incluido,precio,precio_14
+1636,"amigoo quiero 2, para el fin de semana",pedido,pedido_20
+1637,Buenas la casaca de cuero a cuanto amiga gracias 😡,precio,precio_20
+1638,sta en oferta la casaca de cuero ?,precio,precio_22
+1639,jovennnn me lo pueden entregar pasado manana gracias de antemano,envio,envio_09
+1640,señito puedo recoger en tienda,envio,envio_11
+1641,es tu tienda 🔥,otros,otros_36
+1642,buen dia quiero 3 para regalo gracias,pedido,pedido_17
+1643,¿oye ahi va el comprobante ??,pago,pago_12
+1644,Hola me interesa los audifonos inalambricos lo quiero porfa,pedido,pedido_15
+1645,Buenas se puede cambiar de talla graciasss 😊,soporte,soporte_13
+1646,¿buenas precio? pls?,precio,precio_27
+1647,Buenas noches tienes las zapatillas blanca sen tienda fisica xfa?,disponibilidad,disponibilidad_21
+1648,Hola amiga deseo adquirir la blusa saludos,pedido,pedido_22
+1649,Disculpa aun esta la plancha de cabello de la foto gracias,disponibilidad,disponibilidad_26
+1650,cuando te llega stock de las ojotas !! 🙏,disponibilidad,disponibilidad_08
+1651,OK GRACIASSSS?,otros,otros_27
+1652,Señito cuanto sta el mouse gamer? 😬,precio,precio_04
+1653,amigo aceptan bbvaaa x favor?,pago,pago_19
+1654,"¿me lo llevo, comoooo hago gracias de antemano?",pedido,pedido_09
+1655,"Hola,c omo estas ✅",otros,otros_39
+1656,joven ya salio mi pedido,envio,envio_07
+1657,Hola puedo recoger en tienda pls 👍,envio,envio_11
+1658,buenas noches ya se agoto la funda del iphone ? 😡,disponibilidad,disponibilidad_17
+1659,Buen dia precio? saludos,precio,precio_27
+1660,Buenas noches tienes la talla s en negro porfa 🙏,disponibilidad,disponibilidad_19
+1661,hola?,otros,otros_00
+1662,amiga me separas el case en verde porfa,pedido,pedido_01
+1663,amiga quiero 1 las medias saludos,pedido,pedido_00
+1664,Beun dia hay stock xfa 🙏,disponibilidad,disponibilidad_15
+1665,Joven me cotizas 2 de la casaca saludos 👍,precio,precio_24
+1666,Pueden dejarlo en la porteria !!,envio,envio_19
+1667,Hola amiga q valor tiene la funda del iphone gracias de antemano?,precio,precio_06
+1668,hola buenas precio porfa gracias,precio,precio_19
+1669,hola hloa?,otros,otros_33
+1670,hola me pasas el manual de el teclado bendiciones,soporte,soporte_08
+1671,¿hola el reloj vino fallado por favor?,reclamo,reclamo_07
+1672,Joven me interesa la crema hidratante lo quiero porfa,pedido,pedido_15
+1673,JAJAJA,otros,otros_12
+1674,amiga cuando te llega stock de el jean saludos?,disponibilidad,disponibilidad_08
+1675,Buenas em pasas el precio de el labial matte por favor,precio,precio_07
+1676,estanc ontratando personal,otros,otros_20
+1677,oye te yapee ellll adelanto bendiciones,pago,pago_09
+1678,Buenas hacen delivery a alto trujillo bendiciones,envio,envio_00
+1679,buenas noches hay en negro o solo en beige saludos,disponibilidad,disponibilidad_12
+1680,me separas el buzo en plomo xfa 🙏,pedido,pedido_01
+1681,hola buenas hacen descuento si llevo 1 gracias 😅,precio,precio_11
+1682,Dalee,otros,otros_09
+1683,tienes instagram 🤔,otros,otros_37
+1684,perfecto,otros,otros_11
+1685,oye dame 2 las ojotas para pasado manana gracias de antemano,pedido,pedido_11
+1686,Hola buenas como vinculo el reloj al celular xfa,soporte,soporte_05
+1687,amigo quiero unn par para regalo,pedido,pedido_17
+1688,uy no?,otros,otros_29
+1689,bueans separame el ultimo,pedido,pedido_16
+1690,amigo anotame dos de las ojotas bendiciones?,pedido,pedido_08
+1691,Oye se puede cambiar de talla xfa,soporte,soporte_13
+1692,¿hola buenas puedo recoger en tienda gracias de antemano?,envio,envio_11
+1693,Buenas tardes ya pague y no me responden gracias,reclamo,reclamo_05
+1694,¿hola hola? 😊,otros,otros_33
+1695,disculpa hay las zaaptillas talla s ?? ✅,disponibilidad,disponibilidad_01
+1696,Amiga tienes el cargador tipo c en blanco bendiciones,disponibilidad,disponibilidad_00
+1697,precio porfa,precio,precio_19
+1698,Buenasss tardes,otros,otros_02
+1699,disculpa cual es el costo de la blusa,precio,precio_23
+1700,Disculpa puedo recoger en tienda,envio,envio_11
+1701,Disculpa anotame 4 de las zapatillas blancas bendiciones?,pedido,pedido_08
+1702,queda el cargador tipo c gracias,disponibilidad,disponibilidad_04
+1703,amigo hay las sandalias talla 40 gracias de antemano,disponibilidad,disponibilidad_01
+1704,despuesss paso,otros,otros_28
+1705,felicidadesp or la tienda?,otros,otros_31
+1706,Hola buenas x donde viene el motorizado xfa,envio,envio_08
+1707,¿hola amiga el reloj vino fallado?,reclamo,reclamo_07
+1708,puedo pagar con plinnnn,pago,pago_20
+1709,¿hola hay stock?,disponibilidad,disponibilidad_15
+1710,joven tienes el reloj en tienda fisica ?,disponibilidad,disponibilidad_21
+1711,buenas el delivery llega hasta la puerta xfa,envio,envio_18
+1712,¿holaa cuanto??,precio,precio_28
+1713,hola amiga queda la gorra gracias de antemano,disponibilidad,disponibilidad_04
+1714,graciasss,otros,otros_04
+1715,ya cancele el saldo,pago,pago_10
+1716,deposite a la cuenta que me pasaste gracias?,pago,pago_24
+1717,oye confirmame si te llego el pago,pago,pago_17
+1718,¿jovennn quiero hacer un pedido saludos? 😡,pedido,pedido_07
+1719,Hola buenas dan boleta o factura porfa,soporte,soporte_20
+1720,señito hacen envios a provincia bendiciones,envio,envio_03
+1721,confirmame sit e llego el pago xfa 🔥,pago,pago_17
+1722,HOLAA EL ENVIO ES GRATIS PORFA,envio,envio_13
+1723,Buenas sta en oferta el cargador tipo c bendicioens,precio,precio_22
+1724,Amiga el bluetooth no se empareja,soporte,soporte_17
+1725,"hola amiga lo compro, me mandas el teclado aaa los pinos",pedido,pedido_21
+1726,oye quiero hacer un pedidoo,pedido,pedido_07
+1727,buenas noches?,otros,otros_32
+1728,me pasas tu numero de contactooo ✅,otros,otros_21
+1729,Joven agregale el labial matte a mi pedido,pedido,pedido_13
+1730,a cuanto la casacap orfa,precio,precio_01
+1731,hola holaa,otros,otros_33
+1732,"Hola ya deposite, revisa porfa saludos 😡",pago,pago_05
+1733,Hola tienes en talla 14 !!,disponibilidad,disponibilidad_05
+1734,señito hay la casaca talla l ?,disponibilidad,disponibilidad_01
+1735,Hola amiga cuanto cuesta con el delivery incluido xfa?,precio,precio_14
+1736,¿me lo pueden entregar el luens gracias de antemano?,envio,envio_09
+1737,tienes el short para entregar en san andres pls,disponibilidad,disponibilidad_14
+1738,hola q precio tiene el cargador tipo c ?,precio,precio_03
+1739,Buenas hacen entregas en salaverry gracias,envio,envio_10
+1740,AMIGO EL PRECIO DE LA PUBLICACION ES REAL PORFA,precio,precio_15
+1741,hola cuando te llega stock de los audifonos inalambricos bendiciones?,disponibilidad,disponibilidad_08
+1742,ya?,otros,otros_10
+1743,hola buenas quiero dos la lampara led ?,pedido,pedido_00
+1744,amiga quiero media docena el mouse gamer saludos,pedido,pedido_00
+1745,Joven ya te yapee porfa,pago,pago_00
+1746,Quiero hacer unn pedido !!,pedido,pedido_07
+1747,tienes isntagram,otros,otros_37
+1748,Cuanto esta el parlantee buletooth?,precio,precio_04
+1749,señito quiero comprar lass medias gracias,pedido,pedido_14
+1750,Oye quiero comprar el reloj x favor,pedido,pedido_14
+1751,TRABAJAN CON BOLETA,otros,otros_19
+1752,buen dia en cuanto tiempo me llega? 😡,envio,envio_15
+1753,oye me pasas el percio de las sandalias x favor?,precio,precio_07
+1754,Tienes otros colores de el parlante bluetooth gracias de antemano,disponibilidad,disponibilidad_09
+1755,señito donde qued asu tienda porfa,envio,envio_12
+1756,hola buenas quiero 5 la casaca de cuerooo?,pedido,pedido_00
+1757,buenas? 🤔,otros,otros_01
+1758,¿buenas cuanto? por favor?,precio,precio_28
+1759,muchas gracias,otros,otros_05
+1760,amigo puedo pagar con plin gracias,pago,pago_20
+1761,la app de el mouse gamer no sincroniza? 👍,soporte,soporte_12
+1762,holaa tienes otros colores de la casaca x favor,disponibilidad,disponibilidad_09
+1763,buenas tardes te acabo de plinear pls?,pago,pago_11
+1764,buen dia confirmame si te llego el pago por favor,pago,pago_17
+1765,disculpa por dond eviene el motorizado gracias 🙏,envio,envio_08
+1766,buenas tardes queda las zapatillas blancas x favor,disponibilidad,disponibilidad_04
+1767,yaa,otros,otros_10
+1768,Buen dia a que hora llega,envio,envio_06
+1769,buen dia precio porfa graciasss,precio,precio_19
+1770,atienden los domingos 😊,otros,otros_16
+1771,¿quiero pedir el vestido talla 41 gracias de antemano? 🙂,pedido,pedido_03
+1772,¿atienden los domingos?,otros,otros_16
+1773,hola amiga a cuanto la mochila,precio,precio_01
+1774,buenas tardes tienes la tallaa 36 en azul x favor,disponibilidad,disponibilidad_19
+1775,¿SEÑITO HACEN ENVIOS A PROVINCIA? 😊,envio,envio_03
+1776,holaa ya salio mi pedido,envio,envio_07
+1777,¿disculpa pague 150 confirma saludos?,pago,pago_07
+1778,Joven el precio de la publicacion es real pls,precio,precio_15
+1779,buenas tardes hayyy disponible el reloj !!,disponibilidad,disponibilidad_07
+1780,buen dia me dejaron plantada con el pedido xfa,reclamo,reclamo_22
+1781,Buenas noches 😅,otros,otros_32
+1782,amigo necesito factura con ruc ? ❤️,soporte,soporte_21
+1783,"Holaa no me funciona, como lo configuro",soporte,soporte_00
+1784,hola lo quieroo pa el sabado por fa,pedido,pedido_02
+1785,Me enviaron otro color ?,reclamo,reclamo_04
+1786,Buenas precio? !!,precio,precio_27
+1787,Perfecto 😢,otros,otros_11
+1788,buenas como se aplica elll set de brochas gracias de antemano,soporte,soporte_11
+1789,señito cambia mi pedido a talla 38 bendiciones,pedido,pedido_18
+1790,hola amiga a cuanto lo dejas porfa,precio,precio_16
+1791,buenas tardes es una estafa su pagina,reclamo,reclamo_19
+1792,holaa tienes en talla 42 xfa,disponibilidad,disponibilidad_05
+1793,Amiga tienes los audifonosss inalambricos original,disponibilidad,disponibilidad_11
+1794,ok graciasss?,otros,otros_27
+1795,Hola buenas puedo cambiar la direccion de entrega xfa,envio,envio_24
+1796,buenas noches cambia mi pedido a talla 41,pedido,pedido_18
+1797,el delivery llega hasta la puerta,envio,envio_18
+1798,"Lo compro, me mandas la plancha de cabello aaa moche xfa 😬",pedido,pedido_21
+1799,Tienes la cartera en tienda fisica bendiciones 😡,disponibilidad,disponibilidad_21
+1800,oye envian x olva gracias deeee antemano,envio,envio_17
+1801,Buenas hay en azul o solo en blanco,disponibilidad,disponibilidad_12
+1802,hay las zapatilals talla 39 xfa?,disponibilidad,disponibilidad_01
+1803,señito el bluetooth no se empareja gracias de antemano?,soporte,soporte_17
+1804,buenas tienes la mochila en tienda fisica? 😢,disponibilidad,disponibilidad_21
+1805,señito ya te pase por deposito bcp bendiciones,pago,pago_01
+1806,buenas noches quiero comprar el bloqueador bendiciones?,pedido,pedido_14
+1807,"hola amiga me lo llevo, como hago xfa",pedido,pedido_09
+1808,separame el ultimo graciassss de antemano,pedido,pedido_16
+1809,disculpa el bluetooth no se empareja !!?,soporte,soporte_17
+1810,¿holaa en cuanto tiempo me llega? ✅,envio,envio_15
+1811,joven lo uqiero para pasado manana x fa 🤔,pedido,pedido_02
+1812,Oye me separassss las ojotas en marron por fa,pedido,pedido_01
+1813,Sigues vendiendo 🤔,otros,otros_22
+1814,buenas tardes me dan el numeor de seguimiento pls 😢,envio,envio_16
+1815,hola buenas esta en oferta las sandalias porfa,precio,precio_22
+1816,buenas tienes catalogo,disponibilidad,disponibilidad_25
+1817,a q horaa llega por favor,envio,envio_06
+1818,es tu tienda,otros,otros_36
+1819,Hola amiga t eenvio la captura del deposito bcppp porfa,pago,pago_03
+1820,a que numero yapeo !!,pago,pago_18
+1821,hola buenas com ovinculo el reloj al celular ?,soporte,soporte_05
+1822,buen dia sta en oferta las medias !!,precio,precio_22
+1823,amiga cuanto cuesta el bloqueador?,precio,precio_00
+1824,trabajan con boletaa 👍,otros,otros_19
+1825,Disculpa como vinculo el teclado al celular gracias ❤️,soporte,soporte_05
+1826,Buen diaaaa en vez de rosado quiero verde bendiciones,pedido,pedido_19
+1827,¿buenas noches tienes la gorra en tienda fisica por favor? 👍,disponibilidad,disponibilidad_21
+1828,el motorizado nunca lelgo !! ✅,reclamo,reclamo_12
+1829,Hola precio dee l labial matte gracias,precio,precio_02
+1830,señito como vinculo el parlante bluetooth al celular gracias de antemano,soporte,soporte_05
+1831,Aceptan tarjeta por favor,pago,pago_19
+1832,Hoal buenas confirmo el pedido de las medias,pedido,pedido_12
+1833,Y cuanto cuesta elll de color beige pls?,precio,precio_21
+1834,amiga llega pasado manana a san andres x favor,envio,envio_14
+1835,hola amiga la cuenta de disney a cuanto amgia bendiciones,precio,precio_20
+1836,buenas agregale la crema hidratante a mi pedido gracias de antemano,pedido,pedido_13
+1837,holaa cuanto es lo menos porfa,precio,precio_12
+1838,joven devuelvanme mi plata porfa,reclamo,reclamo_14
+1839,amiga te yapee 45 revisa !! 🙏,pago,pago_16
+1840,hola amiga la cartera llego roto xfa?,reclamo,reclamo_02
+1841,Señito cuanto? bendicioness?,precio,precio_28
+1842,hacen envios a provincia pls,envio,envio_03
+1843,Q precio x mayor ?,precio,precio_30
+1844,buen dia me interesa la cartera lo quiero gracias de antemano,pedido,pedido_15
+1845,buenas nadie me contesta bendiciones,reclamo,reclamo_18
+1846,tienen otra pagina 😡,otros,otros_18
+1847,Buenas le motorizado nunca llego bendiciones 😡,reclamo,reclamo_12
+1848,Joven cuanto me sale las zapatillas blancas talla s bendiciones,precio,precio_18
+1849,buenas tardes ya cancele el saldo,pago,pago_10
+1850,amiga hacen entregas en primavera !!?,envio,envio_10
+1851,el mouse gamer llego roto bendiciones,reclamo,reclamo_02
+1852,buen dia te quedan media docena por fa,disponibilidad,disponibilidad_13
+1853,tienes instagramm,otros,otros_37
+1854,holaa agregale el polo oversize a mi pedido,pedido,pedido_13
+1855,¿holaa me cotizas 3 de la lampara leddd?,precio,precio_24
+1856,joven me llego incompleto?,reclamo,reclamo_17
+1857,holaa cual es el costo de el bloqueador ?? 🙂,precio,precio_23
+1858,JOVEN PUEDO RECOGER EN TIENDA 👍,envio,envio_11
+1859,disculpa pesimo servicio,reclamo,reclamo_06
+1860,hola cuandooo llega mi pedido pls,envio,envio_02
+1861,Hola amiga hacen entregas en santa maria,envio,envio_10
+1862,hola cuanto cuesta con el delivery incluido gracias?,precio,precio_14
+1863,Hola info deee precio xfa,precio,precio_13
+1864,Amiga te envio la captura del plin x favor,pago,pago_03
+1865,buenas tienes las ojoats en beige bendiciones,disponibilidad,disponibilidad_00
+1866,hola queda el short ?? ❤️,disponibilidad,disponibilidad_04
+1867,hola hay disponible el protector de pantalla gracias?,disponibilidad,disponibilidad_07
+1868,Hola buenas separame el ultimo,pedido,pedido_16
+1869,señito ya transferi a tu cuenta tarjeta por favor 🔥,pago,pago_23
+1870,disculpa me pasas el manual de el cargador tipo c pls 😊,soporte,soporte_08
+1871,"Joven me lol levo, como hago !!",pedido,pedido_09
+1872,buenas tardes confirmo el pedido de la blusa ? 😊,pedido,pedido_12
+1873,uy noo? 🙂,otros,otros_29
+1874,oye las zapatillas llego roto bendiciones,reclamo,reclamo_02
+1875,Amigo costo de el buzo y del envio a el bosque x favor,precio,precio_29
+1876,Buen dia tienes las sandaliassss original por favor 🤔,disponibilidad,disponibilidad_11
+1877,holaa todavia tienes en negro por favor,disponibilidad,disponibilidad_02
+1878,buenas tardes te acabo de plinear pls,pago,pago_11
+1879,Disculpa como reseteo el reloj 😅,soporte,soporte_18
+1880,Joven pague 50 confirma saludos,pago,pago_07
+1881,¿buenas tardes el que sale en la foto cuanto sta? ✅,precio,precio_25
+1882,cuanto seriaaaa x media docena gracias,precio,precio_09
+1883,¿amiga esta enn oferta la cuenta de disney por favor? 😡,precio,precio_22
+1884,Tienes el protector de pantalla para entregar en la noria ?,disponibilidad,disponibilidad_14
+1885,Hola pase el yape hace rato saludos,pago,pago_22
+1886,Hola buenas se puede cambiar de talla saludos,soporte,soporte_13
+1887,Hola amiga quieroo comprar el vestido !!,pedido,pedido_14
+1888,¿buenas noches q modelos tienes bendiciones?,disponibilidad,disponibilidad_23
+1889,estan atendiendo 😊,otros,otros_17
+1890,¿amiga me pasas el precio de el vestido ?? 🙂,precio,precio_07
+1891,Buenas el bluetooth no se empareja?,soporte,soporte_17
+1892,amigo me apartas 1 de la crema hidratante porfa bendicioness,pedido,pedido_04
+1893,Buenas noches a que numero yapeo ?,pago,pago_18
+1894,oye aun hay stock de el bloqueador porfa?,disponibilidad,disponibilidad_03
+1895,Amiga necesito factura con ruc porfa 😅,soporte,soporte_21
+1896,amiga cuanto me sale el vestido talla 37 saludos,precio,precio_18
+1897,hola amiga llega manana a florencia de mora ?,envio,envio_14
+1898,Hacen entregasss contraentrega en el golf porfa,envio,envio_20
+1899,buen dia me apartas tres de la plancha de cabello porfa !!,pedido,pedido_04
+1900,Sorry? ✅,otros,otros_35
+1901,Señito envian por shalom gracias de antemano,envio,envio_04
+1902,Amigo hay disponible el plan de spotify bendiciones,disponibilidad,disponibilidad_07
+1903,cual es el costo de el parlante bluetooth xfa,precio,precio_23
+1904,amiga agregale el vestido a mi peddio ?,pedido,pedido_13
+1905,hola buenas me apartas tres de la crema hidratante porfa?,pedido,pedido_04
+1906,Ya,otros,otros_10
+1907,lo epnsare,otros,otros_25
+1908,seiñto te pago contraentrega o adelantado !!? 🤔,pago,pago_21
+1909,señito cuanto esta el polo oversize !!?,precio,precio_04
+1910,Amigo y cuanto cuesta el de color verde xfa ✅,precio,precio_21
+1911,hola como se usa el serum gracias de antemano 😅,soporte,soporte_15
+1912,hola buenas tienes la lampara led ennnn marron xfa,disponibilidad,disponibilidad_00
+1913,como se aplica la crema hidratante por favor,soporte,soporte_11
+1914,amigo se puede cambiar de talla !!,soporte,soporte_13
+1915,Hola que modelos tienes 🔥,disponibilidad,disponibilidad_23
+1916,Estan contratando personal?,otros,otros_20
+1917,Oye que colores tienes de la casaca de cuero gracias de antemano,disponibilidad,disponibilidad_20
+1918,Hola amiga el precio de la publicacion es real?,precio,precio_15
+1919,holaa a cuanto la lbusa,precio,precio_01
+1920,buenas me dan el numero de seguimiento xfa,envio,envio_16
+1921,"hola, como estas 😡",otros,otros_39
+1922,amiga precio de el serum saludos,precio,precio_02
+1923,buenas tardes precio por mayor de el mouse gamer pls?,precio,precio_10
+1924,todavia tienes en beige saludos 🔥,disponibilidad,disponibilidad_02
+1925,Amigo dame tres las sandalias para hoy saludos,pedido,pedido_11
+1926,oye cuanto sale las zapatillas blancas en rojo !!,precio,precio_08
+1927,hola listo ya pague,pago,pago_02
+1928,buenas puedo pagar con efectivo?,pago,pago_20
+1929,precio porfa xfa ❤️,precio,precio_19
+1930,El parlante bluetooth vino fallado por fa 😢,reclamo,reclamo_07
+1931,oye me lo pueden entregar el fin de semana por fa,envio,envio_09
+1932,HOLA COMO HAGO VALER LA GARANTIA XFA,soporte,soporte_07
+1933,joven hay de otra marca !!?,disponibilidad,disponibilidad_22
+1934,llego mojado el paquete fxa,reclamo,reclamo_20
+1935,BUENAS TARDES CUANTO? GRACIAS DE ANTEMANO?,precio,precio_28
+1936,joven ahi va el comprobante gracias,pago,pago_12
+1937,que colores tienes de el parlante bluetooth ?,disponibilidad,disponibilidad_20
+1938,holaa cuando te llega stock de el protector de pantalla por favor,disponibilidad,disponibilidad_08
+1939,buen dia aceptan plin ??,pago,pago_19
+1940,Oye hay ennnn ebige o solo en verde saludos,disponibilidad,disponibilidad_12
+1941,hola amiga deposite a la cuenta que me pasaste,pago,pago_24
+1942,señito te mande 50 soles porr interbank,pago,pago_06
+1943,HOLAAAA MIGA LLEGO EL PARLANTE BLUETOOTH EN BEIGE BENDICIONES,disponibilidad,disponibilidad_06
+1944,el motorizado nunca llego porfa,reclamo,reclamo_12
+1945,Holaa hacennnn cambios si no me queda ?,soporte,soporte_19
+1946,holaa a cuanto lo dejas 🔥,precio,precio_16
+1947,Holaa quiero el de color rojo talla xl porfa ✅,pedido,pedido_10
+1948,amig ohacen entregas en santa maria 😊,envio,envio_10
+1949,cuanto vale la planch ade cabello porfa 🔥,precio,precio_31
+1950,señito ya se agoto el cargador tipo c gracias de antemano 🤔,disponibilidad,disponibilidad_17
+1951,hola buenas cuanto cuesta con el delivery incluido asludos? 🔥,precio,precio_14
+1952,oye tiene garantia los audifonos inalambricos x favor? 😬,soporte,soporte_06
+1953,Hola quiero mi devolucion,reclamo,reclamo_08
+1954,hola amiga hasta ahoraa no me llega nada gracias ✅,reclamo,reclamo_00
+1955,JOVENNN HACEN DELIVERY A PRIMAVERA XFA,envio,envio_00
+1956,Amiga me mandas fotos de lo que tienesss de la plancha de cabello saludos,disponibilidad,disponibilidad_24
+1957,¿ya sta pagado el parlante bluetooth por favor?,pago,pago_08
+1958,hola amiga hay de otra marca por favor? 😢,disponibilidad,disponibilidad_22
+1959,buenas noches me pasas el manual de el parlante bluetooth bendiciones?,soporte,soporte_08
+1960,hola amiga ahi va el comprobante por favor,pago,pago_12
+1961,Dsepues paso,otros,otros_28
+1962,amigo llevo un mes esperando,reclamo,reclamo_11
+1963,amigo a q hoar llega,envio,envio_06
+1964,voy a denunciar !!?,reclamo,reclamo_15
+1965,tienes precio por docena por fa,precio,precio_17
+1966,Buen dia todavia lo tienes saludos?,disponibilidad,disponibilidad_16
+1967,buenas tienes en talla 42?,disponibilidad,disponibilidad_05
+1968,AMIGA TE ACABO DE PLINEAR BENDICIONES,pago,pago_11
+1969,como vinuclo el teclado al celular bendiciones,soporte,soporte_05
+1970,hola te acab odee plinear 😊,pago,pago_11
+1971,okii,otros,otros_07
+1972,hola buenas por donde viene el motorizado xfa,envio,envio_08
+1973,¿señito te pago contraentrega o adelantado gracias?,pago,pago_21
+1974,¿despues paso?,otros,otros_28
+1975,Buen dia cuanto es lo menos,precio,precio_12
+1976,"Amigo ya me decidi, quiero el plan de spotify",pedido,pedido_23
+1977,hola amiga como reseteo la lampara ledd pls,soporte,soporte_18
+1978,q valor tiene las sandalias porfa 🙂,precio,precio_06
+1979,Joven envian x shalom,envio,envio_04
+1980,¿holaa puedo pagar con deposito bcp saludos?,pago,pago_20
+1981,¿llego mojado el paquete?,reclamo,reclamo_20
+1982,hola que precio tiene el case,precio,precio_03
+1983,disculpa aun sta el smartwatch de la foto x favor,disponibilidad,disponibilidad_26
+1984,Buenas separamelo hasta el sabado pls ❤️,pedido,pedido_06
+1985,buenas como se uas el serum pls?,soporte,soporte_15
+1986,buen dia cuanto me sale el buzo talla s bendiciones 😅,precio,precio_18
+1987,¿trabajan con boleta?,otros,otros_19
+1988,luego te confirmo ✅,otros,otros_26
+1989,Hola amiga quiero comprar las zapatillas,pedido,pedido_14
+1990,señito hacen entregasss contranetrega en florencia de mora bendiciones,envio,envio_20
+1991,sigue al mismo precio el labial matte,precio,precio_26
+1992,El delivery llega hasta la puerta?,envio,envio_18
+1993,¿joven cuanto demora en llegar a el bosque !!?,envio,envio_01
+1994,q valor tieen el labial matte?,precio,precio_06
+1995,Buenas tardes agregale el plan de spotify a mi pedido gracias?,pedido,pedido_13
+1996,Hola quiero el de colo rplomooo talla 42 pls 🤔,pedido,pedido_10
+1997,Disculpa confirmo el pedido de las ojotas por favor,pedido,pedido_12
+1998,separame el ultimo gracias?,pedido,pedido_16
+1999,ok? 👍,otros,otros_06
+2000,"hola buenas ya me decidi, quiero la cartera saludos 🔥",pedido,pedido_23
+2001,agregale la crema hidratante a mi pedido gracias? 👍,pedido,pedido_13
+2002,holaa a que hora pasa el motorizado x covicorti gracias,envio,envio_23
+2003,Amigo sta en oferta el short gracias 😊,precio,precio_22
+2004,"hola no mee funciona, como lo configuro gracias",soporte,soporte_00
+2005,sigues vendiendo 🙂,otros,otros_22
+2006,disculpa queda el protector de pantalla saludos ❤️,disponibilidad,disponibilidad_04
+2007,no se como usar el mouse gamer?,soporte,soporte_04
+2008,Buenas noches hasta que hora hacen delivery,envio,envio_21
+2009,señito como hago valer la garantia xfa,soporte,soporte_07
+2010,Joven llevo doss emanas esperandooo !!,reclamo,reclamo_11
+2011,oye quiero 3 para regalo,pedido,pedido_17
+2012,grcaias,otros,otros_04
+2013,Buen dia pase el yape hace rato saludos,pago,pago_22
+2014,señito te quedan una docena xfa,disponibilidad,disponibilidad_13
+2015,hola buenas cual es el costo de la mochila bendiciones?,precio,precio_23
+2016,Buenas nochess cuanto?,precio,precio_28
+2017,Que bonito todo?,otros,otros_30
+2018,amigo me dejaron plantada conn el pedido xfa,reclamo,reclamo_22
+2019,buenas me dan el numero de seguimiento gracias,envio,envio_16
+2020,¿hola amiga el q sale en la foto cuanto esta xfa? 🙏,precio,precio_25
+2021,¿hola buenas quiero comprar el parlante bluetooth pls?,pedido,pedido_14
+2022,a cuanto la cartera porfa 👍,precio,precio_01
+2023,¿oye el q sale en la foto cuanto esta bendiciones?,precio,precio_25
+2024,hola amiga separamelo hasta manana,pedido,pedido_06
+2025,señito a que hora pasa el motorizado por el centro !!,envio,envio_23
+2026,disculpa culall es el costo de el perfume ??,precio,precio_23
+2027,amiga rpecio?? 😅,precio,precio_27
+2028,hola buenas q modelos tienes,disponibilidad,disponibilidad_23
+2029,¿daleee?,otros,otros_09
+2030,puedo cambiar la direccion de entrega xfa,envio,envio_24
+2031,oye me estafaron saludos 😬,reclamo,reclamo_01
+2032,holaa hay stock gracias de antemano 🙏,disponibilidad,disponibilidad_15
+2033,QUIERO UN PAR LA CUENTA DE NETFLIX ??,pedido,pedido_00
+2034,Hola buenas quiero hacer un pedido ?,pedido,pedido_07
+2035,disculpa ahi va el comprobante saludos,pago,pago_12
+2036,buenas cuanto esta la casaca de cuero saludos,precio,precio_04
+2037,buen dia sta en oferta las zapatillas ?,precio,precio_22
+2038,Hola amiga me cotizas 4 de la plancha de cabello?,precio,precio_24
+2039,amigo info de precio xfa,precio,precio_13
+2040,OYEEE YA HICE LA TRANSFERENCIA BENDICIONES,pago,pago_04
+2041,puedo recoger en tiendaaaa gracias,envio,envio_11
+2042,Amiga a como el par ?,precio,precio_05
+2043,buenas,otros,otros_01
+2044,buensa se puede cambiar de talla gracias de antemano,soporte,soporte_13
+2045,joven a q numero yapeo xfa 🙂,pago,pago_18
+2046,¿confirmo el pedido de el short gracias?,pedido,pedido_12
+2047,señito separamelo hasta pasado manana bendiciones ❤️,pedido,pedido_06
+2048,Tienes precio x docena pls,precio,precio_17
+2049,estan atendiendo?,otros,otros_17
+2050,Buen dia me separas el bloqueador en rosado ?,pedido,pedido_01
+2051,"Oye quiero 2, para esta tarde gracias de antemano 🙂",pedido,pedido_20
+2052,aun sta el set de brochas de la foto !! 😢,disponibilidad,disponibilidad_26
+2053,disculpa cual es el costo de la crema hidratante gracias de antemano,precio,precio_23
+2054,Hola buenas aun esta el polo oversize de la foto 😡,disponibilidad,disponibilidad_26
+2055,hola cuando te llega stock de las ojotas ??,disponibilidad,disponibilidad_08
+2056,AMIGO PRECIO DE LAA CASACA,precio,precio_02
+2057,queda las ojotas,disponibilidad,disponibilidad_04
+2058,señito a como el par !!,precio,precio_05
+2059,buenas tardes 😡,otros,otros_02
+2060,holaa yas e agoto el mouse gamer porfa,disponibilidad,disponibilidad_17
+2061,"hola ya me decidi, quiero el vestido gracias de antemano",pedido,pedido_23
+2062,disculpa tienes el parlante bluetooth en tienda fisica gracias,disponibilidad,disponibilidad_21
+2063,hola amiga ya pague y no me responden porfa?,reclamo,reclamo_05
+2064,cuanto? xfa,precio,precio_28
+2065,"señito lo compro, me mandas el perfume a san andres",pedido,pedido_21
+2066,Joven no se como usar el smartwatch gracias de antemano,soporte,soporte_04
+2067,buenas tardes ya transferi a tu cuenta bbva xfa? 😡,pago,pago_23
+2068,Oye cuanto seria por 2 saludos 😊,precio,precio_09
+2069,joven cual es el costo de el teclado !!,precio,precio_23
+2070,HOLA AMIGA HAY LAS SANDALIAS TALAL 39 ??,disponibilidad,disponibilidad_01
+2071,hola buenas me mandaron otra talla bendiciones,reclamo,reclamo_03
+2072,listoo 😅,otros,otros_08
+2073,hola amiga que colores tienes de la cuenta de disney !!,disponibilidad,disponibilidad_20
+2074,Ya te escribo ulego,otros,otros_24
+2075,Buenas cuanto sale la mochila en plomo pls 👍,precio,precio_08
+2076,¿disculpa cuando te lleg astock de el polo oversize ??,disponibilidad,disponibilidad_08
+2077,disculpa precio x mayor de las ojotas? 😢,precio,precio_10
+2078,buen dia puedo cambiar la direccion de entrega porfa ✅,envio,envio_24
+2079,hola tienes la mochila en mraron ?,disponibilidad,disponibilidad_00
+2080,ya esta pagado la gorra gracias de antemano,pago,pago_08
+2081,me cotizas 3 de el smartwatch,precio,precio_24
+2082,costo de el short y del envio a primavera !!?,precio,precio_29
+2083,holaa ya esta pagado las medias gracias,pago,pago_08
+2084,hola a q numero yapeo !!,pago,pago_18
+2085,amiga cambia mi pedido a talla 37 por favor,pedido,pedido_18
+2086,hola a q hora pasa el motorizado porrrr moche por fa 😅,envio,envio_23
+2087,hola amiga hacen entregas en huanchaco ❤️,envio,envio_10
+2088,buenas tardes hay el shortt talla 39 xfa 🙏,disponibilidad,disponibilidad_01
+2089,¿buenas noches cuanto es lo menos gracias de antemano?,precio,precio_12
+2090,¿jajaja?,otros,otros_12
+2091,Buen dia cada cuanto se aplica el bloqueador gracias,soporte,soporte_16
+2092,Buenas noches la app de los audifonos inalambricos no sincroniza porfa,soporte,soporte_12
+2093,señito te mande 150 soles por plin por favor,pago,pago_06
+2094,tienes instagrammmm,otros,otros_37
+2095,holaa llega en la noche as an andres,envio,envio_14
+2096,Disculpa x donde viene el motorizado xfa,envio,envio_08
+2097,amiga te envio la captura del bbva xfa,pago,pago_03
+2098,buenas cuanto? porfa,precio,precio_28
+2099,Amiga ya te pague lo de la crema hidratante porfa? ❤️,pago,pago_15
+2100,hola separame el ultimo,pedido,pedido_16
+2101,hola amiga la mochila llego roto saludos ❤️,reclamo,reclamo_02
+2102,buenas tardes cuanto esta la crema hidratante ?,precio,precio_04
+2103,holaa cada cuanto se aplica el serum,soporte,soporte_16
+2104,YA SE AGOTO EL CARGADOR TIPO C?,disponibilidad,disponibilidad_17
+2105,amigo quieroooo el de color plomo talla 38 pls,pedido,pedido_10
+2106,"buenas noches lo compro, me mandas el short a alto trujillo !!",pedido,pedido_21
+2107,disculpa te yapee 30 revisa xfa 😊,pago,pago_16
+2108,amiga aun esta el bloqueador de laa foto xfa,disponibilidad,disponibilidad_26
+2109,disculpa q valor tiene el reloj por favor,precio,precio_06
+2110,hola buenas cuanto sale el serum en azul bendiciones,precio,precio_08
+2111,Me pasas el precio de el protector de panatlla bendiciones,precio,precio_07
+2112,buenas noches agregale el serum a mi pedido,pedido,pedido_13
+2113,Amigo hay disponible el polo oversize,disponibilidad,disponibilidad_07
+2114,buenas va a volverrr a llegar la casaca de cuero?,disponibilidad,disponibilidad_18
+2115,buenas cuanto es lo menos !!,precio,precio_12
+2116,Hola cuanto ceusta la cuenta de disney,precio,precio_00
+2117,¿oye llega el lunes a el centrooo xfa?,envio,envio_14
+2118,EL BLUETOOTH NO SE EMPAREJA GRACIAS DE ANTEMANO?,soporte,soporte_17
+2119,¿uy no?,otros,otros_29
+2120,q precio x mayor bendiciones 🙏,precio,precio_30
+2121,"buenas ya me decidi, quiero la cuenta de disney",pedido,pedido_23
+2122,amiga separame el ultimoooo,pedido,pedido_16
+2123,hola amiga precio? pls,precio,precio_27
+2124,buenas tardes  aque hora pasa el motorizado por alto trujillo gracias de antemano,envio,envio_23
+2125,buenas noches el polo oevrsize es bamba 🙂,reclamo,reclamo_10
+2126,necesitoo factura con ruc?,soporte,soporte_21
+2127,buenas tardes el delivery a moche cuanto es !!,envio,envio_05
+2128,¿tienes la lampara led en tienda fisica gracias de antemano?,disponibilidad,disponibilidad_21
+2129,q valor tiene el perfume gracias de antemano? 😊,precio,precio_06
+2130,buenas noches a q hora pasa el motorizado x santa maria bendiciones,envio,envio_23
+2131,a que horaal lega?,envio,envio_06
+2132,tienen otra pagina,otros,otros_18
+2133,ya pague y no me responden,reclamo,reclamo_05
+2134,hacen cambios si no me queda saludos,soporte,soporte_19
+2135,Buenas noches ya sta pagado el cargador tipo c pls,pago,pago_08
+2136,señito me pasas elp recio de el polo oversize gracias 😢,precio,precio_07
+2137,Oye hay disponible el polo oversize bendiciones,disponibilidad,disponibilidad_07
+2138,¿amiga pueden dejarlo en la porteria gracias de antemano? 🙏,envio,envio_19
+2139,Buenas noches hacen entregas contraentrega en california saludos 😬,envio,envio_20
+2140,trabajan con boleta?,otros,otros_19
+2141,como vinculo el reloj al celular gracias de antemano?,soporte,soporte_05
+2142,OYE TOADVIA TIENES EN LILA BENDICIONES?,disponibilidad,disponibilidad_02
+2143,Deseo adquirir el protector de pantalla gracias,pedido,pedido_22
+2144,amigo cuando te llega stock de el polo oversize xfa,disponibilidad,disponibilidad_08
+2145,señito me cotizas 3 ed el serum porfa 😊,precio,precio_24
+2146,amiga me apartas tres de el reloj oprfa gracias?,pedido,pedido_04
+2147,Tienes las sandalias original ?,disponibilidad,disponibilidad_11
+2148,disculpa como se lava el polooo oversize !!?,soporte,soporte_10
+2149,Cuando llega mi pedido ?,envio,envio_02
+2150,joven me pasasss el precio de el set de brochas,precio,precio_07
+2151,buen dia la gorra a cuanto aimga gracias de antemano,precio,precio_20
+2152,sigues vendiendo ❤️,otros,otros_22
+2153,¿felicidades por la tienda?,otros,otros_31
+2154,holaa llega en la noche a los pinos !!,envio,envio_14
+2155,Buen dia el precio de la publicacion es real,precio,precio_15
+2156,Oye cuanto? ✅,precio,precio_28
+2157,hacen entregas en los pinos saludos 😬,envio,envio_10
+2158,hola se puede cambiar de talla porfa,soporte,soporte_13
+2159,¿hacen delivery a el golf gracias? 🔥,envio,envio_00
+2160,buenas noches tiene garantia el smartwatch !!,soporte,soporte_06
+2161,buen dia ya t epase por bbva,pago,pago_01
+2162,hola buenas a que hora llega saludos,envio,envio_06
+2163,Tienes precio x docena xfa,precio,precio_17
+2164,sta en oferta el polo oversize porfa,precio,precio_22
+2165,buenas noches tienes el vestido en verde,disponibilidad,disponibilidad_00
+2166,"amiga quiero 2, pa sta tarde ?",pedido,pedido_20
+2167,Amiga como vinculo el teclado al celular pls 😡,soporte,soporte_05
+2168,señito aun hay stock de la casaca ?,disponibilidad,disponibilidad_03
+2169,disclupa q valor tiene el serum pls?,precio,precio_06
+2170,buen dia me mandas fotos de lo que tienes de la cartera saludos 🙏,disponibilidad,disponibilidad_24
+2171,me dan el numero de seguimiento por favor,envio,envio_16
+2172,amigo te pago contraentrega o adelatnado pls,pago,pago_21
+2173,EL MOTORIZADO NUNCA LLEGO GRACIAS,reclamo,reclamo_12
+2174,"Holaa ya deposite, revisa porfa 🙂",pago,pago_05
+2175,hola buenas aceptan efectivo ebndiciones,pago,pago_19
+2176,Disculpa como vinculo el parlanteeee bluetooth al celular 😢,soporte,soporte_05
+2177,buen dia el poloo oversize a cuanto amiga,precio,precio_20
+2178,holaa tienes el teclado para entregar en covicorti gracias de antemano,disponibilidad,disponibilidad_14
+2179,JOVEN PUEDO CAMBIAR LA DIRECCION DE ENTREGA BENDICIONES,envio,envio_24
+2180,oye cambia mi pedido a talla 38 ? ✅,pedido,pedido_18
+2181,amiga donde queda su tienda,envio,envio_12
+2182,buenas noches quiero comprar el short xfa? 😊,pedido,pedido_14
+2183,me equivoque de chat,otros,otros_34
+2184,Buenas tienes el parlante bluetooth original por favor?,disponibilidad,disponibilidad_11
+2185,buenas noches me enviaron otro color ?,reclamo,reclamo_04
+2186,¿amiga como se conecta el cargador tipo c saludos?,soporte,soporte_01
+2187,buen dia?,otros,otros_03
+2188,cuanto cuesta con el delivery incluido pls,precio,precio_14
+2189,q precio x mayor saludos,precio,precio_30
+2190,Ok,otros,otros_06
+2191,AMIGO QUIERO COMPRAR EL BUZO PLS?,pedido,pedido_14
+2192,Buenas tardes te yapee el adelanto 🔥,pago,pago_09
+2193,amiga tienes precio por docena xfa 😬,precio,precio_17
+2194,amigo hasta que hora hacen delivery xfa,envio,envio_21
+2195,¿en cuantooo tiempo me llega?,envio,envio_15
+2196,Vendes al por mayor pa negocio,otros,otros_38
+2197,Atienden loss domingos,otros,otros_16
+2198,Disculpa aun hay stock de el mouse gamer bendiciones,disponibilidad,disponibilidad_03
+2199,buenas precio de los audifonos inalambricos,precio,precio_02
+2200,amiga ya hice la transferencia por favor 🙏,pago,pago_04
+2201,holaa me dan el numero de seguimiento !!? 😅,envio,envio_16
+2202,"hola, como estas 😬",otros,otros_39
+2203,Buenas noches hasta ahora no me llega nada xfa? 🤔,reclamo,reclamo_00
+2204,AHIV A EL COMPROBANTE,pago,pago_12
+2205,buenas noches me estafaron?,reclamo,reclamo_01
+2206,amigo como se aplica el perfume gracias de antemano ❤️,soporte,soporte_11
+2207,¿holaa la app de el cargador tipo c no sincroniza por fa?,soporte,soporte_12
+2208,Disculpa q valor tiene el labial matte porfa?,precio,precio_06
+2209,"Amigo lo compro, me mandas el parlante bluetooth a salaverry xfa? ❤️",pedido,pedido_21
+2210,disculpa devuelvanme mi plata bendicionesss,reclamo,reclamo_14
+2211,holaa cuanto demora en llegar a mansiche,envio,envio_01
+2212,siguesss vendiendo,otros,otros_22
+2213,buenas noches deposite a la cuenta que me pasaste,pago,pago_24
+2214,señito a como el par,precio,precio_05
+2215,disculpa dame 1 el bloqueador para manana bendiciones,pedido,pedido_11
+2216,hola como reseteo loss audifonos inalambricos?,soporte,soporte_18
+2217,Buen dia el delivery llega hasta al puerta,envio,envio_18
+2218,¿amigo el precio de la publicacion es real porfa?,precio,precio_15
+2219,oye me lo pueden entregar el fin de semana porfa,envio,envio_09
+2220,"¿buen dia ya deposite, revisa porfa?",pago,pago_05
+2221,Disculpa me dejaron plantada con el pedido,reclamo,reclamo_22
+2222,hola amiga pase el yape hace rato gracias de antemano,pago,pago_22
+2223,a q numero yapeo xfa,pago,pago_18
+2224,GRACIAS 🤔,otros,otros_04
+2225,hola buenass confirmame si te llego el pago bendiciones 🤔,pago,pago_17
+2226,¿buenas tardes aun hay stock de el mouse gamer saludos? 👍,disponibilidad,disponibilidad_03
+2227,disculpa ya se agoto el jean saludos?,disponibilidad,disponibilidad_17
+2228,trabajann con boleta 😊,otros,otros_19
+2229,buenas tardes necesito factura con ruc,soporte,soporte_21
+2230,disculpa ya te pague lo de el short ?,pago,pago_15
+2231,Hola amiga a q hora llega porfa,envio,envio_06
+2232,amigo hacen entregas contraentrega en mansiche porfa,envio,envio_20
+2233,Buenas noches,otros,otros_32
+2234,Señito cuanto sale el mouse gamer en plomo bendiciones,precio,precio_08
+2235,Buenas noches me enviaorn otro color gracias,reclamo,reclamo_04
+2236,ok 👍,otros,otros_06
+2237,Buenas que modelos tienes xfa,disponibilidad,disponibilidad_23
+2238,Buenas tardes el quee sale en la foto cuanto esta,precio,precio_25
+2239,buenas agregale la crema hidratante a mi pedido,pedido,pedido_13
+2240,🙏 😬,otros,otros_14
+2241,hola amiga cuanto demora en llegar a san andres gracias de antemano,envio,envio_01
+2242,sigues vendiendooo,otros,otros_22
+2243,disculpa llega hoy a la esperanza pls,envio,envio_14
+2244,Disculpa puedo recoger en tienda?,envio,envio_11
+2245,señito aceptan efectivo x favor? 🙏,pago,pago_19
+2246,Hola amiga deposite a la cuenta q me pasaste bendiciones,pago,pago_24
+2247,hola amiga q precio x mayor 😢,precio,precio_30
+2248,el smartwatch a cuanto amiag ?,precio,precio_20
+2249,Holaa hay lasss zapatillas blancas talla talla unica gracias de antemano,disponibilidad,disponibilidad_01
+2250,Joevn me pasas el manual de el teclado pls,soporte,soporte_08
+2251,me pasas tu numerooo de contacto,otros,otros_21
+2252,joven tienes otros colores de la blusa,disponibilidad,disponibilidad_09
+2253,holaa hay de otraaaa marca por fa?,disponibilidad,disponibilidad_22
+2254,tienes instagram 😡,otros,otros_37
+2255,joven cuanto cuesta con le delivery incluido 🙂,precio,precio_14
+2256,oye hacen envios a provincia rgacias,envio,envio_03
+2257,amiga cuando te llega stock de la gorraaa porfa,disponibilidad,disponibilidad_08
+2258,BUEN DIA ME MANDARON OTRA TALLA GRACIAS DE ANTEMANO,reclamo,reclamo_03
+2259,buenas tardes me apartas dos de la lampara led porfa bendiciones,pedido,pedido_04
+2260,hola tienes catalogo pls,disponibilidad,disponibilidad_25
+2261,holaa el relojj vino fallad ogracias,reclamo,reclamo_07
+2262,Joven cambia mi pedido a talla 42 porfa,pedido,pedido_18
+2263,Joven q precio tiene el cargador tipo c gracias,precio,precio_03
+2264,la app de el smartwatch no sincroniza por fa,soporte,soporte_12
+2265,"Holaa ya deposite, revisa pofra porfa",pago,pago_05
+2266,te quedan un par,disponibilidad,disponibilidad_13
+2267,holaa miga cuanto seria por un par,precio,precio_09
+2268,Hola buenas hacen envios a provincia ? 🙏,envio,envio_03
+2269,Me pasas tu numero de contcato,otros,otros_21
+2270,señito ess una estafa su pagina !! 🙂,reclamo,reclamo_19
+2271,disculpa cambia mi pedido a talla 41 !!,pedido,pedido_18
+2272,¿sñeito precio de las zapatillas?,precio,precio_02
+2273,"Me lo llevo, como hago xfa 😡",pedido,pedido_09
+2274,hola a que hora llega bendiciones,envio,envio_06
+2275,disculpa x donde viene el motorizado gracias de antemano 🔥,envio,envio_08
+2276,hola hay en rosado o solo en plomo saludos,disponibilidad,disponibilidad_12
+2277,amiga precio de el short,precio,precio_02
+2278,SEÑITO Y CUANTO CUESTA EL DE COLOR ROJO BENDICIONES,precio,precio_21
+2279,Señito me pasas el precio de las sandalias !!,precio,precio_07
+2280,Disculpa envian por olva,envio,envio_17
+2281,buenas el delivery llega hasta la puerta,envio,envio_18
+2282,hola buenas cuanto seria por dos? ❤️,precio,precio_09
+2283,Tienes la talla 42 ennnn beige,disponibilidad,disponibilidad_19
+2284,Disculpa llega el fin de semana a el golf ? 🔥,envio,envio_14
+2285,oye cuanto demora en llegar a el porvenir,envio,envio_01
+2286,Hola me lo pueden entregar en la noche pls,envio,envio_09
+2287,Joven deposite a la cuenta que me pasaste saludos?,pago,pago_24
+2288,señito precio por mayor de el perfume,precio,precio_10
+2289,oyeee cuanto es lo menos ?,precio,precio_12
+2290,Pueden dejarlo en la porteria gracias,envio,envio_19
+2291,ya te ecsribo luego,otros,otros_24
+2292,disculpa la mochila llego roto por favor,reclamo,reclamo_02
+2293,A cuanto la casaca de cuero bendiciones,precio,precio_01
+2294,atienden los domingoss?,otros,otros_16
+2295,hola te yapeeee 120 revisa xfa,pago,pago_16
+2296,me dan el numero de seguimiento !!,envio,envio_16
+2297,la app de el mouse gamer no sincroniza,soporte,soporte_12
+2298,"HOLA, COMO ESTAS? ❤️",otros,otros_39
+2299,oye me interesa el se tde brochas lo quiero porfa,pedido,pedido_15
+2300,buenas tardes tienes catalogoooo xfa,disponibilidad,disponibilidad_25
+2301,Buenas tardes ya te pase x transferencia gracias,pago,pago_01
+2302,HOLA AMIGA QUIEROOOO COMPRAR EL SERUM PORFA,pedido,pedido_14
+2303,Cada cuanto se aplica el serum gracias?,soporte,soporte_16
+2304,Oye comoo se carga los audifonos inalambricos pls,soporte,soporte_03
+2305,me pasas tu numero de contacto 🙂,otros,otros_21
+2306,confirmame si te llego el pago ? ✅,pago,pago_17
+2307,hola cuanto es lo menos,precio,precio_12
+2308,holaa te envio la captura del bbva,pago,pago_03
+2309,¿hola buenas quiero mi devolucion?,reclamo,reclamo_08
+2310,joven quiero el de color azul talla 37 porfa,pedido,pedido_10
+2311,holaa tienes la talla xl en rosado pls,disponibilidad,disponibilidad_19
+2312,Tienen otraaa apgina,otros,otros_18
+2313,¿hola amiga sigue al mismo precio la mochila pls?,precio,precio_26
+2314,Buen dia tienes en talla l gracias,disponibilidad,disponibilidad_05
+2315,Señito confirmo el pedido de el smartwatch gracias,pedido,pedido_12
+2316,El motorizado nunca llego !!,reclamo,reclamo_12
+2317,Amiga te pago contraentrega o adelantado?,pago,pago_21
+2318,¿joven tienes catalogo graciassss de antemano?,disponibilidad,disponibilidad_25
+2319,oye como es aplica la crema hidratante gracias de antemano 😬,soporte,soporte_11
+2320,"ya deposite, revisa porfa bendiciones?",pago,pago_05
+2321,amiga ele nvio es gratis pls,envio,envio_13
+2322,¿señito precio porf abendiciones?,precio,precio_19
+2323,¿buenas tardes a que hora pasa el motorizado por el centro? 😢,envio,envio_23
+2324,Disculpa la lamparaa led llego roto pls,reclamo,reclamo_02
+2325,QUE BONITO TODO 😬,otros,otros_30
+2326,como se usa el serum xfa,soporte,soporte_15
+2327,¿hoala q valor tiene el vestido !!?,precio,precio_06
+2328,el envio es gratis,envio,envio_13
+2329,buen dia tienes el plan de spotify en tienda fisica saludos,disponibilidad,disponibilidad_21
+2330,"Amiga me lo llevo, como hago porfa",pedido,pedido_09
+2331,¿joven costo de la casaca y del envio a el porvenir?,precio,precio_29
+2332,holaaa amiga q valor tinee las zapatillas,precio,precio_06
+2333,amiga hacennn entregas contraentrega en el centro ?,envio,envio_20
+2334,"Hola buenas quiero 2, para el lunes gracias de antemano",pedido,pedido_20
+2335,Disculpa ya se agoto la gorra bendiciones? ✅,disponibilidad,disponibilidad_17
+2336,oyee todavia lo tienes ?,disponibilidad,disponibilidad_16
+2337,yaaaa?,otros,otros_10
+2338,bueans pesimo servicio bendiciones,reclamo,reclamo_06
+2339,joven que precio tienee las ojotas xfa,precio,precio_03
+2340,Hola amiga hay en lila o solo en beige,disponibilidad,disponibilidad_12
+2341,vendes al x mayor pa negocio?,otros,otros_38
+2342,¿por donde viene el motorizado saludos? 😢,envio,envio_08
+2343,buenas tardes aceptan interbank ?,pago,pago_19
+2344,amiga como reseteo el cargadro tipo c? 😬,soporte,soporte_18
+2345,HOLAC UANTO SERIA POR 1,precio,precio_09
+2346,"buenassss noches ya deposite, revisa porfa gracias de antemano?",pago,pago_05
+2347,Oye tienes en talla 39,disponibilidad,disponibilidad_05
+2348,oye precio?,precio,precio_27
+2349,buenas tardes hay de otra marca por favor,disponibilidad,disponibilidad_22
+2350,señito devuelvanme mi plata ? 🤔,reclamo,reclamo_14
+2351,joven que modelos tienes porfa,disponibilidad,disponibilidad_23
+2352,aun hay stock de las sandalias bendiciones,disponibilidad,disponibilidad_03
+2353,¿buen dia?,otros,otros_03
+2354,oye aun hay stock de el reloj? 😡,disponibilidad,disponibilidad_03
+2355,Disculpa separamelo hasta el lunes gracias de antemano,pedido,pedido_06
+2356,"Ya me decidi, quiero el teclado por fa",pedido,pedido_23
+2357,hola amiga cuanto esta ellll serum ??,precio,precio_04
+2358,amiga precio? pls,precio,precio_27
+2359,amigo el cargador tipo c es bamba porfa,reclamo,reclamo_10
+2360,buenas cuanto seria por 3,precio,precio_09
+2361,Tienes el cargador tipo cc original,disponibilidad,disponibilidad_11
+2362,Estan atendiendo 😬,otros,otros_17
+2363,ok gracias,otros,otros_27
+2364,Ok gracias?,otros,otros_27
+2365,holaa me apartasss 5 de las zapatillas porfa por favor,pedido,pedido_04
+2366,hola amiga hay en negro o solo en rosado porfa,disponibilidad,disponibilidad_12
+2367,buenas noches va a volver a llegar la casaca de cuero pls,disponibilidad,disponibilidad_18
+2368,hola buenas no es lo que pedi ?,reclamo,reclamo_09
+2369,holaa hacen cambios si no me queda xfa,soporte,soporte_19
+2370,Te envio la captura del yape gracias 🙏,pago,pago_03
+2371,señito me separas la cartera en plomo gracias de antemano,pedido,pedido_01
+2372,ya transferi a tu cuenta bbva xfa? 🙂,pago,pago_23
+2373,buenas tardes que modelos tienes,disponibilidad,disponibilidad_23
+2374,amiga tienes la cuenta de disneye n tienda fisica porfa,disponibilidad,disponibilidad_21
+2375,buenas noches va a volver a llegar la cartera ??,disponibilidad,disponibilidad_18
+2376,Buenas noches hacen cambios si no me queda porfa?,soporte,soporte_19
+2377,joven tienes laaa talla s en azul porfa,disponibilidad,disponibilidad_19
+2378,¿ok gracias?,otros,otros_27
+2379,¿amiga te acabo de plinear gracias de antemano?,pago,pago_11
+2380,hola amiga hasta que hora hacen delivery ?,envio,envio_21
+2381,disculpa el precio de la publicacion es real gracias de antemano,precio,precio_15
+2382,Hola amiga separame el ultimooo,pedido,pedido_16
+2383,Amiga todavia tienes en negro,disponibilidad,disponibilidad_02
+2384,Hola buenas tiene garantia los audifonossss inalambricos xfa 😊,soporte,soporte_06
+2385,elb luetooth no se empareja porr favor?,soporte,soporte_17
+2386,atienden los domingos,otros,otros_16
+2387,la plancha de cabello es bamba,reclamo,reclamo_10
+2388,sorry,otros,otros_35
+2389,¿a q hora atienden?,otros,otros_15
+2390,cuantoe sta el plan de spotify 🙂,precio,precio_04
+2391,tienen otra paginaaaa,otros,otros_18
+2392,¿oye llega manana a laredo !!?,envio,envio_14
+2393,El precio de la publicacion es real,precio,precio_15
+2394,Oye me lo pueden entregar manana xfa,envio,envio_09
+2395,hola buenas a cuanto lo dejas !!,precio,precio_16
+2396,¿hola amiga tienes catalogoo?,disponibilidad,disponibilidad_25
+2397,Holaa tienes precio x docena bendiciones,precio,precio_17
+2398,oye quiero media docena la cuenta de netflix gracias de antemano,pedido,pedido_00
+2399,hola amiga hay las ojotas talla xl ?,disponibilidad,disponibilidad_01
+2400,"hola ya deposite, revisa porfa xfa",pago,pago_05
+2401,buenas tardes te mande 70 soles por interbank bendiciones,pago,pago_06
+2402,"quiero 2, para hoy",pedido,pedido_20
+2403,oye ya hice la transferencia saludos,pago,pago_04
+2404,Amiag tienes el case en lila bendiciones,disponibilidad,disponibilidad_00
+2405,buen dia hacen envios a provincia 🤔,envio,envio_03
+2406,oye info de precio ? ✅,precio,precio_13
+2407,amigo confirmame si te llego el pago !!,pago,pago_17
+2408,holaa a cuantoe l teclado 😡,precio,precio_01
+2409,a como el parrrr !!,precio,precio_05
+2410,hola buenas cuanto sale el set de brochas e nplomo xfa,precio,precio_08
+2411,holaa ya cancele el saldo bendiciones 😡,pago,pago_10
+2412,Buen dia ya se agoto el teclado 👍,disponibilidad,disponibilidad_17
+2413,amigo ya salio mi pedido gracias 🙂,envio,envio_07
+2414,Hola buenas teines el vestido original !!? 😡,disponibilidad,disponibilidad_11
+2415,OYE LLEOG MOJADO EL PAQUETE?,reclamo,reclamo_20
+2416,hola amiga no se parece a la foto bendiciones,reclamo,reclamo_21
+2417,Hola me cotizas 2 de la funda del iphone gracias de antemano?,precio,precio_24
+2418,holaa mep asas el precio de la blusa saludos,precio,precio_07
+2419,Q valor tiene el cargador tipo c x favor,precio,precio_06
+2420,señito te yapee 99 revisa gracias 😅,pago,pago_16
+2421,te yapee el adelanto por favor,pago,pago_09
+2422,"amiga no me funciona, como lo configuro gracias de antemano ✅",soporte,soporte_00
+2423,que colores tienes de la funda del iphone xfa 😊,disponibilidad,disponibilidad_20
+2424,hola buenas ya transferi a tu cuenta efectivo gracias,pago,pago_23
+2425,hola amiga como se carga los audifonos inalambricos !!,soporte,soporte_03
+2426,me mandraon otra talla pls,reclamo,reclamo_03
+2427,Holaa lo quiero pa el sabado gracias de antemano?,pedido,pedido_02
+2428,holaa cada cuanto se aplica el serum x favor 🤔,soporte,soporte_16
+2429,amigo confirmame siiii te llego el pago ?,pago,pago_17
+2430,CONFIRMO EL PEDIDO DE EL MOUSE GAMER XFA,pedido,pedido_12
+2431,En vez de rosado quiero azul saludos,pedido,pedido_19
+2432,Buen dia info de precio,precio,precio_13
+2433,amigo hacen envios a provincia gracias de antemano,envio,envio_03
+2434,Oye agregale la casacaa de cuero a mi pedido 😬,pedido,pedido_13
+2435,buenas tardes queda el paln de spotify gracias,disponibilidad,disponibilidad_04
+2436,Amiga tienes el protector de pantalla pa entregar en primavera,disponibilidad,disponibilidad_14
+2437,me equiovque de chat,otros,otros_34
+2438,buenas tardes cuale s el costo de los audifonos inalambricos saludos 👍,precio,precio_23
+2439,"hola amiga ya me decidi, quiero la plancha de cabello bendiciones? 😅",pedido,pedido_23
+2440,AMIGO NO ES LO Q PEDI SALUDOS?,reclamo,reclamo_09
+2441,BUEN DIA PRECIO ?? 🙂,precio,precio_27
+2442,Tienes el jean en tienda fisicaaa por fa?,disponibilidad,disponibilidad_21
+2443,HOLAA TODAVIA LO TIENES GRACIAS DE ANTEMANO?,disponibilidad,disponibilidad_16
+2444,OKG RACIAS,otros,otros_27
+2445,Buenas me pasas el precio de el bloqueador saludos 😢,precio,precio_07
+2446,¿hola buenas el delivery llega hasta la puerta porfa?,envio,envio_18
+2447,Esatn atendiendo,otros,otros_17
+2448,hola amiga puedo pagar con efectivo,pago,pago_20
+2449,amigooo a cuanto lo dejas gracias?,precio,precio_16
+2450,hola tienes la talla l en negro por favor?,disponibilidad,disponibilidad_19
+2451,buenas precio de la lampara led 😅,precio,precio_02
+2452,amigo hacen enviossss a provincia ?,envio,envio_03
+2453,¿buen dia como vinculo el teclado al celular bendiciones?,soporte,soporte_05
+2454,Hoal hola? 😬,otros,otros_33
+2455,puedo cambiar la direccion de entrega !!?,envio,envio_24
+2456,a q hora atienden,otros,otros_15
+2457,joven la app de el teclado no sincroniza bendiciones?,soporte,soporte_12
+2458,buenas cuando te llega stock de el protector de pantalla por fa,disponibilidad,disponibilidad_08
+2459,hola buenas pagado ✅ gracias de antemano?,pago,pago_14
+2460,Holaa donde queda su tienda?,envio,envio_12
+2461,joven como hago un cambio gracias de antemano 😬,soporte,soporte_14
+2462,joven tienes la talla xl en negro x favor,disponibilidad,disponibilidad_19
+2463,buen dia puedo cambiar la direccion de entrega xfa,envio,envio_24
+2464,hola como se usaa el serum xf avor 😢,soporte,soporte_15
+2465,amigo confirmo el pedido de el cargador tipo c xfa,pedido,pedido_12
+2466,"amiga no me funciona, como lo configuro gracias",soporte,soporte_00
+2467,holaa ahi va el comprobante pls,pago,pago_12
+2468,perfecto? 🙂,otros,otros_11
+2469,agregale el case a mi pedido bendicionessss,pedido,pedido_13
+2470,Amigo como vinculo la lampara led al celular,soporte,soporte_05
+2471,¿hacennn delivery a salaverry saludos?,envio,envio_00
+2472,HOLA AMIGA HACEN DELIVERY A CALIFORNIA GRACIAS,envio,envio_00
+2473,Listo,otros,otros_08
+2474,buenas tardes quiero el de color lila talla xl pls,pedido,pedido_10
+2475,buen dia me interesa el protector de pantalla lo quiero?,pedido,pedido_15
+2476,hola buenas tienes otros colores de el set de brochas ??,disponibilidad,disponibilidad_09
+2477,oye en cuanto tiempo me llega ?,envio,envio_15
+2478,AMIGA NO SE COMO USAR EL SMARTWATCH XFA 😊,soporte,soporte_04
+2479,hola buenas que precio tiene las medias,precio,precio_03
+2480,hola amiga quiero hacer un pedido porfa,pedido,pedido_07
+2481,hola amiga aun esta la crema hidratante de la foto saludoss,disponibilidad,disponibilidad_26
+2482,trabajan ocn boleta,otros,otros_19
+2483,señito tienes catalogo gracias,disponibilidad,disponibilidad_25
+2484,hola buenas sigue al mismo precio la mochila por fa,precio,precio_26
+2485,Q valor tiene la cartera por fa 😬,precio,precio_06
+2486,hola buenas hasta q hora hacen delivery,envio,envio_21
+2487,Oyeeee a cuanto lo dejas saludos,precio,precio_16
+2488,AMIGOO EL DELIVERY A EL CENTRO CUANTO ES XFA,envio,envio_05
+2489,hola amiga te yapee 80 revisa por fa,pago,pago_16
+2490,buenas me pasas el precio de el jean bendiciones,precio,precio_07
+2491,HOLAA ANOTAME TRES DE LA BLUSA ?,pedido,pedido_08
+2492,Hola amiga me apartassss tres de la casaca porfa xfa?,pedido,pedido_04
+2493,Buenas tardes q valor tiene las medias xfa,precio,precio_06
+2494,joven me mandaron otra talla porfa,reclamo,reclamo_03
+2495,Amigo queda la bluas gracias,disponibilidad,disponibilidad_04
+2496,joven se puede cambiar de talla ?,soporte,soporte_13
+2497,oye hacen entregas en los pinos bendiciones,envio,envio_10
+2498,buenas pueden dejarlo en la porteria xfa?,envio,envio_19
+2499,hol aquiero 5 para regalo gracias de antemanoooo,pedido,pedido_17
+2500,HOLA BUENAS SEPARAME EL ULTIMO BENDICIONES,pedido,pedido_16
+2501,¿litso ya pague xfa?,pago,pago_02
+2502,Amiga cuanto cuesta la plancha de cabello bendiciones,precio,precio_00
+2503,joven ya salio mi pedido !!,envio,envio_07
+2504,Joven y cuanto cuesta el de color beige gracias,precio,precio_21
+2505,amigo comoo se carga el mouse gamer porfa,soporte,soporte_03
+2506,señito anotame mediaaaa docena de el parlante bluetooth xfa,pedido,pedido_08
+2507,buenas q precio x mayor gracias de antemano,precio,precio_30
+2508,¿buenas noches anotame 5 de el labial matte gracias de antemano?,pedido,pedido_08
+2509,joven el bluetooth no see empareja saludos,soporte,soporte_17
+2510,Buenas tardes cuanto me sale el jean talla 42 bendiciones ✅,precio,precio_18
+2511,Cuando te llega stockkkk de el short,disponibilidad,disponibilidad_08
+2512,cuanto vale el bloqueador !!,precio,precio_31
+2513,es tu itenda,otros,otros_36
+2514,Hola voy a llevar el perfume ?,pedido,pedido_05
+2515,buen dia nadie me contesta gracias de antemano,reclamo,reclamo_18
+2516,joven como hago valer la garantia pls,soporte,soporte_07
+2517,oye me apartas un par de la plancha de cabello porfa bendiciones,pedido,pedido_04
+2518,joven costo de el case y del envio a alto trujillo porfa?,precio,precio_29
+2519,oye tienes el bloqueador original bendiciones?,disponibilidad,disponibilidad_11
+2520,Holaa tienes las zapatillas para entregar en santa maria xfa 🔥,disponibilidad,disponibilidad_14
+2521,"Hola lo compro, me mandas las medias a la esperanza bendiciones",pedido,pedido_21
+2522,Hola amigaaaa confirmo el pedido de el buzo gracias de antemano,pedido,pedido_12
+2523,¿señitoooo a que hora llega x fa?,envio,envio_06
+2524,¿buen diaaaa todavia tienes en rosado xfa? ✅,disponibilidad,disponibilidad_02
+2525,amigo me interesa el case lo quiero gracias 👍,pedido,pedido_15
+2526,buen dia el motorizado nunca llego ?,reclamo,reclamo_12
+2527,Buenas ncohes deposite a la cuenta qq me pasaste gracias de antemano,pago,pago_24
+2528,joven tienes catalogo,disponibilidad,disponibilidad_25
+2529,oye cual es el costo de la casaca,precio,precio_23
+2530,hola amiga me cotizas una docena de el case,precio,precio_24
+2531,Bune dia 😊,otros,otros_03
+2532,hola buenas a q hora llega,envio,envio_06
+2533,Sigues vendiendo 😅,otros,otros_22
+2534,buenass tadres,otros,otros_02
+2535,buenas tardes quiero media docena el plan de spotify pls 😡,pedido,pedido_00
+2536,Amigo ya se agoto las ojotas,disponibilidad,disponibilidad_17
+2537,hola amiga como hago valer al garantia,soporte,soporte_07
+2538,HOLAA INFO DE PRECIO !!,precio,precio_13
+2539,buenas me pasas el precio de la gorra !!,precio,precio_07
+2540,Buenas noooo es lo q pedi xfa,reclamo,reclamo_09
+2541,buenas tardes te mande 180 soles por yape pls,pago,pago_06
+2542,es ut tienda 😢,otros,otros_36
+2543,Disculpa cuanto vale el smartwatch xfa,precio,precio_31
+2544,hola buenas hacen delivery a la noria gracias,envio,envio_00
+2545,Yaaaa,otros,otros_10
+2546,Joven confirmo el pedido de la funda del iphone gracias de antemano,pedido,pedido_12
+2547,"Disculpa me lo llevo, como hago gracias deeee antemano?",pedido,pedido_09
+2548,por donde viene el motorizado porfa?,envio,envio_08
+2549,AMIGO HACEN ENVIOSSS A PROVINCIA? ❤️,envio,envio_03
+2550,¿buenas noches aun hay stock de el set de brochas gracias de antemano? 🙏,disponibilidad,disponibilidad_03
+2551,Buenas noches como se aplica el bloqueador bendiciones? 😡,soporte,soporte_11
+2552,amiga cual es el costo de el shortttt !!?,precio,precio_23
+2553,buenas tardes me dan el numero de seguimiento bendiciones,envio,envio_16
+2554,amigo aun hay stockd e la casaca de cuero,disponibilidad,disponibilidad_03
+2555,Hola buenas y cuanto cuesta el de color azul,precio,precio_21
+2556,disculpa como see carga el teclado 😬,soporte,soporte_03
+2557,disculpa cada cuanto se aplica el bloqueador pls?,soporte,soporte_16
+2558,Hola amiga que modelos tienes bendiciones,disponibilidad,disponibilidad_23
+2559,disculpa deseo adquirir el short xfa,pedido,pedido_22
+2560,hloa hola?,otros,otros_33
+2561,¿jajaja? 😊,otros,otros_12
+2562,"hola buenas no me funciona, como lo configuro por favor",soporte,soporte_00
+2563,buenas te yapee 25 revisa,pago,pago_16
+2564,disculpa sigue al mismo precio el cargador tipo c pls,precio,precio_26
+2565,HOLA BUENAS INFO DE PRECIO !!,precio,precio_13
+2566,que bonito todo 😊,otros,otros_30
+2567,HOLA AMIGA QUE COLORES TIENES DE EL PLAN DE SPOTIFY BENDICIONES?,disponibilidad,disponibilidad_20
+2568,Me interesa el serumm lo quiero ❤️,pedido,pedido_15
+2569,AMIGO PASE EL YAPE HACE RATO XFA?,pago,pago_22
+2570,amigo precio??,precio,precio_27
+2571,Hola amiga va a volver a llegar el bloqueador gracias de antemano,disponibilidad,disponibilidad_18
+2572,hola buenas quedaa la plancha de cabello pls 😬,disponibilidad,disponibilidad_04
+2573,Buen dia cadac uanto se aplica el serum xfa,soporte,soporte_16
+2574,¿estan atendiendo?,otros,otros_17
+2575,¿oye precio por mayor de el settt de brochas?,precio,precio_10
+2576,Oye el que saleee en la foto cuanto sta xfa,precio,precio_25
+2577,Buenas tienes en talla 42 saludos,disponibilidad,disponibilidad_05
+2578,Joven voy a llevar la gorra !!,pedido,pedido_05
+2579,lo epnsare 😅,otros,otros_25
+2580,Hola buenass hay en verde o solo en blanco,disponibilidad,disponibilidad_12
+2581,buenas tardes quiero 2 el bloqueador x fa,pedido,pedido_00
+2582,Buenas nohces cuanto esta el plan de spotify xfa 👍,precio,precio_04
+2583,Buenas noches voy a llevar el buzo x favorr,pedido,pedido_05
+2584,HOLA AMIGA COMO SE APLICA EL SET DE BROCHAS SALUDOS,soporte,soporte_11
+2585,Holaa cuando llega mi pedido,envio,envio_02
+2586,Amigo cuanto? bendiciones 😬,precio,precio_28
+2587,disculpa precio porfa bendiciones,precio,precio_19
+2588,oye cuando te llega stock de el case !!,disponibilidad,disponibilidad_08
+2589,¿amigo ya esta en camino xfa?,envio,envio_22
+2590,Señito me apatras media docena de las ojotas porfa bendiciones 🔥,pedido,pedido_04
+2591,sigue disponible lo de la publicacion,disponibilidad,disponibilidad_10
+2592,Buenas cuanto cuesta con el delivery incluido bendiciones,precio,precio_14
+2593,hola el envio es gratis xfa,envio,envio_13
+2594,Buenas noches el smartwatch vino fallado graciass?,reclamo,reclamo_07
+2595,como se conecta los audifonos inalambricos pls,soporte,soporte_01
+2596,hola amiga cuanto seria x media docena !!,precio,precio_09
+2597,buenassss tardes 😡,otros,otros_02
+2598,buen dia cuando llega mi pedido por favor,envio,envio_02
+2599,hola tienes precio pord ocena xfa?,precio,precio_17
+2600,Hola buenas q precioo x mayor gracias de antemano,precio,precio_30
+2601,amigo me pasas el precio de las zapatillas blancas saludos,precio,precio_07
+2602,hola quiero 3 pa regalo por fa,pedido,pedido_17
+2603,Buenas noches que modelos tienes?,disponibilidad,disponibilidad_23
+2604,Hoalaa hola,otros,otros_33
+2605,disculpa el envio e sgratis ? 🙂,envio,envio_13
+2606,amigo llevo 3 dias esperando ? 🙏,reclamo,reclamo_11
+2607,buenas nochessss agregale los audifonos inalambricos a mi pedido? ✅,pedido,pedido_13
+2608,disculpa va a vlover a llegar la blusa,disponibilidad,disponibilidad_18
+2609,buenasss cuanto seria por dos xfa,precio,precio_09
+2610,disculpa ya te pague lo deee las zapatillas blancas !!,pago,pago_15
+2611,Amigo cuanto sale la cartera en blanco pls,precio,precio_08
+2612,Hola amigaaa q precio tiene el jean pls?,precio,precio_03
+2613,por donde viene el motorizado,envio,envio_08
+2614,HOLAAA BUENAS ME MANDARON OTRA TALLA POR FA?,reclamo,reclamo_03
+2615,Voy a lelvar el smartwatch? 😬,pedido,pedido_05
+2616,q valor tiene el protector de pantalla 😢,precio,precio_06
+2617,BUENAS ME LO PUEDEN ENTREGAR EN LA NOCHE SALUDOS,envio,envio_09
+2618,amigo te pago contraentrega o adelantado saludos,pago,pago_21
+2619,Buenas noches te envio la captura del plin x favor 🤔,pago,pago_03
+2620,esta natendiendo,otros,otros_17
+2621,disculpa hacen cambios si no me queda,soporte,soporte_19
+2622,"Hola amiga quiero 2, para el fin de semana saludos",pedido,pedido_20
+2623,vendes al x mayor pa negocio,otros,otros_38
+2624,Buenas me dan el numero de seguimientoooo pls,envio,envio_16
+2625,Ya pague y no me responden gracias de antemano,reclamo,reclamo_05
+2626,¿buenas noches me dan el numero de seguimiento?,envio,envio_16
+2627,amigo cuanto vale la plancha de cabello ✅,precio,precio_31
+2628,¿holaa todavia lo tienes?,disponibilidad,disponibilidad_16
+2629,buenas noches envian por olva gracias,envio,envio_17
+2630,Amigo no es lo q pedi !!,reclamo,reclamo_09
+2631,holaa cuanto cuesta con el delivery incluido ??,precio,precio_14
+2632,despues paso,otros,otros_28
+2633,amigo lo quiero para esta tarde,pedido,pedido_02
+2634,"buenas noches quiero 2, pa el fin de esmana",pedido,pedido_20
+2635,¿joven ya te pague lo de la cartera por favor? 😊,pago,pago_15
+2636,buenas tardes precio de la casaca,precio,precio_02
+2637,Hola ya te pague lo de la gorra xfa 👍,pago,pago_15
+2638,hola buenas ya esta pagado el labial matte !!,pago,pago_08
+2639,señito te acabo deee plinear bendiciones?,pago,pago_11
+2640,aun hay stock de la cartera gracias,disponibilidad,disponibilidad_03
+2641,Señito quiero ell de color plomo talla 40 😡,pedido,pedido_10
+2642,buenas me dan el numero de seguimiento !!,envio,envio_16
+2643,buenas noches como hago valer la garantia ?,soporte,soporte_07
+2644,amiga tienes el case en tienda fisica,disponibilidad,disponibilidad_21
+2645,hasta ahora no me llega nada,reclamo,reclamo_00
+2646,Buenas ya salio mi peddio,envio,envio_07
+2647,me apartas una docena de el perfume porfa?,pedido,pedido_04
+2648,daleee,otros,otros_09
+2649,amiga yaaa salio mi pedido saludos,envio,envio_07
+2650,yaaa te escribo luego,otros,otros_24
+2651,¿amiga llego mojado el paquete por favor?,reclamo,reclamo_20
+2652,Tienes en talla l gracias de antemano,disponibilidad,disponibilidad_05
+2653,Lo pensare,otros,otros_25
+2654,hola te yapee el adelanto gracias de antemano,pago,pago_09
+2655,disculpa tienes en talla l,disponibilidad,disponibilidad_05
+2656,a que hora atienden,otros,otros_15
+2657,disculpa tienes la casaca de cuero para entregar en el bosque ✅,disponibilidad,disponibilidad_14
+2658,BUENAS TARDES COMO SE LAVA LA CASACA DE CUERO PLS?,soporte,soporte_10
+2659,La blusa a cuanto amigaaa? 😊,precio,precio_20
+2660,Amiga a q hora pasa el motorizado x laredo saludos?,envio,envio_23
+2661,Felicidades x la tienda,otros,otros_31
+2662,llevo una semana esperando? ❤️,reclamo,reclamo_11
+2663,OYE QUIERO HACER UN PEDIDO,pedido,pedido_07
+2664,buenas noches no es lo q pedi porfa,reclamo,reclamo_09
+2665,despues paso?,otros,otros_28
+2666,hola buenas hasta que hora hacen delivery porfa 👍,envio,envio_21
+2667,"Amiga lo compro, me mandas la plancha de cabello a alto trujillo pls?",pedido,pedido_21
+2668,buenas noches me pasas el precio de el mouse gamer pls,precio,precio_07
+2669,puedo recoger en tienda 😬,envio,envio_11
+2670,joven q valor tiene el buzo garcias,precio,precio_06
+2671,Joven precio? porfa?,precio,precio_27
+2672,joven agregale las zapatillas a mi pedido?,pedido,pedido_13
+2673,holaa como hago un cambio porfa,soporte,soporte_14
+2674,hola me mandas fotos de lo q tienes de la crema hidratante 😅,disponibilidad,disponibilidad_24
+2675,amiga a cuanto el polooo oversize?,precio,precio_01
+2676,señitoooo devuelvanme mi plata,reclamo,reclamo_14
+2677,"hola amiga ya me decidi, quiero la crema hidratante 👍",pedido,pedido_23
+2678,buenas cuanto vale el plan de spotify xfa 😢,precio,precio_31
+2679,hola buenas en vez de azul quiero negro ?? 😅,pedido,pedido_19
+2680,tienes instagram,otros,otros_37
+2681,buenas tardes no se parece a la foto saludos,reclamo,reclamo_21
+2682,Buen dia por donde viene el motorizado porfa,envio,envio_08
+2683,buen dia esta en oferta el polo oversize gracias de antemano 😅,precio,precio_22
+2684,hola amiga ya seee agoto el smartwatch,disponibilidad,disponibilidad_17
+2685,buenas puedo recoger en tienda,envio,envio_11
+2686,disculpa puedo recoger en tienda saludos,envio,envio_11
+2687,disculpa confirmame si te llego el pago !!,pago,pago_17
+2688,Joven envian por olva gracias de antemano?,envio,envio_17
+2689,disculpa q precio x mayor gracias de antemano,precio,precio_30
+2690,Hola buenas voy a llevar la cuenta de netflix gracias 🤔,pedido,pedido_05
+2691,hola amiga ya cancele el sadlo,pago,pago_10
+2692,hola buenas como vinculo el mouse gamer al celular porfa,soporte,soporte_05
+2693,buenas noches ya se agoto el set de brochas saludos?,disponibilidad,disponibilidad_17
+2694,joven me enviaron otro color porfa,reclamo,reclamo_04
+2695,amigo cambia mi pedido a tallaaa 40 !!,pedido,pedido_18
+2696,Hola en cuanto tiempo me llega x favor,envio,envio_15
+2697,Hola amiga queee colores tienes de las ojotas,disponibilidad,disponibilidad_20
+2698,te quedan una docena ?,disponibilidad,disponibilidad_13
+2699,AMIGA VOY A DENUNCIAR PLS 👍,reclamo,reclamo_15
+2700,holaa llevo 3 dias esperando,reclamo,reclamo_11
+2701,Anotame 3 dee l mouse gamer gracias,pedido,pedido_08
+2702,Buen dia queda las medias 👍,disponibilidad,disponibilidad_04
+2703,buenas tardes deposite a la cuenta q me pasaste ✅,pago,pago_24
+2704,señito tienes las zapatillasss en tienda fisica,disponibilidad,disponibilidad_21
+2705,Quiero comprar la mochila !!,pedido,pedido_14
+2706,queda el cargadorr tipo c saludos,disponibilidad,disponibilidad_04
+2707,a que numero yapeo saludos,pago,pago_18
+2708,Buenas a que hora pasa el motorizado por salaverryy xfa,envio,envio_23
+2709,buenas precio dee las medias,precio,precio_02
+2710,Como se lava el short,soporte,soporte_10
+2711,hola buenas coom se carga el mouse gamer,soporte,soporte_03
+2712,buenas tardes cambia mi pedido a talla m gracias 😅,pedido,pedido_18
+2713,"Amigo ya me decidi, quiero el bloqueador xfa 👍",pedido,pedido_23
+2714,¿disculpa listo ya pague ?? 😢,pago,pago_02
+2715,Devuelvanme mi plata !!,reclamo,reclamo_14
+2716,sigues vendiendo?,otros,otros_22
+2717,tienes en talla 38 xfa? 😅,disponibilidad,disponibilidad_05
+2718,"hola buenas ya deposite, revisa porfa porr fa?",pago,pago_05
+2719,¿atienden los domignos?,otros,otros_16
+2720,Hola hay de otra marca ?,disponibilidad,disponibilidad_22
+2721,señito el precio de la publicacion es real gracias,precio,precio_15
+2722,me pasas tu numero de contacto?,otros,otros_21
+2723,HOLA AMIGA ME PASAS EL PRECIO DE EL SMARTWATCH GRACIAS DE ANTEMANOOO,precio,precio_07
+2724,cuanto sat el perfume?,precio,precio_04
+2725,Disculpa a que hora pasa el motorizado por primavera,envio,envio_23
+2726,vendes al x mayor para negocio,otros,otros_38
+2727,Hola amig aquiero comprar las zapatillas x favor,pedido,pedido_14
+2728,buenas a cuanto las zapatillas ?,precio,precio_01
+2729,Señito aun sta el parlante bluetooth de la foto,disponibilidad,disponibilidad_26
+2730,hola amiga hacen descuento si llevo dos !!,precio,precio_11
+2731,Buenas noches en vez de blanco quiero lila xfa? 😬,pedido,pedido_19
+2732,Uy no,otros,otros_29
+2733,Amiga cuanto seria por tres,precio,precio_09
+2734,Oye la app de el reloj no sincroniza? 🙏,soporte,soporte_12
+2735,hola a que hora pasa el motorizado por laredo bendiciones,envio,envio_23
+2736,oye me pasas el manual de el mouse gamer pls?,soporte,soporte_08
+2737,amiga queda el bloqueador xfaa,disponibilidad,disponibilidad_04
+2738,¿HOLA BUENAS TE PAGO CONTRAENTREGA O ADELANTADO PLS?,pago,pago_21
+2739,joven dame tresl a gorra para el lunes xfa 🙏,pedido,pedido_11
+2740,trabajan con boleta 😢,otros,otros_19
+2741,buenas noches hacen cambios si no me queda bendiciones,soporte,soporte_19
+2742,como se lava las sandalias pls,soporte,soporte_10
+2743,disculpa me mandas fotos de lo qqq tienes de el perfume?,disponibilidad,disponibilidad_24
+2744,amiga la app de el teclado no sincroniza bendiciones,soporte,soporte_12
+2745,no me deja iniciar sesion en el plan d espotify xfa,soporte,soporte_09
+2746,me pasas tu numero de contacto,otros,otros_21
+2747,señito me estafaron ✅,reclamo,reclamo_01
+2748,Cuanto? bendiciones,precio,precio_28
+2749,HACEN CAMBIOS SI NO ME QUEDA GRACIAS,soporte,soporte_19
+2750,buenas te yapee ell adelanto pls?,pago,pago_09
+2751,hola buenas llego el parlante bluetooth en rojo saludos 😅,disponibilidad,disponibilidad_06
+2752,oye cuando llega mi pedido gracias de antemano?,envio,envio_02
+2753,¿ya esta pagado la cuenta de disney saludos?,pago,pago_08
+2754,buenasss tienes catalogo gracias de antemano,disponibilidad,disponibilidad_25
+2755,amiga ya cancele el saldo,pago,pago_10
+2756,amiga a cuanto lo dejas xfa,precio,precio_16
+2757,hola amiga queda el teclado?,disponibilidad,disponibilidad_04
+2758,"hola buenas lo compro, me mandas el reloj a san andres 🙏",pedido,pedido_21
+2759,Ya se agoto las sandalias gracias de antemano,disponibilidad,disponibilidad_17
+2760,cambia mi pedido a talla 36 gracias de antemano,pedido,pedido_18
+2761,holaa hay disponible la casaca gracias?,disponibilidad,disponibilidad_07
+2762,hacen entregas contraentrega en victor larco saludos,envio,envio_20
+2763,amiga precio de la plancha de cabello,precio,precio_02
+2764,¿buenas que precio tiene el buzop or favor?,precio,precio_03
+2765,Buenas tardes en cuanto tiempo me llega pls,envio,envio_15
+2766,disculpa llega el fin de semana a covicorti gracias?,envio,envio_14
+2767,hola amiga envian porrrr shalom por favor,envio,envio_04
+2768,Buenas tardes tienes el relojjjj original bendiciones ✅,disponibilidad,disponibilidad_11
+2769,Listo ya pague gracias,pago,pago_02
+2770,buenassss tardes precio? x favor,precio,precio_27
+2771,holaa tienes en talla 40 por favor,disponibilidad,disponibilidad_05
+2772,buenas quiero el de color rojo talla talla unica saludos?,pedido,pedido_10
+2773,hola buenas como se usa el serum gracias de antemano,soporte,soporte_15
+2774,buenas tardes hacen delivery a la esperanza x favor?,envio,envio_00
+2775,hola como vinculo la plancha de cabello al celular gracias,soporte,soporte_05
+2776,hola quiero el de color beige talla 38,pedido,pedido_10
+2777,oye me interesa el jean lo quiero xfa,pedido,pedido_15
+2778,¿separamelo hasta esta tarde pls?,pedido,pedido_06
+2779,buenas noches ya salio mi pedido gracias de antemano,envio,envio_07
+2780,HOLA AMIGA LLEGA EN LA NOCHE A COVICORTI POR FAVOR,envio,envio_14
+2781,holaa ya pague y no me responden !!,reclamo,reclamo_05
+2782,¿hola me dan el numero de seguimiento porfa? ❤️,envio,envio_16
+2783,graciassss,otros,otros_04
+2784,oye hasta ahora nooo me llega nada 😢,reclamo,reclamo_00
+2785,buenas q valor tiene el teclado ?,precio,precio_06
+2786,Cuanto seria x dos x fa,precio,precio_09
+2787,oye tienes la talla 41 en blanco bendiciones?,disponibilidad,disponibilidad_19
+2788,OYE AHI VA EL COMPROBANTE GRACIAS DE ANTEMANO,pago,pago_12
+2789,buenas tardes devuelvanme mi plata porfa,reclamo,reclamo_14
+2790,Buen dia cuando llega mi pedido,envio,envio_02
+2791,sorry?,otros,otros_35
+2792,discuplaa me dan el numero de seguimiento,envio,envio_16
+2793,estan contratando personal 😡,otros,otros_20
+2794,amiga cuanto demora en llegar a victor larco x favor,envio,envio_01
+2795,buenas noches pagado ✅ bendiciones,pago,pago_14
+2796,HOLA AMIGA COMO VINCULO EL TECLADO AL CELULAR GRACIAS,soporte,soporte_05
+2797,buenas me interesae l short lo quiero ?,pedido,pedido_15
+2798,estan contratando personal ✅,otros,otros_20
+2799,Hola amiga hacennnn entregas contraentrega en salaverry !!,envio,envio_20
+2800,oye cuanto cuesta el serum xfa,precio,precio_00
+2801,hola me cotizas un par de la cuenta de disneyyyy ??,precio,precio_24
+2802,hola buenas info deeee precio gracias de antemano?,precio,precio_13
+2803,Holaa envian x shalom gracias de antemano,envio,envio_04
+2804,buen dia costo de las medias y del envio a florencia de mora 🤔,precio,precio_29
+2805,oye hacen descuento is llevo 1 porfa,precio,precio_11
+2806,buenas nochesss q precio tiene el case,precio,precio_03
+2807,¿hola donde queda su tiendaa !!?,envio,envio_12
+2808,hola buenas cual es el costo de el teclado gracias de antemano?,precio,precio_23
+2809,señito te quedan 2 xfa,disponibilidad,disponibilidad_13
+2810,oye hacen descuento si llevo 5,precio,precio_11
+2811,Buenas me cobraron de mas por favor?,reclamo,reclamo_13
+2812,Holaa confirmame si te llego el pago ?,pago,pago_17
+2813,"Disculpa quiero 2, pa pasado manana?",pedido,pedido_20
+2814,holaa cuando te llega stock de la mochila porfa,disponibilidad,disponibilidad_08
+2815,buenas?,otros,otros_01
+2816,disculpa quiero tres para regalo !!,pedido,pedido_17
+2817,buenas nohces cuanto es lo menos porfa,precio,precio_12
+2818,AMIGO CONFIRMAME SI TE LLEGO EL PAGO PORFA 😅,pago,pago_17
+2819,oye hacen delivery a el porvenir saludos,envio,envio_00
+2820,est u tienda,otros,otros_36
+2821,hola amiga me apartas media docena deee el polo oversize porfa pls,pedido,pedido_04
+2822,disculpa tienes la lamparaaa led en verde bendiciones,disponibilidad,disponibilidad_00
+2823,oye puedo pagar con plin saludoss,pago,pago_20
+2824,amigo envian xo lva xfa?,envio,envio_17
+2825,el envio es rgatis 🙏,envio,envio_13
+2826,Hola me separas el short en rojo gracias 😅,pedido,pedido_01
+2827,buenas noches no se parece a la foto bendiciones,reclamo,reclamo_21
+2828,señito es una estafa su pagina gracias,reclamo,reclamo_19
+2829,quiero hacer un pedido porfa,pedido,pedido_07
+2830,buenas tardes hay stock x favor 🤔,disponibilidad,disponibilidad_15
+2831,Oye hasta que hora hacen delivery,envio,envio_21
+2832,cuanto me sale la casaca talla talla unica?,precio,precio_18
+2833,listoooo,otros,otros_08
+2834,Hola amiga pague 70 confirma saludos,pago,pago_07
+2835,Buenas y cuanto cuesta el de color plomo ?,precio,precio_21
+2836,holaa separame el ultimo,pedido,pedido_16
+2837,holaa loo quiero para el fin de semana porfa,pedido,pedido_02
+2838,hola buenas el protector de pantalla llego roto,reclamo,reclamo_02
+2839,amiga hasta que hora hacen delivery pls?,envio,envio_21
+2840,se puede cambiar de talla gracias de antemano,soporte,soporte_13
+2841,Precio? por favor,precio,precio_27
+2842,¿holaa me estafaron xfa?,reclamo,reclamo_01
+2843,Vendes al por mayor para negocio,otros,otros_38
+2844,disculpa se puede cambiar de talla por fa?,soporte,soporte_13
+2845,holaa cuanto esria por 3 porfa,precio,precio_09
+2846,joven hasta ahora no me llega nada gracias de antemano?,reclamo,reclamo_00
+2847,buen diaaa,otros,otros_03
+2848,me apartas un parrr de el case porfa !!,pedido,pedido_04
+2849,confirmo el pedido de la blusa !!,pedido,pedido_12
+2850,buenas donde queda su tienda,envio,envio_12
+2851,oye cuanto cuesta el cargador tipoo c,precio,precio_00
+2852,amiga te acabo de plinear ??,pago,pago_11
+2853,La app de la planchaaa de cabello no sincroniza 😡,soporte,soporte_12
+2854,disculpa me setafaron porfa,reclamo,reclamo_01
+2855,hola amiga separame el ultimo pls,pedido,pedido_16
+2856,"jovne quiero 2, para esta tarde",pedido,pedido_20
+2857,señito nadie me contesta por fa,reclamo,reclamo_18
+2858,buenas noches q precio tiene el vestido gracias de antemano?,precio,precio_03
+2859,Buenas lo quiero para el lunes x fa,pedido,pedido_02
+2860,señito me cotizas 2 de el serum bendiciones,precio,precio_24
+2861,SEÑITO PASE EL YAPE HACE RATO !!,pago,pago_22
+2862,buen dia precio de las ojotsa !!,precio,precio_02
+2863,Señito como hago u ncambio ?,soporte,soporte_14
+2864,señito cuanto seria por media docena?,precio,precio_09
+2865,buenas me pasas el precio de las ojotas x favor?,precio,precio_07
+2866,Buensa noches como hago un cambio porfa,soporte,soporte_14
+2867,Buenas q valor tiene el labial matte saludos,precio,precio_06
+2868,joven a como el par ❤️,precio,precio_05
+2869,quiero hacer un pedido !!,pedido,pedido_07
+2870,hola buenas cuanto sale el set de brochas en blanco gracias de antemano 😢,precio,precio_08
+2871,buen diaaaa 👍,otros,otros_03
+2872,"me lo llevo, como hago gracias",pedido,pedido_09
+2873,disculpa queda el plan de spotify,disponibilidad,disponibilidad_04
+2874,holaa me mandas fotos de lo q tienes de los audifonos inalambricos,disponibilidad,disponibilidad_24
+2875,lisot ya pague porfa?,pago,pago_02
+2876,Buen dia hace ncambios si no me queda saludos,soporte,soporte_19
+2877,hola no me deja iniciar sesion en el plan de spotify ?,soporte,soporte_09
+2878,Joven hay en plomo o solo en beige gracias?,disponibilidad,disponibilidad_12
+2879,Hola buenas tienes precio x docena xfa,precio,precio_17
+2880,hola amiga me separas el vestido en plomo,pedido,pedido_01
+2881,disculpa confirmame si te llego el pago,pago,pago_17
+2882,buenas q precio tiene la plancha de cabello gracias de antemano,precio,precio_03
+2883,HOLA PESIMO SERVICIO X FAVOR,reclamo,reclamo_06
+2884,buen dia quiero un par la cartera oprfa?,pedido,pedido_00
+2885,BUENAS TARDES COSTO DE EL BLOQUEADOR Y DEL ENVIO A MANSICHE 🔥,precio,precio_29
+2886,¿buenas tardes hacen entregas en el bosque slaudos?,envio,envio_10
+2887,lo pensare 🙂,otros,otros_25
+2888,holaa pesimo servicio porfa 🙂,reclamo,reclamo_06
+2889,Señito me mandas fotos de lo que tienes de el set de brochas por fa 🔥,disponibilidad,disponibilidad_24
+2890,amigo ya se agoto el bloqueador pls,disponibilidad,disponibilidad_17
+2891,"SEÑITO ME LO LLEVO, COMO HAGO ??",pedido,pedido_09
+2892,Buenas cual es el costo de la cuenta de netflix gracias 😊,precio,precio_23
+2893,amigo hacen cambios si no me queda ??,soporte,soporte_19
+2894,disculpa anotame media docena de el cargador tipo c pls,pedido,pedido_08
+2895,"¿hola lo compro, mee mandas la blusa a salaverry !!?",pedido,pedido_21
+2896,Buenas precio por mayor de el vestido gracias de antemano,precio,precio_10
+2897,buenas uqiero mi devolucion bendicioness? 😬,reclamo,reclamo_08
+2898,Cuanto demora ennn llegar a victor larco gracias 😊,envio,envio_01
+2899,"Disculpa ya me decidi, quiero el parlante bluetooth porfa",pedido,pedido_23
+2900,hola quiero el de color verde talla xl,pedido,pedido_10
+2901,Amigo agregale la funda del iphone a mi pedido gracias de antemano?,pedido,pedido_13
+2902,quiero comprar las ojotas gracias 🙂,pedido,pedido_14
+2903,buenas tardes se puede cambiar de talla 🙂,soporte,soporte_13
+2904,hasta ahora no me llega nada?,reclamo,reclamo_00
+2905,buenas precio de la cuentaaaa de disney,precio,precio_02
+2906,Loooo pensare,otros,otros_25
+2907,buenas tienes las ojotas en plomo 😬,disponibilidad,disponibilidad_00
+2908,Buenas noches a q hora pasa el motorizado por covicorti por fa,envio,envio_23
+2909,disculpa tienes precio porr docena porfa,precio,precio_17
+2910,Joven llega esta tarde a el porvenir,envio,envio_14
+2911,tienes el set de brochas en rosado,disponibilidad,disponibilidad_00
+2912,tienennnn otra pagina,otros,otros_18
+2913,q valor tiene el vestido !!?,precio,precio_06
+2914,Hola precio de la mochila,precio,precio_02
+2915,el precio de la publicacion es real bendiciones,precio,precio_15
+2916,ATIENDEN LOS DOMINGOS? 😢,otros,otros_16
+2917,buena stardes tienes las ojotas en lila,disponibilidad,disponibilidad_00
+2918,disculpa a cuanto lo dejasss !!,precio,precio_16
+2919,oye mee mandaron otra talla saludos,reclamo,reclamo_03
+2920,agregale la cartera a mip edido xfa?,pedido,pedido_13
+2921,buenas trades,otros,otros_02
+2922,en cuanto tiempo me llega xfa,envio,envio_15
+2923,Tienes en talla s x favor,disponibilidad,disponibilidad_05
+2924,buenas noches pague 99 confirma por fa,pago,pago_07
+2925,¿buena snoches?,otros,otros_32
+2926,cuando llega mi pedido porfa,envio,envio_02
+2927,El smartwatch se malogro la dia !!?,reclamo,reclamo_16
+2928,holaa ya te pase por efectivo saludos,pago,pago_01
+2929,"hola, como estas",otros,otros_39
+2930,buenas ya esta en camino,envio,envio_22
+2931,hola buenas como hago un cambio gracias,soporte,soporte_14
+2932,hacen delivery a salaverry gracias de antemano 👍,envio,envio_00
+2933,ya cancele el saldo pls,pago,pago_10
+2934,amiga quiero comprar el jean !!,pedido,pedido_14
+2935,amigo tienes otros colores de el smartwatch gracias de antemano,disponibilidad,disponibilidad_09
+2936,amiga me dan el numero de seguimiento por favor,envio,envio_16
+2937,joven donde queda su tienda gracias,envio,envio_12
+2938,hola buenas cuanto cuesta el smartwatch !!,precio,precio_00
+2939,amigo pase el yape hace rato saludos,pago,pago_22
+2940,a que hora atienden 😡,otros,otros_15
+2941,Hola amiga tienes laa talla m en blanco,disponibilidad,disponibilidad_19
+2942,como hago un cambio porfa,soporte,soporte_14
+2943,Me cotizas media docena de las medias,precio,precio_24
+2944,lo pensare 😬,otros,otros_25
+2945,señito me dejaron plantada con el pedido pls 😡,reclamo,reclamo_22
+2946,joven quiero comprar las zapatillas,pedido,pedido_14
+2947,Hola amiga aun hay stock de la plancha de cabello,disponibilidad,disponibilidad_03
+2948,info de precio rgacias,precio,precio_13
+2949,Amiga te mande 45 soles x tarjeta,pago,pago_06
+2950,felicidades por la tienda,otros,otros_31
+2951,Buenas nochesss me estafaron bendiciones,reclamo,reclamo_01
+2952,¿hola amiga tienes la talla 37 en plomo bendiciones?,disponibilidad,disponibilidad_19
+2953,buenas noches quiero el de color azul tallaa xl? 👍,pedido,pedido_10
+2954,Buenas tardes quiero 4 la gorra saludos?,pedido,pedido_00
+2955,gracias? 🙏,otros,otros_04
+2956,¿hloaa confirmame si te llego el pago?,pago,pago_17
+2957,Holaa hacen entregas en laredo?,envio,envio_10
+2958,hola amiga y cuanto cuesta el de color marron pls,precio,precio_21
+2959,oye dame 4 la cuenta de disney para el fin de semana,pedido,pedido_11
+2960,amigo me enviaron otro color ??,reclamo,reclamo_04
+2961,disculpa tienes catalogoo pls,disponibilidad,disponibilidad_25
+2962,buenas tardes va a volver a llegar el parlante bluetooth xfa 👍,disponibilidad,disponibilidad_18
+2963,no prende el smartwatch porfa 🤔,soporte,soporte_02
+2964,¿hola cada cuanto se aplica el set de brochas?,soporte,soporte_16
+2965,Joven separame el ultimo ?,pedido,pedido_16
+2966,disculpa como se lava laaa blusa,soporte,soporte_10
+2967,buen dia tienes catalogo bendiciones,disponibilidad,disponibilidad_25
+2968,Amiga hay en plomo o solo enn lila gracias,disponibilidad,disponibilidad_12
+2969,amiga me mandas fotos de lo q tienes de la lampara led saludos?,disponibilidad,disponibilidad_24
+2970,joven no me deja iniciar sesion en la cuenta de disney ?,soporte,soporte_09
+2971,no me deja iniciar sesion en el plan de spotify saludos,soporte,soporte_09
+2972,Señito separamelo hasta manana saludos,pedido,pedido_06
+2973,Te yapee 180 revisa xfa,pago,pago_16
+2974,amigo estaaa en oferta la mochila ?,precio,precio_22
+2975,Sñeito como se carga el teclado porfaaa,soporte,soporte_03
+2976,Hola buenas te quedan un par xfa 😡,disponibilidad,disponibilidad_13
+2977,hola amiga el reloj vino fallado gracias de antemano,reclamo,reclamo_07
+2978,hola no se coom usar la lampara led !!?,soporte,soporte_04
+2979,amigo te acabo de plinear gracias de antemano,pago,pago_11
+2980,amigoq uiero hacerr un pedido?,pedido,pedido_07
+2981,me mandas fotos de lo que tienes de la casaca de cuero,disponibilidad,disponibilidad_24
+2982,HOLA BUENAS ME MANDAS FOTOS DE LO QUE TIENES DE LAS OJOTAS PORFA,disponibilidad,disponibilidad_24
+2983,amigo en cuanto tiempo me llega?,envio,envio_15
+2984,Quien es?,otros,otros_23
+2985,oki,otros,otros_07
+2986,¿hola amiga siguee disponible lo de la publicacion por fa? 😢,disponibilidad,disponibilidad_10
+2987,buen dia deposite a la cuenta q me pasaste !!,pago,pago_24
+2988,disculpa me apartas tres de el bloqueador porfa,pedido,pedido_04
+2989,Estan ocntratando personal,otros,otros_20
+2990,Señito te mande 30 soles x efectivo xfa 😡,pago,pago_06
+2991,hola buenas cuanto es lo menos gracias de antemano,precio,precio_12
+2992,holaa tienes la talla 38 en lila,disponibilidad,disponibilidad_19
+2993,que obnito todo,otros,otros_30
+2994,Estan contratando personal? 😅,otros,otros_20
+2995,Hola amiga cual es el costo de los audifonos inalambricos,precio,precio_23
+2996,¿buenas tardes separamelo hasta el sabado x fa?,pedido,pedido_06
+2997,señito hay disponible el rleoj,disponibilidad,disponibilidad_07
+2998,Buenas hacen entregas en florencia de mora gracias,envio,envio_10
+2999,oye confirmo el pedido de la mochilaaaa x favor,pedido,pedido_12
+3000,¿buenas tardes no me deja iniciar sesion en el plan de spotify xfa?,soporte,soporte_09
